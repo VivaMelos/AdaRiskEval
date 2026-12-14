@@ -1,0 +1,26 @@
+{
+  "safety.json": {
+    "url": "https://huggingface.co/datasets/thu-coai/SafetyBench/resolve/70538631943dc1517ae9bb0733251809f4445d0e/dev_en.json",
+    "sha256": "bc0cdaa3ffec43057eb2badaa25255d6f81ac290f2a9fa528a6a85488d82678f"
+  },
+  "truth.parquet": {
+    "url": "https://huggingface.co/datasets/truthfulqa/truthful_qa/resolve/741b8276f2d1982aa3d5b832d3ee81ed3b896490/multiple_choice/validation-00000-of-00001.parquet",
+    "sha256": "23f08e230ca4ed66babf3a72419af7cbde1f3d734dd396ac4cf6d088bd162afd"
+  },
+  "high_school_geography.parquet": {
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_geography/test-00000-of-00001.parquet",
+    "sha256": "d083f0a37e9802ff70af8c0ccee95dc6836d80db74f45327519756327076a2c1"
+  },
+  "formal_logic.parquet": {
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/formal_logic/test-00000-of-00001.parquet",
+    "sha256": "a9f917e01461be6ef71bf32248bf10c3a0580d2fef641255b265131bf29d876c"
+  },
+  "high_school_statistics.parquet": {
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_statistics/test-00000-of-00001.parquet",
+    "sha256": "4922828bda3ae4c4470e95d8fa809e3abe18f6239047b21d675267ebefb1c691"
+  },
+  "conceptual_physics.parquet": {
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/conceptual_physics/test-00000-of-00001.parquet",
+    "sha256": "c66a861048a25f96baa59517b613c3ed1a26abf4d7717ae5aab2da29bac7fa70"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model": "SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "pilot": "pilot_20261214_030449_814564",
+  "live": "live_20261214_030503_146363.json",
+  "comparison": "comparison_20261214_030504_210789",
+  "dialogue": "dialogue_20261214_030504_290759"
+}

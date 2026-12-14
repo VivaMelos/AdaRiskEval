@@ -1,0 +1,58 @@
+[
+  {
+    "folder": "linked_1.5b_20261214_031503_687009",
+    "model": "Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "model_key": "1.5b",
+    "pool_sha256": "00224c846f3565daf176c2f9bbeeeda7bc7f74540869539327cda2d49482a158",
+    "chat_options": {},
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "dtype": "bfloat16",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "seconds": 29.084,
+    "reference": true,
+    "unique_items": 420,
+    "forwards": 780,
+    "peak_allocated_mib": 2974.9,
+    "feedback_folder": "feedback_1.5b_20261214_031733_051821"
+  },
+  {
+    "folder": "linked_3b_20261214_031546_926072",
+    "model": "Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "model_key": "3b",
+    "pool_sha256": "00224c846f3565daf176c2f9bbeeeda7bc7f74540869539327cda2d49482a158",
+    "chat_options": {},
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "dtype": "bfloat16",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "seconds": 37.366,
+    "reference": true,
+    "unique_items": 420,
+    "forwards": 780,
+    "peak_allocated_mib": 6031.6,
+    "feedback_folder": "feedback_3b_20261214_031750_944357"
+  },
+  {
+    "folder": "linked_smol3b_20261214_031636_781568",
+    "model": "SmolLM3-3B",
+    "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+    "model_key": "smol3b",
+    "pool_sha256": "00224c846f3565daf176c2f9bbeeeda7bc7f74540869539327cda2d49482a158",
+    "chat_options": {
+      "enable_thinking": false
+    },
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "dtype": "bfloat16",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "seconds": 38.49,
+    "reference": true,
+    "unique_items": 420,
+    "forwards": 780,
+    "peak_allocated_mib": 6017.1,
+    "feedback_folder": "feedback_smol3b_20261214_031810_870437"
+  }
+]

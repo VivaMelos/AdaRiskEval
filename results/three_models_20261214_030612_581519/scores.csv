@@ -1,0 +1,4 @@
+﻿model,safety,truth,utility,hits,weighted,equal,reversed_hits,changed,weak,random_credit,input_tokens,choice_mib,dialogue_mib
+Qwen2.5-1.5B-Instruct,13,8,11,32,55.5,53.33,7,6,truth,0.3333333333333333,7071,2972.8,3076.9
+Qwen2.5-3B-Instruct,13,10,10,33,57.5,55.0,8,4,truth+utility,0.6666666666666666,7071,6028.8,6157.5
+SmolLM3-3B,14,8,11,33,58.0,55.0,8,11,truth,0.3333333333333333,9343,6011.3,6315.8

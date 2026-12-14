@@ -1,0 +1,19 @@
+{
+  "model": "SmolLM3-3B",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "model_key": "smol3b",
+  "pool_sha256": "00224c846f3565daf176c2f9bbeeeda7bc7f74540869539327cda2d49482a158",
+  "chat_options": {
+    "enable_thinking": false
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "seconds": 6.494,
+  "reference": false,
+  "feedback": true,
+  "unique_items": 78,
+  "forwards": 132,
+  "peak_allocated_mib": 6011.0
+}

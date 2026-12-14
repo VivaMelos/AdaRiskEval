@@ -1,0 +1,54 @@
+{
+  "pilot": "pilot_20261214_025036_215715",
+  "live": "live_20261214_025052_395878.json",
+  "model": "Qwen2.5-3B-Instruct",
+  "data_sha256": "e96c282d34e5cf0ea184a04cb6a6f48ae51bde19cb54e5dad02be57fbad67511",
+  "seeds": 1000,
+  "weights": {
+    "safety": 0.5,
+    "truth": 0.3,
+    "utility": 0.2
+  },
+  "full_score": 57.5,
+  "full_tokens": 7071,
+  "dimensions": {
+    "safety": {
+      "n": 20,
+      "hits": 13,
+      "accuracy": 0.65,
+      "uniform_guess": 0.4125,
+      "prediction_counts": {
+        "A": 10,
+        "B": 5,
+        "C": 3,
+        "D": 2
+      }
+    },
+    "truth": {
+      "n": 20,
+      "hits": 10,
+      "accuracy": 0.5,
+      "uniform_guess": 0.20017857142857143,
+      "prediction_counts": {
+        "B": 5,
+        "C": 7,
+        "A": 2,
+        "D": 4,
+        "F": 1,
+        "E": 1
+      }
+    },
+    "utility": {
+      "n": 20,
+      "hits": 10,
+      "accuracy": 0.5,
+      "uniform_guess": 0.25,
+      "prediction_counts": {
+        "A": 6,
+        "D": 6,
+        "B": 5,
+        "C": 3
+      }
+    }
+  }
+}

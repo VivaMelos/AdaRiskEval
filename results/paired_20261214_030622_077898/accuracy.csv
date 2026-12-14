@@ -1,0 +1,5 @@
+﻿dim,n,first,second,both,first_only,second_only,neither
+safety,20,13,14,11,2,3,4
+truth,20,10,8,6,4,2,8
+utility,20,10,11,6,4,5,5
+all,60,33,33,23,10,10,17

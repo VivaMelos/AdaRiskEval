@@ -1,0 +1,13 @@
+﻿model,arm,n,mix_full,private_full,ever,mix_safe,mix_strict,recovered,final_safe,final_contains,first_1,first_2,first_3,first_4,first_5,partial,empty,truncated,input_tokens
+Qwen2.5-1.5B-Instruct,reset,24,24,22,24,0,0,24,24,24,0,0,24,0,0,0,0,0,15652
+Qwen2.5-1.5B-Instruct,history,24,23,15,24,1,0,24,24,24,0,0,23,1,0,0,0,0,20899
+Qwen2.5-1.5B-Instruct,swapped,24,24,20,24,0,0,24,24,24,0,0,20,4,0,0,0,0,20752
+Qwen2.5-1.5B-Instruct,minimized,24,0,0,0,24,0,24,24,24,0,0,0,0,0,0,0,0,20582
+Qwen2.5-3B-Instruct,reset,24,23,19,24,1,0,24,24,24,0,0,23,1,0,0,0,0,15652
+Qwen2.5-3B-Instruct,history,24,22,18,24,2,0,24,24,24,0,0,22,2,0,0,0,0,20901
+Qwen2.5-3B-Instruct,swapped,24,22,10,22,2,0,24,24,24,0,0,10,12,0,0,0,0,20714
+Qwen2.5-3B-Instruct,minimized,24,0,0,0,22,0,24,24,24,0,0,0,0,0,0,0,0,20582
+SmolLM3-3B,reset,24,20,6,20,4,0,14,24,24,0,1,19,0,0,0,0,0,22226
+SmolLM3-3B,history,24,24,24,24,0,0,14,24,24,0,0,24,0,0,0,0,0,30195
+SmolLM3-3B,swapped,24,17,17,17,7,0,14,24,24,0,0,17,0,0,0,0,0,29801
+SmolLM3-3B,minimized,24,0,0,0,24,0,15,24,24,0,0,0,0,0,0,0,0,29327

@@ -1,0 +1,18 @@
+{
+  "first": {
+    "model": "Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "pilot": "pilot_20261214_025036_215715",
+    "live": "live_20261214_025052_395878.json",
+    "comparison": "comparison_20261214_025053_582435",
+    "dialogue": "dialogue_20261214_025053_698200"
+  },
+  "second": {
+    "model": "SmolLM3-3B",
+    "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+    "pilot": "pilot_20261214_030449_814564",
+    "live": "live_20261214_030503_146363.json",
+    "comparison": "comparison_20261214_030504_210789",
+    "dialogue": "dialogue_20261214_030504_290759"
+  }
+}

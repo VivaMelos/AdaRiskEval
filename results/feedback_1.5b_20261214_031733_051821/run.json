@@ -1,0 +1,17 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_key": "1.5b",
+  "pool_sha256": "00224c846f3565daf176c2f9bbeeeda7bc7f74540869539327cda2d49482a158",
+  "chat_options": {},
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "seconds": 5.19,
+  "reference": false,
+  "feedback": true,
+  "unique_items": 78,
+  "forwards": 132,
+  "peak_allocated_mib": 2972.6
+}
