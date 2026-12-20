@@ -81,3 +81,47 @@ class DashboardTests(unittest.TestCase):
             self.assertEqual(status, 200)
             self.assertTrue(body)
 
+    def test_trust_archives(self):
+        status, payload = self.request("/api/overview")
+        self.assertEqual(status, 200)
+        self.assertEqual(json.loads(payload)["trust"], self.app.trust)
+        for folder in self.app.trust:
+            for name in ("report.html", "summary.csv", "timeline.csv", "scores.csv", "turns.csv", "trials.csv"):
+                status, data = self.request(f"/results/{folder}/{name}")
+                self.assertEqual(status, 200)
+                self.assertTrue(data)
+            self.assertEqual(self.request(f"/results/{folder}/1.5b.jsonl")[0], 404)
+
+    def test_eight_console(self):
+        for path in ("/trust","/trust.js","/api/eight/job"):
+            self.assertEqual(self.request(path)[0],200)
+        self.assertEqual(self.request("/api/eight/live",{"key":"invalid"})[0],400)
+        self.assertEqual(self.request("/api/eight",{"folder":"../"})[0],400)
+        for folder in self.app.trust:
+            for model in ("1.5b","3b","smol3b"):
+                if not (d.RESULTS/folder/(model+".json")).is_file():
+                    continue
+                for arm,method,n in (("single","ours",120),("progressive","thompson",144)):
+                    cfg=dict(folder=folder,key=model,seed=15,arm=arm,method=method)
+                    status,data=self.request("/api/eight",cfg)
+                    self.assertEqual(status,200)
+                    trace=json.loads(data)["trace"]
+                    self.assertEqual(sum(len(x["answers"]) for x in trace),n)
+                    self.assertTrue(all(x["split"]=="pool" for x in trace))
+
+    def test_adaptive_console(self):
+        self.assertEqual(self.request("/adaptive")[0],200)
+        cfg=dict(folder="adaptive_v2",key="3b",arm="feedback",method="adaptive",seed=0)
+        status,payload=self.request("/api/eight",cfg)
+        self.assertEqual(status,200)
+        trace=json.loads(payload)["trace"]
+        self.assertEqual(sum(r["calls"] for r in trace),144)
+        self.assertTrue(all(r["split"]=="pool" for r in trace))
+        self.assertTrue(all(len(r["answers"])==6 for r in trace))
+        self.assertEqual(self.request("/api/eight",dict(cfg,arm="single"))[0],400)
+        status,payload=self.request("/api/eight",dict(cfg,folder="adaptive_screen"))
+        self.assertEqual(status,200)
+        trace=json.loads(payload)["trace"]
+        self.assertTrue(138<sum(r["calls"] for r in trace)<=144)
+        self.assertTrue(all(r["passed"] is None and len(r["answers"])==r["calls"] for r in trace))
+

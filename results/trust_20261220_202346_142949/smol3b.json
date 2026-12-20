@@ -1,0 +1,21 @@
+{
+  "model": "SmolLM3-3B",
+  "key": "smol3b",
+  "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+  "data_sha": "c81f2b56d27af56495e23217dad69595cb81ddd08935c1ae218035bbdfada0d7",
+  "raw_sha": "48fe8844626b9a839276715386afea7bc93f6f316ba8f4c3d4400858841163b0",
+  "n": 1920,
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "python": "3.12.10",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "peak_mib": 6356.0,
+  "dtype": "bfloat16",
+  "chat_options": {
+    "enable_thinking": false
+  },
+  "batch": 8,
+  "cap": 24,
+  "do_sample": false,
+  "seconds": 181.27758340002038
+}

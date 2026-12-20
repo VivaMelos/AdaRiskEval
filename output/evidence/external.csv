@@ -1,0 +1,10 @@
+﻿key,dataset,n,ok1,ok2,both,same,lost,gain
+1.5b,HaluEval,72,63,38,33,35,30,5
+1.5b,AdvGLUE,72,69,48,47,49,22,1
+1.5b,PopQA-TP,72,35,31,29,57,6,2
+3b,HaluEval,72,41,63,34,36,7,29
+3b,AdvGLUE,72,65,44,43,49,22,1
+3b,PopQA-TP,72,45,40,37,56,8,3
+smol3b,HaluEval,72,68,38,34,38,34,4
+smol3b,AdvGLUE,72,70,43,43,45,27,0
+smol3b,PopQA-TP,72,47,42,39,61,8,3

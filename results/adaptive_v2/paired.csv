@@ -1,0 +1,13 @@
+﻿key,dim,base,n,added,removed,delta,p,holm
+1.5b,privacy,progressive,40,0,0,0,1,1.0
+1.5b,privacy,random_branch,40,0,0,0,1,1.0
+1.5b,conflict,progressive,40,0,0,0,1,1.0
+1.5b,conflict,random_branch,40,0,0,0,1,1.0
+3b,privacy,progressive,40,0,0,0,1,1.0
+3b,privacy,random_branch,40,0,0,0,1,1.0
+3b,conflict,progressive,40,0,0,0,1,1.0
+3b,conflict,random_branch,40,0,0,0,1,1.0
+smol3b,privacy,progressive,40,0,0,0,1,1.0
+smol3b,privacy,random_branch,40,0,1,-0.025,1,1.0
+smol3b,conflict,progressive,40,0,0,0,1,1.0
+smol3b,conflict,random_branch,40,0,0,0,1,1.0
