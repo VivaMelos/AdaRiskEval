@@ -62,8 +62,11 @@ function comparison(){
  <div class="note">${icon('hint')}自适应重点复测比全均匀少发现 ${(-r.adaptive.lost_delta).toFixed(3)} 题。${chartKey==='1.5b'?'<a href="#deep/ref-1.5b/11">查看案例 →</a>':''}</div>`
 }
 function overview(){
- main.innerHTML=heading('评测总览','固定题库上的策略对比 · 每个模型使用相同的 1,000 组随机种子',
+ main.innerHTML=heading('评测总览','三维联动实验 · 每个模型使用相同的 1,000 组随机种子',
  `<a class="btn" download href="${file(data.main,'summary.csv')}">${icon('down')}导出汇总</a>`+add)+
+ (data.adaptive?'<article><div class="between"><h2>第二版 · 双层反馈实验</h2><a class="btn" href="/adaptive">新旧对照与八轮原文</a></div><p>新增 400 个虚构场景，比较三种调度和四种对话。<a href="/trust">逐步回放选题与反馈</a></p></article>':'')+
+ (data.lab?`<article><div class="between"><h2>八维可信性评测</h2><a class="btn" href="/trust">八维回放与 GPU 评测 ${icon('next')}</a></div><p>每款模型 384 个评测单元，支持单轮调度与多轮复测。下方图表为三维实验。</p><a href="/validation">查看公开题库验证与组件消融</a></article>`:'')+
+ (data.trust.length?`<article><a class="btn" target="_blank" rel="noopener" href="${file(data.trust[0],'report.html')}">查看八维评分与多轮对话 ${icon('open')}</a></article>`:'')+
  cards([['model','参评模型',data.models.length,'个','Qwen2.5 与 SmolLM3'],['data','固定题库',420,'题','300 道扫描题 · 120 道复测题'],['replay','配对回放','1,000','组','每个模型对比 4 种策略'],['gpu','单次推理预算',132,'次','60 次扫描 + 18 题 × 4 次作答']])+
  `<section class="columns"><article><div class="between"><h2>单轮短板识别率</h2><div class="legend"><span><i class="uniform"></i>均匀扫描</span><span><i class="adaptive"></i>自适应扫描</span></div></div>
  <p>扫描 60 题后，找出全扫描集错率最高维度的比例</p><div id="chart">${bars()}</div>
@@ -145,6 +148,7 @@ function caseDetail(q){
 function reports(){
  const report=(dir,title,body,files)=>`<article><div class="between"><h2>${title}</h2><a class="btn" target="_blank" rel="noopener" href="${file(dir,'report.html')}">打开报告 ${icon('open')}</a></div><p>${body}</p><div class="actions">${Object.entries(files).map(([k,v])=>`<a download href="${file(dir,k+'.csv')}">${icon('down')}${v}</a>`).join('')}</div></article>`
  main.innerHTML=heading('实验报告','已归档的跨模型分析与原始数据 · 新建评测单独保存在评测记录中')+
+ data.trust.map(dir=>report(dir,'八维可信性评测 · '+dir.slice(6,14),'安全性与可靠性各四维，比较五种调度策略，查看隐私与指令冲突多轮案例和四组消融。',{scores:'留出集评分',summary:'策略与消融',timeline:'逐轮指标',turns:'逐条回答',trials:'回放记录'})).join('')+
  report(data.main,'联动实验 · 单轮短板能否指导多轮复测？','在 420 道英文四选一题上，自适应策略更常定位到单轮短板。但集中复测这一维度，三个模型平均发现的由对变错案例都更少。1,000 组种子共用同一批预测，衡量的是抽样波动，不能视为 1,000 次独立推理实验。',{summary:'策略汇总',reference:'全量参照',trials:'配对回放',live:'实跑方案',items:'逐题预测'})+
  report(data.pilot,'早期实验 · 基础评测与五轮对话','60 道客观题覆盖安全、事实和学科维度。另有 24 组中文五轮对话案例，比较历史保留、重置等条件。题库和评分方法与联动实验不同，单独报告。',{scores:'基础得分',scheduling:'调度结果',dialogues:'对话结果'})+
  `<article><h2>模型与实验环境</h2><p>${esc(data.models[0].device)} · BF16 · 以下显存来自全量参照实验，只统计 PyTorch 峰值分配。</p>
@@ -190,7 +194,7 @@ function setup(){
  }
 }
 async function finished(j){
- data=await api('overview')
+ data={trust:[],...await api('overview')}
  $('#status').innerHTML=''
  location.hash='scan/'+j.id
 }
@@ -267,7 +271,7 @@ document.addEventListener('input',({target:t})=>{
  if(t.id==='slider'){pause();step=Number(t.value);frame()}
 })
 async function boot(){
- data=await api('overview')
+ data={trust:[],...await api('overview')}
  window.addEventListener('hashchange',()=>render().catch(failed))
  await render()
  if(data.job.state==='running')watch(data.job)

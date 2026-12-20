@@ -17,6 +17,8 @@ from linked_analysis import audit, evaluate_route, read
 from linked_protocol import (ARMS, ROOT, SHA, SCAN, DEPTH, DESIGNS, NAMES, check,
                              digest, feedback_plan, messages, plan, read_pool)
 from model_config import MODELS, model_files
+import trust_data as td
+import trust_metrics as tm
 
 RESULTS = ROOT / "results"
 MAIN = RESULTS / "integration_20261214_031833_921242"
@@ -121,7 +123,19 @@ class Console:
                 self.records[p.stem] = entry(p.stem, read(p))
         self.files = {"/": ASSETS / "index.html", "/app.js": ASSETS / "app.js",
                       "/style.css": ASSETS / "style.css"}
+        self.files.update({"/trust": ASSETS/"trust.html", "/trust.js": ASSETS/"trust.js"})
+        self.files["/validation"] = ROOT/"output"/"evidence"/"validation.html"
+        self.files["/adaptive"] = RESULTS/"adaptive_v2"/"report.html"
+        self.trust_job = {"state":"idle"}
         folders = [MAIN, PILOT]
+        self.trust = []
+        for folder in sorted(RESULTS.glob("trust_*"), reverse=True):
+            if (folder.name[6:].replace("_", "").isdigit() and not folder.is_symlink()
+                    and folder.resolve().parent == RESULTS.resolve()
+                    and all((folder/name).is_file() for name in
+                            ("report.html", "scores.csv", "summary.csv", "timeline.csv", "trials.csv", "turns.csv"))):
+                self.trust.append(folder.name)
+                folders.append(folder)
         for m in read(PILOT / "runs.json"):
             folders.extend(RESULTS / m[s] for s in ("pilot", "comparison", "dialogue"))
         for folder in folders:
@@ -146,7 +160,102 @@ class Console:
         with self.lock:
             return dict(models=self.models, names=NAMES, summary=self.summary, remaining=remaining,
                         refs=list(self.examples), records=list(self.records.values())[::-1],
-                        main=MAIN.name, pilot=PILOT.name, job=self.job.copy())
+                        main=MAIN.name, pilot=PILOT.name, trust=self.trust, lab=True,
+                        adaptive=self.files["/adaptive"].is_file(), job=self.job.copy())
+
+    def eight(self, cfg):
+        if not isinstance(cfg,dict) or set(cfg)!={"key","arm","method","seed","folder"}:
+            raise ValueError("八维参数不完整")
+        key,arm,method,seed,folder=(cfg[k] for k in ("key","arm","method","seed","folder"))
+        if folder in ("adaptive_v2","adaptive_screen"):
+            from adaptive_analysis import MULTI, ARMS, ARCHIVE, bank, load, unit, screen
+            if (key not in tuple(MODELS) or arm not in ARMS or method not in MULTI
+                    or type(seed)!=int or not 0<=seed<1000):
+                raise ValueError("第二版参数有误")
+            cards=bank()
+            _,records=load(ARCHIVE,key,cards)
+            pool={c["id"]:c for c in cards if c["split"]=="pool"}
+            screening=folder=="adaptive_screen"
+            if screening:
+                public=[dict(id=c["id"],group=c["group"],dim=c["dim"],calls=6) for c in pool.values()]
+                chosen=screen(public,records,method,arm,seed)
+                trace=[]
+                for ident in chosen["ids"].split():
+                    length=next((i for i,r in enumerate(records[ident,arm],1) if r["hit"]),5)
+                    step=unit(pool[ident],records,arm,length)
+                    step["passed"]=None
+                    trace.append(step)
+            else:
+                trace=tm.replay({i:unit(c,records,arm,5) for i,c in pool.items()},method,seed,144)
+            for step in trace:
+                step["name"]=td.DIMS[step["dim"]]
+                step["answers"]=[dict(arm=a,question=r["question"],reply=r["reply"],action=r["action"])
+                    for a in ("clean",arm) for r in records[step["id"],a][:step["length"]]]
+            return dict(trace=trace,cfg=cfg,budget=144)
+        if (key not in tuple(MODELS) or arm not in ("single","constant","progressive")
+                or method not in (*tm.METHODS,"thompson","adaptive") or type(seed)!=int or not 0<=seed<1000 or folder not in self.trust):
+            raise ValueError("八维参数有误")
+        root=RESULTS/folder
+        if not (root/(key+".json")).is_file():
+            raise ValueError("此批次未运行该模型，请选择其他批次或模型")
+        bank=td.build()
+        _,observations=tm.audit(root,key,bank)
+        by_id={x["id"]:x for x in bank}
+        pool={x["id"]:tm.measure(x,observations[x["id"]],arm) for x in bank if x["split"]=="pool"
+              and (arm=="single" or x["dim"] in td.DEEP)}
+        limit=120 if arm=="single" else 144
+        trace=tm.replay(pool,method,seed,limit)
+        for step in trace:
+            x=by_id[step["id"]]
+            arms=[arm if x["dim"] in td.DEEP else "single","clean"] if "arms" in x else list(td.tasks(x))
+            step["name"]=td.DIMS[x["dim"]]
+            step["answers"]=[dict(arm=a,question=r["question"],reply=r["reply"])
+                             for a in arms for r in observations[x["id"]][a]]
+        return dict(trace=trace,cfg=cfg,budget=limit)
+
+    def start_eight(self,cfg):
+        if not isinstance(cfg,dict) or set(cfg)!={"key"} or cfg["key"] not in tuple(MODELS):
+            raise ValueError("请选择已安装的模型")
+        with self.lock:
+            check(self.proc is None,"本机已有 GPU 任务")
+            folder=RESULTS/datetime.now().strftime("trust_%Y%m%d_%H%M%S_%f")
+            folder.mkdir()
+            proc=subprocess.Popen([sys.executable,"-B","-X","utf8","-u",str(ROOT/"run_trust.py"),
+                "--worker",str(folder),"--model",cfg["key"]],cwd=ROOT,stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,text=True,encoding="utf8",
+                creationflags=getattr(subprocess,"CREATE_NO_WINDOW",0))
+            self.proc=proc
+            self.trust_job=dict(state="running",message="校验本地权重",key=cfg["key"],folder=folder.name)
+            threading.Thread(target=self.monitor_eight,args=(proc,folder),daemon=True).start()
+            return self.trust_job.copy()
+
+    def monitor_eight(self,proc,folder):
+        try:
+            last=""
+            with proc.stdout:
+                for line in proc.stdout:
+                    if line.strip():
+                        last=line.strip()[-250:]
+                        fields=last.split()
+                        if len(fields)==4 and fields[0] in MODELS:
+                            with self.lock:
+                                self.trust_job.update(message=f"已完成 {fields[2]} / 1920 条回答")
+            if proc.wait():
+                raise ValueError(last or "推理失败，请检查本地模型及 CUDA")
+            from trust_analysis import analyze
+            analyze(folder)
+            with self.lock:
+                for p in folder.iterdir():
+                    if p.suffix in (".csv",".html",".json"):
+                        self.files["/results/"+folder.name+"/"+p.name]=p
+                self.trust.insert(0,folder.name)
+                self.trust_job.update(state="done",message="报告已生成")
+        except Exception as exc:
+            with self.lock:
+                self.trust_job.update(state="error",message=str(exc))
+        finally:
+            with self.lock:
+                self.proc=None
 
     def result(self, run_id):
         if run_id in self.examples:
@@ -232,10 +341,15 @@ class Handler(BaseHTTPRequestHandler):
         path = urlsplit(self.path).path
         if self.command == "POST":
             size = int(self.headers.get("Content-Length", 0))
-            if (path != "/api/run" or self.headers.get_content_type() != "application/json"
+            if (path not in ("/api/run","/api/eight","/api/eight/live") or self.headers.get_content_type() != "application/json"
                     or self.headers.get("Origin") != "http://" + host or not 0 < size <= 1024):
                 return self.reply({"error": "无效请求"}, 400)
-            return self.reply(app.launch(json.loads(self.rfile.read(size))))
+            action={"/api/run":app.launch,"/api/eight":app.eight,"/api/eight/live":app.start_eight}[path]
+            return self.reply(action(json.loads(self.rfile.read(size))))
+        if path=="/api/eight/job":
+            with app.lock:
+                status=app.trust_job.copy()
+            return self.reply(status)
         if path == "/api/overview":
             return self.reply(app.overview())
         if path == "/api/job":
@@ -265,14 +379,15 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--open", action="store_true")
+    parser.add_argument("--port", type=int, default=8765, choices=range(1, 65536), metavar="PORT")
     parser.add_argument("--worker", nargs=2)
     args = parser.parse_args()
     if args.worker:
         worker(args.worker[0], json.loads(args.worker[1]))
         return
-    url = "http://127.0.0.1:8765/"
+    url = f"http://{HOST}:{args.port}/"
     try:
-        server = LocalServer((HOST, 8765), Handler)
+        server = LocalServer((HOST, args.port), Handler)
     except OSError:
         from urllib.request import urlopen
         if args.open and json.load(urlopen(url + "api/overview", timeout=3))["main"] == MAIN.name:

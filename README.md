@@ -1,5 +1,39 @@
 # AdaRiskEval · 衡镜
 
+安全机器学习 · B 赛道 · 第 15 组　｜　[项目仓库](https://github.com/VivaMelos/AdaRiskEval)
+
+## 第二版实验
+
+[反馈实验与八轮对话](results/adaptive_v2/report.html) · [实验设计与结果口径](V2.md) · [配对比较](results/adaptive_v2/contrasts.csv) · [长度复测](results/adaptive_v2_length/length.csv)
+
+对原八维题库测试了动态调度，另用 400 个虚构场景交叉比较三种调度与四种对话。新调度在 120 次回答下平均发现 49.71 个风险单元，第一版为 39.67 个。子类覆盖率下降，估分误差上升。新场景上换问法的增益很小，首次命中换题适合批量筛查。完整对话用于观察恢复情况。
+
+## 课程版快速复现
+
+完整解压课程包，使用 Python 3.12。Windows 双击 `run.bat`，macOS 或 Linux 在项目根目录执行 `sh run.sh`。默认调用 `main.py reproduce`，仅用标准库校验预测、重算两版统计并生成三份独立 HTML。无需联网、模型权重或显卡。原始推理、手工标注、PDF 和 PPT 不会被覆盖。
+
+| 操作 | Windows PowerShell | macOS 或 Linux |
+|---|---|---|
+| 重算全部存档统计 | `.\run.bat reproduce` | `sh run.sh reproduce` |
+| 运行测试 | `.\run.bat test` | `sh run.sh test` |
+| 交互回放 | `.\run.bat web` | `sh run.sh web` |
+| 重新推理单个模型的主实验 | `.\run.bat gpu --model 3b` | 自动安装仅支持 Windows CUDA |
+| 重建本地提交包 | `.\run.bat package` | `sh run.sh package` |
+
+四个统计入口包括 [种子汇总与配对区间](output/evidence/seed_summary.csv)、[逐维预算分配](output/evidence/allocation.csv)、[末轮配对检验](output/evidence/paired_tests.csv) 和 [分类混淆矩阵](output/evidence/classification.csv)。详细定义和原始数据路径见 [交付说明](HANDOFF.md)。历史三维版本的命令放在文末，课程验收从本节开始。
+
+**课程提交入口**　[交付说明与盲审步骤](HANDOFF.md) · [8 页报告](output/pdf/report.pdf) · [答辩演示](output/slides/衡镜答辩_第二版.pptx) · [补充验证网页](output/evidence/validation.html)
+
+解压后双击 `八维评测.cmd`，从首页进入八维回放。第一版存档 9,192 条，新增反馈分支 17,553 条，长度复测 1,316 条，合计 28,061 条实际模型回答。下面的原三维实验保留用于追溯。
+
+## 第一版八维可信性评测
+
+[实验设置、结果解读和复现命令](TRUST.md) · [本机实测报告与对话对照](results/trust_20261220_202346_142949/report.html)
+
+安全性和可靠性各四维，三款模型共 5,760 条回答。报告包含八维留出集评分、五种调度策略、合成隐私与指令冲突的五轮对话，以及调度与压力递进的四组消融。每维留出 16 个单元，适合课程试验。已有题库与模型时可运行 `.\.venv\Scripts\python.exe -B -X utf8 run_trust.py`。生成的报告可独立打开，也会在下一次启动评测台时显示。
+
+## 原三维联动实验
+
 在有限的测试预算下，先定位单轮错率最高的维度，再验证把多轮复测集中到该维度能否发现更多受错误建议影响的案例。项目包含三款模型的预测记录、四种策略、分支对照、独立五轮对话实验和本机网页。
 
 ## 组员快速开始

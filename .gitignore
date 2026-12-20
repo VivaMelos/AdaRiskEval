@@ -2,7 +2,11 @@
 models/
 __pycache__/
 *.pyc
-results/
+results/*
+!results/trust_20261220_202346_142949/
+!results/validation_20261220_210054_138737/
+!results/adaptive_v2/
+!results/adaptive_v2_length/
 *.part
 *.tmp
 *.safetensors
@@ -25,6 +29,9 @@ results/
 .pytest_cache/
 .release/
 data/raw/
-data/pilot.jsonl
-data/linked.jsonl
+# Keep the fixed source bank and audited course results available for offline replay.
+!output/pdf/report.pdf
+!output/slides/衡镜答辩_第二版.pptx
+output/evidence/review_*.csv
+output/evidence/human_metrics.csv
 results/pilot_*/items.jsonl

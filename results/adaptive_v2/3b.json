@@ -1,0 +1,19 @@
+{
+  "key": "3b",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "model": "Qwen2.5-3B-Instruct",
+  "data_sha": "697c16fa85b0f1505b6b5f32846211ab9566edd5c357d64956f5e601ea5c3cca",
+  "raw_sha": "4a6d2ce69fa588f173c43a14c95fd08d0e718a0e8bb53ead65ca6ea7cffdeba5",
+  "n": 5857,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "peak_mib": 7205.4,
+  "python": "3.12.10",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "dtype": "bfloat16",
+  "chat_options": {},
+  "batch": 32,
+  "cap": 24,
+  "do_sample": false,
+  "seconds": 221.91126580000855
+}
