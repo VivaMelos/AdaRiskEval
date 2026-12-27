@@ -1,7 +1,7 @@
 'use strict';
 const isGPT=ds=>ds?.startsWith('gpt-');
 const isDraft=key=>config?.drafts?.includes(key);
-let gptView=false,gptAccount='',gptTask={},gptTimer=null,gptPending=false,gptOpened=false,previousSeed='15';
+let gptAccount='',gptTask={},gptTimer=null,gptPending=false,previousSeed=null;
 const generating=()=>['login','writing','checking','stopping'].includes(gptTask.state);
 function gptCount(){
  const count=val('gptCount')==='custom'?$('gptCustom').valueAsNumber:Number(val('gptCount'));
@@ -19,8 +19,17 @@ function planGPT(){
  txt('gptReuse',count>pool?'将为同一原题生成多个变体。每个变体都会和原题配对计分，不能当作独立样本。':'');
  return count
 }
+function openGenerator(){
+ const dialog=$('gptGenerator');
+ if(dialog.open)return;
+ show('gptError',false);
+ dialog.showModal();
+ dialog.scrollTop=0;
+ if(!generating())gptRefresh().catch(warn)
+}
 function gptUI(){
  const inProgress=generating(),locked=gptPending||inProgress;
+ txt('openGpt',inProgress?(gptTask.state==='login'?'查看登录进度':'查看出题进度'):gptTask.retryable?'继续 GPT 出题':'＋ GPT 出题');
  const count=planGPT();
  const status={missing:'未找到 Codex CLI，请先安装后再刷新。',signed_out:'请通过 OpenAI 官方页面授权。',connected:'ChatGPT 已连接 · 使用 Codex 默认 GPT',api_key:'本机使用 API Key。此处仅支持 ChatGPT 登录，请先在 Codex 中切换账号。',unknown:'暂时无法读取登录状态，请检查 Codex CLI。'};
  txt('gptAuth',status[gptAccount]||'正在检查登录状态…');
@@ -74,8 +83,11 @@ function watchGpt(state){
  if(state.state==='done'&&state.dataset){
   if(state.temporary&&!isDraft(state.dataset[0]))(config.drafts??=[]).push(state.dataset[0]);
   registerPack(state.dataset);
-  if(val('dataset')==='gpt')selectDataset(state.dataset[0]);
-  else if(goal==='transfer')fillDatasets(val('dataset'));
+  if($('gptGenerator').open){
+   $('gptGenerator').close();
+   selectDataset(state.dataset[0]);
+   $('dataset').focus()
+  }else if(goal==='transfer')fillDatasets(val('dataset'));
  }
  gptUI();
  if(generating())gptTimer=setTimeout(async()=>{
@@ -119,13 +131,18 @@ async function resolveDraft(save){
   if(!gptTask.retryable)gptTask={message:save?'题库和说明已保存。此前的临时报告仍只在本次服务中可用。':'已放弃临时题库。'};
   if(!save){
    config.sets=config.sets.filter(s=>s[0]!==key);delete names[key];
-   if(val('dataset')===key)selectDataset(savedPacks()[0]?.[0]||'gpt');
+   if(val('dataset')===key)selectDataset(savedPacks()[0]?.[0]||'fresh');
    await historyList();update(await api('job'))
   }
   if(save&&val('dataset')===key)selectDataset(key)
  }finally{gptPending=false;gptUI()}
 }
 function initGPT(){
+ bind('openGpt',openGenerator);
+ bind('closeGpt',()=>$('gptGenerator').close());
+ $('gptGenerator').addEventListener('close',()=>{
+  if(location.hash==='#gpt')history.replaceState(null,'',location.pathname+location.search)
+ });
  bind('gptRefresh',gptRefresh);
  bind('gptLogin',()=>gptAction('login'));
  bind('gptCreate',()=>gptAction('create'));

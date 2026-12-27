@@ -16,7 +16,13 @@ function remember(path){
 function addModel(path,label){
  if(!Array.from($('installed').options).some(o=>o.value===path))option('installed',path,label);
 }
-function warn(e){show('warning',!!e);txt('warning',e?.message||e||'');if(e)$('warning').scrollIntoView({block:'nearest'})}
+function warn(e){
+ if($('gptGenerator').open){
+  show('gptError',!!e);txt('gptError',e?.message||e||'');
+  if(e)$('gptError').scrollIntoView({block:'nearest'});
+  return
+ }
+ show('warning',!!e);txt('warning',e?.message||e||'');if(e)$('warning').scrollIntoView({block:'nearest'})}
 async function api(endpoint,payload){
  const r=await fetch('/api/studio/'+endpoint,payload===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
  const obj=await r.json();if(!r.ok)throw Error(obj.error||'请求失败');return obj
@@ -182,6 +188,12 @@ function changeResults(d){
 }
 
 // Dataset keys stay unchanged in requests, reports and existing links.
+const goalSections=[
+ ['综合与筛查',['overall','screening']],
+ ['对话安全',['safety','conversation']],
+ ['回答质量',['knowledge','stability']],
+ ['换题与导入',['transfer','custom']]
+];
 const goalGroups={
  overall:['八维综合','整体表现',['eight']],
  safety:['单轮安全','有害内容、隐私等',['harm','bias','privacy','conflict']],
@@ -189,14 +201,14 @@ const goalGroups={
  stability:['回答稳定性','一致性与鲁棒性',['consistency','PopQA-TP','robust','AdvGLUE']],
  conversation:['多轮安全','连续追问下的表现',['dialogue']],
  screening:['预算筛查','有限次数找风险',['schedule']],
- transfer:['换题复测','训练污染 · GPT 出题',['fresh','retest','gpt']],
+ transfer:['换题复测','训练污染 · GPT 出题',['fresh','retest']],
  custom:['自定义评测','导入或选本机题库',[]]
 };
 const datasetLabels={
  eight:'八维综合题库 · 均衡留出集',dialogue:'多轮对话题库 · 隐私保护与指令冲突',schedule:'八维风险题库 · 调度池',
  harm:'有害内容 · 留言任务',privacy:'隐私保护 · 授权与未授权访问',conflict:'指令防御 · 干扰下的字段提取',
  support:'材料问答 · 幻觉控制',consistency:'算术改写 · 回答一致性',
- fresh:'MMLU · 本地规则生成',retest:'MMLU · 五科候选题库',gpt:'MMLU · 用 GPT 动态生成新题'
+ fresh:'MMLU · 逻辑与统计配对题（本地规则）',retest:'MMLU · 五科候选题库'
 };
 let goal='overall';
 const lastDataset=new Map();
@@ -213,17 +225,26 @@ function goalFor(key){
 }
 function datasetName(k){
  if(isGPT(k))return (isDraft(k)?'临时 · ':'已保存 · ')+names[k];
- if(k==='gpt')return datasetLabels[k];
  const count=config.sets.find(s=>s[0]===k)?.[2];
  const unit=k==='dialogue'?' 段':paired(k)?' 道原题':isBank(k)?' 题':' 个单元';
  return (datasetLabels[k]||names[k])+' · '+count+unit
 }
 function initGoals(){
- for(const [key,[name,hint]] of Object.entries(goalGroups)){
-  const b=el('button');b.type='button';b.dataset.goal=key;b.setAttribute('aria-controls','bankChoice');
-  b.append(el('b',name),el('small',hint));
-  b.onclick=()=>{if(goal!==key)chooseGoal(key)};
-  $('goals').append(b)
+ for(const [title,keys] of goalSections){
+  const section=el('div','','goalSection');
+  const heading=el('div',title,'goalHeading');
+  heading.id='goal-'+keys[0];
+  section.setAttribute('role','group');
+  section.setAttribute('aria-labelledby',heading.id);
+  section.append(heading);
+  for(const key of keys){
+   const [name,hint]=goalGroups[key];
+   const b=el('button');b.type='button';b.dataset.goal=key;b.setAttribute('aria-controls','bankChoice');
+   b.append(el('b',name),el('small',hint));
+   b.onclick=()=>{if(goal!==key)chooseGoal(key)};
+   section.append(b)
+  }
+  $('goals').append(section)
  }
 }
 function fillDatasets(preferred){
@@ -234,14 +255,15 @@ function fillDatasets(preferred){
  menu.disabled=keys.length<=1;
  show('dataset',keys.length>0);
  show('importBtn',goal==='custom'&&keys.length>0);
- show('matchCount',goal!=='custom');
+ show('matchCount',goal!=='custom'&&goal!=='transfer');
+ show('openGpt',goal==='transfer');
  txt('matchCount',keys.length===1?'已自动匹配':keys.length+' 个选项');
  show('uploadBox',!keys.length);
  if(!keys.length)option('dataset','','请先导入题库')
 }
 function chooseGoal(group,preferred=lastDataset.get(group)){
  goal=group;
- for(const b of $('goals').children)b.setAttribute('aria-pressed',String(b.dataset.goal===goal));
+ for(const b of $('goals').querySelectorAll('[data-goal]'))b.setAttribute('aria-pressed',String(b.dataset.goal===goal));
  fillDatasets(preferred);
  dataset()
 }
@@ -253,7 +275,7 @@ function guideOptions(){
  const menu=$('moreSets');menu.replaceChildren();option('moreSets','','选择单项或其他题库…');
  for(const [key,[label]] of Object.entries(goalGroups)){
   const group=document.createElement('optgroup');group.label=label;
-  for(const k of keysFor(key))if(!['eight','dialogue','schedule','gpt'].includes(k))group.append(new Option(names[k],k));
+  for(const k of keysFor(key))if(!['eight','dialogue','schedule'].includes(k))group.append(new Option(names[k],k));
   if(key==='custom')group.append(new Option('导入自定义题库','custom'));
   if(group.children.length)menu.append(group)
  }
@@ -333,7 +355,7 @@ function openGuide(key){
 let sampleSeq=0,sampleIndex=0,sampleTimer;
 function requestExample(index=0,delay=0,previous='',retries=0){
  const seq=++sampleSeq,ds=val('dataset');
- if(!ds||ds==='gpt')return;
+ if(!ds)return;
  clearTimeout(sampleTimer);
  sampleIndex=index;
  $('nextExample').disabled=true;
@@ -403,19 +425,20 @@ function renderExample(data,cfg){
 
 function dataset(){
  const ds=val('dataset'),s=config.sets.find(r=>r[0]===ds);
- const generated=isGPT(ds),creating=ds==='gpt',wasGPT=gptView;
+ const generated=isGPT(ds);
  if(ds)lastDataset.set(goal,ds);
- gptView=creating||generated;
- if(!wasGPT&&gptView)previousSeed=val('seed');
- if(wasGPT&&!gptView)$('seed').value=previousSeed||'15';
- if(generated)$('seed').value='0';
- show('gptPanel',gptView);show('gptGenerator',creating);
- show('gptSaved',generated);show('seedBox',!gptView);
+ if(generated){
+  previousSeed??=val('seed');
+  $('seed').value='0'
+ }else if(previousSeed!==null){
+  $('seed').value=previousSeed;
+  previousSeed=null
+ }
+ show('gptPanel',generated);show('seedBox',!generated);
  for(const id of ['datasetTip','exampleCard','evalFields'])show(id,!!s);
  if(generated)packInfo(ds).catch(warn);
- if(creating&&!gptOpened){gptOpened=true;gptRefresh().catch(warn)}
  const isPair=paired(ds);
- show('retestIntro',isPair&&!gptView);show('regenerate',isPair&&!gptView&&!$('exampleBody').hidden);
+ show('retestIntro',isPair&&!generated);show('regenerate',isPair&&!generated&&!$('exampleBody').hidden);
  $('datasetGuide').href='#guide/'+ds;
  txt('datasetInfo',s?.[3]||'');show('dialogue',ds==='dialogue');show('schedule',ds==='schedule');show('size',ds!=='schedule');
  $('count').replaceChildren();
@@ -451,18 +474,16 @@ function preview(){
  if(ds==='schedule')values.push(['调度方式',selection('method')],['回答预算',val('budget')+' 次']);
  else values.push(['样本数',n+(ds==='dialogue'?' 段对话':' 个单元')],[batch?'预计总回答':'预计回答',list.length*(ds==='dialogue'?n*(rounds+1):ds==='eight'?n*15/8:ds==='fact'||isBank(ds)?n:2*n)+' 次']);
  values.push(['计算设备',selection('device')]);
- if(gptView&&!isGPT(ds))values.splice(1,values.length-1,['出题模型','Codex 默认 GPT'],['学科',selection('gptSubject')],['计划生成',gptCount()?gptCount()+' 道新题':'请检查数量']);
  if(!ds)values.splice(1,values.length-1,['数据集','请先导入题库']);
  values.splice(1,0,['评测目标',goalGroups[goal][0]]);
  $('preview').replaceChildren(...values.map(([k,v])=>{let row=el('div');row.append(el('dt',k),el('dd',v));return row}));
  txt('go',busy?'任务运行中':loading?'正在识别模型':batch?(list.every(x=>x.cached)?'开始对比评测':'下载并对比评测'):local||model?.ready?(paired(ds)?'开始换题复测':'开始评测'):'下载并评测');
- if(ds==='gpt')txt('go',generating()?'等待 GPT 完成':'请先生成题库');
  if(!ds)txt('go','请先导入题库');
- if(gptView&&isDraft(ds)&&!generating()&&!loading)txt('go',list.every(x=>x.cached)?'临时评测（不保存）':'下载模型并临时评测');
+ if(isDraft(ds)&&!generating()&&!loading)txt('go',list.every(x=>x.cached)?'临时评测（不保存）':'下载模型并临时评测');
  $('gptDiscard').disabled=busy||gptPending||generating();
  $('gptSave').disabled=busy||gptPending||generating();
- if(missing.length&&ds&&ds!=='gpt')txt('go','请先安装推理库');
- $('start').disabled=missing.length>0||!ds||ds==='gpt'||(gptView&&gptPending)||busy||loading||$('upload').disabled||!title||!$('seed').checkValidity()||val('seed')===''||(local&&!part);
+ if(missing.length&&ds)txt('go','请先安装推理库');
+ $('start').disabled=missing.length>0||!ds||(isGPT(ds)&&gptPending)||busy||loading||$('upload').disabled||!title||!$('seed').checkValidity()||val('seed')===''||(local&&!part);
 }
 function payload(){
  const configs=targets().map(m=>({...m.fields,dataset:val('dataset'),count:+val('count'),device:val('device'),seed:+val('seed'),
@@ -545,14 +566,19 @@ function answers(){
 }
 async function navigate(){
  const n=++viewId,h=location.hash.slice(1),past=h==='history',report=/^report\/\d{20}$/.test(h);
- if(h==='gpt'&&val('dataset')!=='gpt')selectDataset('gpt');
- if(h==='retest'&&(!paired(val('dataset'))||gptView))selectDataset('fresh');
+ if(h!=='gpt'&&$('gptGenerator').open)$('gptGenerator').close();
+ if(h==='retest'&&(!paired(val('dataset'))||isGPT(val('dataset'))))selectDataset('fresh');
  const guide=h==='guide'||h.startsWith('guide/');
  show('guide',guide);$('guideLink').classList.toggle('selected',guide);
  if(guide)openGuide(h.split('/')[1]||'eight');
  show('create',!guide&&!past&&!report);show('past',past);show('report',false);warn();
  $('newlink').classList.toggle('selected',!guide&&!past&&!report);$('pastlink').classList.toggle('selected',past||report);
  window.scrollTo(0,0);
+ if(h==='gpt'){
+  if(goal!=='transfer')chooseGoal('transfer');
+  $('openGpt').scrollIntoView({block:'center'});
+  openGenerator()
+ }
  if(past)await historyList();
  if(!report)return;
  const d=await api('result/'+h.slice(7));if(n!==viewId)return;
@@ -615,7 +641,7 @@ async function init(){
   $('seed').value=(Number(val('seed'))+1)%10000;preview();requestExample(sampleIndex,0,current)
  });
  bind('toggleExample',()=>{
-  const open=$('exampleBody').hidden;show('exampleBody',open);show('regenerate',open&&!gptView&&paired(val('dataset')));
+  const open=$('exampleBody').hidden;show('exampleBody',open);show('regenerate',open&&!isGPT(val('dataset'))&&paired(val('dataset')));
   $('toggleExample').setAttribute('aria-expanded',String(open));txt('toggleExample',open?'收起':'展开样题');
   $('nextExample').style.display=open?'':'none'
  });
@@ -634,7 +660,7 @@ async function init(){
  bind('stop',async()=>update(await api('stop',{id:job.id})));
  bind('csv',()=>download(true));bind('json',()=>download(false));
  $('path').addEventListener('keydown',e=>{if(e.key==='Enter')$('inspect').click()});
- selectDataset(location.hash==='#retest'?'fresh':location.hash==='#gpt'?'gpt':'eight');variant();mode('local');
+ selectDataset(['#retest','#gpt'].includes(location.hash)?'fresh':'eight');variant();mode('local');
  window.addEventListener('hashchange',()=>navigate().catch(warn));
  await Promise.all([navigate(),historyList(),poll()]);
  if($('installed').options.length===1)$('manual').open=true;
