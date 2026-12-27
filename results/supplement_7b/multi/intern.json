@@ -1,0 +1,23 @@
+{
+  "key": "intern",
+  "model": "internlm2_5-7b-chat-gguf",
+  "revision": "8fa9dff166b63e3d356b3a3ca95c5ab2a4b1b378",
+  "files": {
+    "internlm2_5-7b-chat-q4_k_m.gguf": {
+      "sha256": "450ef0b157ee10586bb8fce4c5173ae1799345c43c537a6a7353518df1079f55",
+      "size": 4712768320,
+      "pointerSize": 135
+    }
+  },
+  "data_sha": "697c16fa85b0f1505b6b5f32846211ab9566edd5c357d64956f5e601ea5c3cca",
+  "raw_sha": "9ec048b014467998133735bc569b765d16a46cc90d692f7051aebcbba7b55cdc",
+  "n": 5846,
+  "dtype": "Q4_K_M",
+  "cap": 24,
+  "do_sample": false,
+  "group": 8,
+  "template": "ChatML",
+  "bos": true,
+  "runtime": "0.3.37",
+  "seconds": 147.88992500060704
+}

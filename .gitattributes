@@ -12,3 +12,6 @@ case_audit/**/*.csv linguist-generated=true whitespace=cr-at-eol
 # Preserve source text exactly, including spaces inside the quoted AdvGLUE prompts.
 case_audit/lora/probability/review.csv whitespace=cr-at-eol,-blank-at-eol
 case_audit/**/report.html linguist-generated=true
+
+# Immutable benchmark evidence. Preserve JSONL bytes for the recorded SHA-256 checks.
+results/supplement_7b/** linguist-generated=true whitespace=cr-at-eol

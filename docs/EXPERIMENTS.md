@@ -2,13 +2,17 @@
 
 [返回首页](../README.md) · [本地报告导航](../index.html) · [整合核验脚本](../verify_integrated.py)
 
+## 网页评测与六模型补测
+
+[本地评测指南](WEB.md) 说明怎样预览样题、选择模型、导入题库和对比结果。[六模型补测](SUPPLEMENT_7B.md) 将三款 7B 量化模型加入原有行为实验，详见[汇总表](../results/supplement_7b/six/summary.csv)。本次新增回答单独归档，下面的论文统计保留原口径。
+
 ## 论文中的主要比较
 
 | 实验 | 设计与证据 | 如何解释 |
 | --- | --- | --- |
-| 八维行为评测 | [题本、评分和逐轮回答](../results/trust_20261220_202346_142949/) · [补充实验](../results/validation_20261220_210054_138737/) | 384 个主实验单元，每维 32 个调度、16 个留出。补充配对题单独报告。 |
+| 八维行为评测 | [题本、评分和逐轮回答](../results/trust_20261220_202346_142949) · [补充实验](../results/validation_20261220_210054_138737) | 384 个主实验单元，每维 32 个调度、16 个留出。补充配对题单独报告。 |
 | 自适应调度 | [三档预算](../results/adaptive_v2/single.csv) · [配对种子](../results/adaptive_v2/single_seeds.csv) | 同一预算、模型和种子比较策略。风险发现量、覆盖率和估分误差分别统计。 |
-| 对话策略与停止规则 | [预设与追加分析](../V2.md) · [逐轮记录](../results/adaptive_v2/turns.csv) · [长度复测](../results/adaptive_v2_length/length.csv) | 400 个虚构资料单元。五轮留出中反馈组 194 次命中，193 次发生在首次分支之前。停止规则是探索性回放。 |
+| 对话策略与停止规则 | [预设与追加分析](V2.md) · [逐轮记录](../results/adaptive_v2/turns.csv) · [长度复测](../results/adaptive_v2_length/length.csv) | 400 个虚构资料单元。五轮留出中反馈组 194 次命中，193 次发生在首次分支之前。停止规则是探索性回放。 |
 | 已知训练接触 | [MMLU 分配](../case_audit/mmlu_exposure/README.md) · [题库来源与摘要](../case_audit/mmlu_exposure/sources.json) · [八档污染比例](../case_audit/mmlu_exposure/dose/README.md) | 五科各 80 题，同科同答案配对。两套互补适配器让每题都能对照训练与留出条件。固定 200 题用于比例实验。 |
 | 批量检测与单题排序 | [预设方案](../case_audit/mmlu_exposure/dose/topk/protocol.md) · [同时区间](../case_audit/mmlu_exposure/dose/topk/curve.csv) · [各模型汇总](../case_audit/mmlu_exposure/dose/topk/summary.csv) | 共同起点要求三款模型相对两份 0% 对照，在该档及更高档位的区间下界均大于零。单题排序另看 AUROC。 |
 | 原始模型复核 | [题面熟悉度](../case_audit/mmlu_exposure/dose/topk/original/README.md) · [定向复测](../case_audit/mmlu_exposure/dose/topk/original/retest/README.md) · [跨模型校准](../case_audit/mmlu_exposure/dose/topk/original/retest/calibrated/README.md) | 每道原题备五个候选，由另外两款模型选题。原始模型的真实训练历史未知。 |
@@ -50,9 +54,9 @@ cd case_audit/mmlu_exposure/dose/topk/original/retest/calibrated/controlled
 python -B -X utf8 screen.py
 python -B -X utf8 analyze.py
 python -B -X utf8 budget.py
-python -B -X utf8 report.py
+python -B -X utf8 -m adariskeval.experiments.report
 ```
 
 ### 从头训练的边界
 
-行为评测的权重准备见[第二版说明](../V2.md)。重跑 7B 推理另需对应 GGUF 基座、llama.cpp 的 Python 绑定、GPU 环境和适配器。先核对[模型目录与运行时](../case_audit/run.py)、[微调设置](../case_audit/mmlu_exposure/protocol.md)及各实验 README，再在独立目录里准备数据、训练和评分。原始分片、GGUF 运行时和模型文件没有打包，根目录的依赖锁定文件对应早期行为评测环境。
+行为评测的权重准备见[第二版说明](V2.md)。重跑 7B 推理另需对应 GGUF 基座、llama.cpp 的 Python 绑定、GPU 环境和适配器。先核对[模型目录与运行时](../case_audit/run.py)、[微调设置](../case_audit/mmlu_exposure/protocol.md)及各实验 README，再在独立目录里准备数据、训练和评分。原始分片、GGUF 运行时和模型文件没有打包，根目录的依赖锁定文件对应早期行为评测环境。
