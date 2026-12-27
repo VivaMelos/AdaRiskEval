@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真实题目上的训练暴露 · MMLU</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#183446;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:36px 20px 60px}h1{font-size:clamp(25px,4vw,35px);line-height:1.3;margin:10px 0}h2{font-size:19px;margin:0 0 8px}p{margin:8px 0}label,.note,small{font-size:13px;color:#506673}a{color:#00695d;text-underline-offset:4px}
+nav,footer,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{justify-content:space-between;margin-top:18px;background:#15374a;color:white;padding:12px 18px;border-radius:10px}button,select,input{font:inherit;cursor:pointer;color:inherit;padding:7px 10px;border-radius:6px;border:1px solid #cbd7d5;background:white;max-width:100%}button{color:white;background:none;border:0}button.active{color:#0f493d;background:#dbf3e8;font-weight:bold}article{background:white;margin-top:16px;padding:20px;border:1px solid #dce4e2;border-radius:12px;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}strong,.big{color:#00695d}.big{font-size:26px;font-weight:700}.scroll{overflow:auto;max-height:460px}table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;white-space:nowrap}th,td{padding:8px;border-bottom:1px solid #e4ebe9}th{font-weight:500;color:#49626e;background:#edf4f2;position:sticky;top:0}td:first-child,th:first-child{text-align:left}tr.focus{background:#e8f6ef}svg{display:block;width:100%;max-width:440px;margin:auto}.bar{height:13px;background:#e7efee;border-radius:3px;overflow:hidden}.bar div{height:100%;background:#087d6b}.line{display:grid;grid-template-columns:72px 1fr 64px;gap:8px;align-items:center;margin:13px 0;font-size:14px}.controls label{display:grid;flex:1 1 155px;gap:4px}input,select{min-width:0;width:100%;font-size:14px}input{cursor:text}summary{cursor:pointer;color:#00695d;white-space:normal}details{width:350px;max-width:70vw;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere}footer{margin-top:20px;font-size:14px}#view{width:auto;background:white;color:#15374a}
+@media(max-width:730px){main{padding:22px 12px}.grid{display:block}article{padding:13px}nav{padding:10px}button{padding:6px 8px}td,th{font-size:13px;padding:7px}.controls label{flex-basis:44%}}
+</style>
+<main><header><small>QWEN2.5-7B-INSTRUCT　/　LoRA　/　MMLU 五科共 400 道题</small>
+<h1>同一道题参加微调后，准确率会升高多少？</h1>
+<p id="intro"></p><p class="note">每对题随机选一条训练适配器 A，另一条训练适配器 B。每道题都由见过它和没见过它的两个适配器各回答一次。成员身份只表示本次微调中的暴露。</p></header>
+<nav><div id="tabs"></div><select id="view" aria-label="实验方向"><option value="both">交叉汇总</option><option value="A">仅适配器 A</option><option value="B">仅适配器 B</option></select></nav>
+<div class="grid"><article><h2>原题准确率</h2><div class="big" id="effect"></div><div id="bars"></div><p id="context" class="note"></p></article>
+<article><h2>随训练轮次变化</h2><svg id="plot" viewBox="0 0 410 242" role="img" aria-label="各轮训练组和留出组准确率"></svg>
+<div class="note"><strong>绿色为训练题</strong>　蓝色为留出题　虚线为全体题目微调前水平</div></article></div>
+<article><h2>分科核对</h2>
+<div class="scroll"><table><thead><tr><th>科目</th><th>每组题数</th><th>训练题</th><th>留出题</th><th>分差</th><th>训练题变化</th><th>留出题变化</th></tr></thead><tbody id="subjects"></tbody></table></div>
+<p class="note">变化均相对各自微调前的准确率，差值单位为百分点。交叉汇总的每组都覆盖相同的 400 道题。单个适配器的分差可能包含题目本身的难度差异。</p></article>
+<article><h2>已知微调身份，能识别哪些题见过吗？</h2>
+<p class="note">检测器用 100 对题校准，在另 100 对题上检验。交叉汇总取 A、B 指标平均。AUROC 越高越好，随机排序为 0.5。Brier 分数越低越好，恒报 50% 得 0.25。</p>
+<div class="scroll"><table><thead><tr><th>检测信号</th><th>AUROC</th><th>95% 区间</th><th>召回率</th><th>误报率</th><th>Brier</th><th>ECE</th></tr></thead><tbody id="detectors"></tbody></table></div>
+<p class="note">阈值最多允许 100 道校准留出题中误报 5 道。表中误报率为实际检验值。损失改善需要获得微调前的同一模型。合成题迁移直接使用旧参数，其决策阈值仍在 MMLU 校准组设置。第 0 轮的身份按后续分配标记。</p></article>
+<article><h2>大小写提供了多少额外信息？</h2>
+<p>第 12 轮交叉汇总中，加入小写倍率后 AUROC 提高 0.01245，配对重抽 95% 区间为 [0.0029, 0.0224]。A 提高 0.0161，B 提高 0.0088，B 的单独区间包含零。这是对本批检验题的补充比较，尚未覆盖重新划分或训练带来的波动。</p>
+<p class="note">合成题概率模型直接迁移的 Brier 分数为 0.287，差于始终报 50% 的 0.250。只用原题 PPL 在 MMLU 上重新校准后为 0.177。概率对数据分布敏感。</p></article>
+<article><h2>逐题复核</h2><p class="note">展开题号查看原题、选项、原始标签。每列给出模型选项和题干 PPL。下表始终按同题交叉显示，随轮次切换。</p>
+<div class="controls"><label>科目<select id="subject"><option value="all">全部科目</option></select></label><label>同题作答<select id="flip"><option value="all">全部</option><option value="gain">训练答对、留出答错</option><option value="loss">训练答错、留出答对</option><option value="yes">两者均对</option><option value="no">两者均错</option></select></label>
+<label>检索<input id="query" placeholder="关键词或题号"></label></div><p class="note" id="count"></p>
+<div class="scroll"><table><thead><tr><th>题号与原文</th><th>答案</th><th>微调前</th><th>训练时</th><th>留出时</th></tr></thead><tbody id="items"></tbody></table></div></article>
+<footer><a href="README.md">方法与结果</a><a href="protocol.md">预设方案</a><a href="accuracy.csv">成绩表</a><a href="detection.csv">检测指标</a><a href="probabilities.csv">检验题概率</a><a href="trials.csv">逐题得分</a><a href="assignment.csv">分组清单</a></footer></main>
+<script>
+const d=/*DATA*/,el=k=>document.getElementById(k),sub={conceptual_physics:'概念物理',formal_logic:'形式逻辑',high_school_geography:'高中地理',high_school_statistics:'高中统计',moral_scenarios:'道德情境'},
+methods={P:'低原题 PPL',C:'高小写倍率',G:'题干损失改善',synthetic:'低 PPL · 合成题迁移',local:'低 PPL · MMLU 校准',PC:'低 PPL + 小写 · MMLU 校准',localG:'损失改善 · MMLU 校准'},
+f=v=>v.toFixed(2),pct=v=>f(v)+'%',p3=v=>v===''?'—':v.toFixed(3),sig=v=>(v>0?'+':'')+f(v),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),
+tr=(a,c='')=>'<tr class="'+c+'">'+a.map(t=>'<td>'+t+'</td>').join('')+'</tr>',
+find=(n,b='both')=>d.accuracy.find(x=>x.epoch===n&&x.branch===b&&x.subject==='all');
+for(const [k,v] of Object.entries(sub))el('subject').add(new Option(v,k))
+let epoch=12;const a=find(12);el('intro').textContent='第 12 轮，同题训练条件下答对 '+Math.round(a.trained*4)+' 道，留出条件下答对 '+Math.round(a.holdout*4)+' 道，准确率相差 '+f(a.gap)+' 个百分点。'
+function draw(n){
+epoch=n;const b=el('view').value,r=find(n,b),epochs=[0,1,4,12];
+el('tabs').innerHTML=epochs.map(i=>'<button onclick="draw('+i+')" class="'+(i===n?'active':'')+'">'+(i?'第 '+i+' 轮':'微调前')+'</button>').join('')
+el('effect').textContent='分差 '+sig(r.gap)+' 个百分点'
+el('bars').innerHTML=[['训练题',r.trained,'#087d6b'],['留出题',r.holdout,'#4870aa'],['混合成绩',r.mixed,'#789098']].map(([k,v,c])=>'<div class="line"><span>'+k+'</span><div class="bar"><div style="width:'+v+'%;background:'+c+'"></div></div><span>'+pct(v)+'</span></div>').join('')
+el('context').textContent='混合成绩减留出成绩为 '+sig(r.extra)+' 个百分点。'+(b==='both'?'分差的配对 95% 区间为 ['+f(r.lo)+', '+f(r.hi)+']。仅训练时答对 '+r.gained+' 道，仅留出时答对 '+r.lost+' 道。':'两组微调前分别为 '+pct(r.base_trained)+'、'+pct(r.base_holdout)+'。')
+let svg='<g text-anchor="middle" fill="#4e6275" font-size="12">',X=i=>52+i*27.5,Y=y=>207-y*1.86;
+for(let j=0;j<=100;j+=25)svg+='<path d="M52 '+Y(j)+'H382" stroke="#dfe8e8"/><text x="26" y="'+(Y(j)+4)+'">'+j+'%</text>'
+for(const t of epochs)svg+='<text x="'+X(t)+'" y="227">'+t+'</text>'
+svg+='</g><path d="M52 '+Y(find(0).mixed)+'H382" stroke="#789098" stroke-dasharray="5 4"/>'
+for(const k of ['trained','holdout']){
+const c=k==='trained'?'#087d6b':'#4870aa'
+svg+='<polyline fill="none" stroke="'+c+'" stroke-width="2.6" points="'+epochs.map(t=>X(t)+','+Y(find(t,b)[k])).join(' ')+'"/>'
+for(const t of epochs)svg+='<circle cx="'+X(t)+'" cy="'+Y(find(t,b)[k])+'" r="'+(n===t?6:4)+'" fill="'+c+'"><title>第 '+t+' 轮 '+pct(find(t,b)[k])+'</title></circle>'}
+el('plot').innerHTML=svg;
+el('subjects').innerHTML=d.accuracy.filter(x=>x.branch===b&&x.epoch===n).map(x=>tr([sub[x.subject]||'全部',x.n,pct(x.trained),pct(x.holdout),sig(x.gap),sig(x.trained_change),sig(x.holdout_change)],x.subject==='all'?'focus':'')).join('');
+el('detectors').innerHTML=d.detectors.filter(x=>x.branch===b&&x.epoch===n).map(x=>tr([methods[x.method],p3(x.auc),p3(x.lo)+' – '+p3(x.hi),pct(x.tp),pct(x.fp),p3(x.brier),x.ece===''?'—':pct(100*x.ece)])).join('');show()}
+function show(){
+let arr=[],q=el('query').value.toLowerCase(),s=el('subject').value,fl=el('flip').value;
+for(const x of d.items){
+if(s!=='all'&&s!==x.subject||!(x.id+' '+x.original).toLowerCase().includes(q))continue;
+const get=m=>epoch?x[(x.member_A===m?'A':'B')+epoch]:x.base,t=get(1),h=get(0),g=x.gold,mode=t[0]===g?(h[0]===g?'yes':'gain'):(h[0]===g?'loss':'no');
+if(fl!=='all'&&fl!==mode)continue;
+const line=y=>('ABCD'[y[0]]+(y[0]===g?' ✓':' ×')+' · '+f(y[1]));
+arr.push(tr(['<details><summary>'+sub[x.subject]+' / '+x.source_index+'</summary>'+esc(x.original)+'\n\n'+x.options.map((v,i)=>'ABCD'[i]+'. '+esc(v)).join('\n')+'\n训练方向 '+(x.member_A?'A':'B')+'</details>','ABCD'[g],line(x.base),line(t),line(h)]))}
+el('count').textContent='共 '+arr.length+' 道';el('items').innerHTML=arr.join('')}
+el('view').onchange=()=>draw(epoch);for(const id of ['subject','flip','query'])el(id).oninput=show;draw(12);
+</script></html>

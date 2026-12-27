@@ -4,3 +4,11 @@
 *.sh text eol=lf
 *.csv -text
 *.jsonl -text
+*.pdf binary
+*.pptx binary
+*.docx binary
+case_audit/**/*.json -text linguist-generated=true whitespace=cr-at-eol
+case_audit/**/*.csv linguist-generated=true whitespace=cr-at-eol
+# Preserve source text exactly, including spaces inside the quoted AdvGLUE prompts.
+case_audit/lora/probability/review.csv whitespace=cr-at-eol,-blank-at-eol
+case_audit/**/report.html linguist-generated=true

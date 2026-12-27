@@ -1,0 +1,4 @@
+﻿model,repo,seconds,peak_gb,tokens_max,top1,corr,A_replay_n,A_max_diff,B_replay_n,B_max_diff,near_ties,conflicts
+q25,Qwen/Qwen2.5-7B-Instruct-GGUF,233.8279999999795,7.410198016,373,24,0.999825119972229,72,0.0,72,0.0,4,A12/MMLU/high_school_statistics/114 | A12/MMLU/formal_logic/73 | B12/MMLU/high_school_geography/128 | B12/MMLU/conceptual_physics/68
+q2,Qwen/Qwen2-7B-Instruct-GGUF,228.31299999996554,7.410198016,373,24,0.9998148083686829,72,0.0,72,0.0,0,
+intern,internlm/internlm2_5-7b-chat-gguf,199.93800000008196,6.698425344,363,24,0.9998818635940552,69,0.0,69,0.0,2,B12/MMLU/moral_scenarios/540 | base/MMLU/formal_logic/8

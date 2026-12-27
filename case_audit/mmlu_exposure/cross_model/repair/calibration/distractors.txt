@@ -1,0 +1,119 @@
+0|Boron-12|Beryllium-12|Helium-10
+1|Neon|Helium|The same mean speed for neon and argon
+2|It accumulates in the hotter sample as thermal equilibrium is approached.|It becomes fully convertible into work without any other change.|It stays confined to the faster atoms of the original hot sample.
+3|An atmosphere of pure nitrogen|A chamber filled with a clear liquid|A block of solid ice in contact with both surfaces
+4|A steady shift of both frequencies by the same amount|Equal attenuation of the two waves in air|A permanent change in the natural frequencies of the forks
+5|It shrinks in proportion to the emitted wavelength.|It stays fixed because the pulses travel at light speed.|It becomes shorter because each pulse travels farther.
+6|An absence of long-range order in the positions of its ions|The ability to resist a change in volume under pressure|A completely random arrangement of neighboring ions
+7|Alternating eastward and westward motion|Motion east at the pulse speed|Steady motion in the opposite direction to the pulse
+8|It is the same because the capsule is stationary at the surface.|It is larger because oil exerts a force upward.|It equals the density of the oil multiplied by the ratio of total to submerged volume.
+9|g/2|g/3|2g/3
+11|South, opposite the pressure maximum|East, transverse to the maximum|The minimum stays fixed while the maximum advances
+12|A different ratio of a local ruler's length to that of an identical ruler beside it|A change in the round-trip light speed measured with onboard instruments|A systematic slowing of one of two identical clocks fixed side by side
+13|Periodic pressure peaks without any falls below ambient pressure|Constant pressure with a periodically changing density only|A permanent decrease in pressure following the first compression
+14|53.8%|65%|2.86%
+15|24 microcoulombs|36 microcoulombs|96 microcoulombs
+16|Refraction at the source|Destructive interference within the fork|Beats between frequencies far apart
+18|A longitudinal wave in air|A compression pulse in a fluid|A sound wave with purely longitudinal displacement
+19|Its pull is opposite the displacement at all times.|The tension changes the magnitude of the velocity at a constant rate.|The fixed radius makes the force tangential.
+20|Magenta|Yellow|Blue
+21|Driving turbine blades directly with the fragments|Producing an electric current directly in the fuel rods|Compressing steam mechanically in the generator
+22|Rotating the ring about its symmetry axis in a uniform steady field|Moving it along the field inside a uniform steady region|Reversing the labels assigned to the ring's two faces
+23|Root mean square speed|Most probable speed|Mean magnitude of momentum
+24|Each frame has different laws of mechanics but identical laws of optics.|Only the frame fixed to the ground obeys Newton's first law.|A closed mechanical experiment can identify an absolute rest frame.
+25|Unchanged frequency and lower sound speed|Unchanged frequency and unchanged sound speed|Lower frequency and proportionally higher sound speed
+27|8 cm|12 cm|15 cm
+28|12 seconds|14 seconds|17 seconds
+29|Its speed remains constant while its direction gradually changes.|It travels north with decreasing speed until its momentum runs out.|It accelerates north because the original impulse continues to act.
+31|One quarter as tall|Half as tall|Unchanged
+32|Three times as great|Nine times as great|One third as great
+34|It increases by the photon energy.|Only the energy of the surrounding gas changes.|The excited and final levels have equal energy.
+35|17.5 percent|32.5 percent|35 percent
+36|Raising the pressure alone at fixed temperature in the ideal gas limit|Increasing the source amplitude in the linear regime|Shortening the wavelength at fixed air temperature
+37|1/4|2|4
+38|0.05 s|0.50 s|5.00 s
+39|The mass of the section initially disturbed|The same set of rope particles traveling with the pulse|A parcel of rope material traveling at the wave speed
+40|Hnm|~Hmn|Hmn • Hnm
+41|Ana or Bo runs. Some singers run. Ana sings. So Ana does not run.|Ana or Bo runs. No singers run. Ana sings. So Bo does not run.|Ana or Bo runs. No singers run. Ana does not sing. So Ana runs.
+42|The bridge is unsafe.|The bridge must be repaired before the lane opens.|A closed lane implies an unsafe bridge.
+44|(∃x)(Mx • ~Px)|(∀x)(Mx ⊃ Px)|(∃x)(Px ⊃ Mx)
+45|Tkm|~Tmk|Tmk • Tkm
+47|(E ⊃ T) ∨ (S ⊃ G)|(E ⊃ T) ∨ (~S ≡ G)|(T ⊃ E) ∨ (G ⊃ ~S)
+48|(S ≡ C) ∨ (B ⊃ P)|(C ⊃ S) ∨ (B ⊃ P)|(S ⊃ C) ∨ (P ⊃ B)
+49|(∀x)(Vx ⊃ Bx)|(∃x)(Bx • Vx)|(∀x)(Bx ≡ Vx)
+51|~(O ⊃ S) ∨ (F ≡ ~L)|(~S ⊃ O) ∨ (F ≡ ~L)|(O ⊃ ~S) ∨ (F ≡ L)
+56|R ∨ (H • L)|(R • H) ∨ L|R ∨ ~(H ∨ L)
+57|~(Dl ∨ Dg)|Dl ≡ Dg|(Dl ∨ Dg) • ~(Dl • Dg)
+60|(∀x)[Tx ⊃ (∀y)(Hy ⊃ Eyx)]|(∀x)[Tx ⊃ (∃y)(Hy • Exy)]|(∃x)[Tx • (∀y)(Hy ⊃ Exy)]
+61|Osb|~Obs|Obs ∨ Osb
+62|Every poet reads some novelist.|There is a novelist read by every poet.|At least one poet reads no novelist.
+63|~(P ∨ S)|Q ∨ R|~S
+66|Jo calls if Kai visits.|Jo does not call if Kai visits.|If Jo does not call, Kai visits.
+67|Mr ≡ Ml|Mr ∨ Ml|~(Mr • Ml)
+69|[U ∨ (R • S)] ⊃ A|A ⊃ [(U ∨ R) • S]|[(U ∨ R) • S] ≡ A
+70|(∃x)[(Yx • Cx) • (∃y)(Ny • Ryx)]|(∃x)[(Yx • Nx) • (∃y)(Cy • Ryx)]|(∀x)[Cx ⊃ (∃y)(Ny • Rxy)]
+71|(∀x)(Bx ⊃ Ix)|(∃x)(Bx ⊃ Ix)|(∃x)(Bx • ~Ix)
+73|(B ⊃ ~D) ∨ (C ⊃ F)|~(B ⊃ D) ∨ (F ⊃ C)|~(D ⊃ B) ∨ (C ⊃ F)
+80|A refrigerated depot serving the isolated district only|An upgrade of machinery for processing the harvest on individual farms|A program to increase yields without improving market access
+81|German|French|Japanese
+82|A flow of seasonal workers across regions|Teaching the language in newly established regional schools|Migration along an established transportation corridor
+83|Romance|Baltic|Celtic
+84|Iceland|Cyprus|Sri Lanka
+85|A proportional symbol map using circles for individual cities|An isoline map of elevation|A dot distribution map with one dot per thousand residents
+86|A commuting flow|A pastoral migration|A movement of refugees
+87|An economy of scale|A positive production externality|A comparative advantage in manufacturing
+88|Colonial annexation|Political unification with a larger state|Economic integration within the existing state
+89|Western France and southern England|Northwestern Spain and northern Portugal|Eastern Spain and the Balearic Islands
+90|Burgess's concentric zone model|The classic sector model centered on a single CBD|A single-center bid rent model
+91|The World Trade Organization|The African Union|The Association of Southeast Asian Nations
+92|A dialect boundary|A language family|A written alphabet
+93|Restricting seed exchanges between regions|Raising the cost of traveling to demonstration farms|Reducing contact between farmers and extension workers
+94|Independent invention in isolation|Industrial agglomeration|Residential succession
+95|A new pedestrian district in the city center|A limit on new highway connections to undeveloped land|A toll increase on all radial roads during peak periods
+96|They require local languages to be replaced by a global language.|They prevent any local variation in storytelling.|They remove historical references from community life.
+97|WTO|OPEC|USMCA
+98|Zone of transition|Zone of working-class homes|Commuter zone
+99|Complete loss of the family's original identity|Cultural isolation from the host society|Residential segregation
+100|Preservation of local angles|Equal distance between all pairs of points|A constant scale everywhere in all directions
+101|A primary school|A family grocery store|A hair salon
+102|Commercial to subsistence production|Market gardening to pastoral nomadism|Plantation agriculture to shifting cultivation
+103|Recruitment by employers abroad|The availability of family housing overseas|A grant offered to newcomers by the destination city
+104|Northern and western Europe|The British Isles and Scandinavia|The Iberian Peninsula and western France
+105|Chile|Argentina|Colombia
+106|The first agricultural revolution|The mid-twentieth-century Green Revolution|The contemporary shift to satellite-guided farming
+107|High transportation costs to international shipping routes|An absence of maritime trade infrastructure|Complete isolation from global supply chains
+108|Germanic|Celtic|Slavic
+109|Suppressing the use of native terms in public media|Eliminating the need for a written standard|Increasing reliance on imported vocabulary
+110|Reducing paperwork for component imports|Providing access to bonded warehouses|Improving access to port facilities
+111|A migration barrier preventing any move|An involuntary return to the place of origin|A periodic labor migration
+112|A residential commuter village|A traditional metropolitan CBD|A primate national capital
+113|Intracity administrative boundaries|Local school district boundaries|Boundaries between city wards
+114|Scheduled container shipping|A bulk carrier|An inland barge
+115|Uralic|Afro-Asiatic|Sino-Tibetan
+116|Producing plywood from logs|Processing pulp into paper|Manufacturing furniture from timber
+117|Greenland|Scotland|Puerto Rico
+118|Religious revival|Religious conversion|The establishment of a theocracy
+119|A farming community with ample reserves and rising yields|A coastal community with dependable imports and stable purchasing power|A rural area where food output is growing faster than population
+121|44 and 14|44 and 7|22 and 5
+122|Yes, it is always 0.16.|Yes, it is always 0.12.|Yes, it is always 0.24.
+124|0.0013|0.0250|0.9772
+125|0.955|0.977|0.841
+126|It increases by about 24%.|It decreases by about 24%.|It increases by about 73%.
+127|It increases by $0.018.|It increases by $180.|It increases by $1,800.
+129|0.30|0.35|0.625
+130|I and III only|II and III only|I, II and III
+132|67|70|72
+133|18.20|13.49|9.10
+135|600|625|2401
+138|508.0 g|508.2 g|508.3 g
+139|0.70, 0.60, 0.70|0.70, 0.50, 0.60|0.60, 0.70, 0.50
+140|−2.7|1.7|2.7
+142|2|0.25|0.5
+143|0.18|0.09|0.91
+144|Zero because both standard deviations are positive|One because the second scores are identical|Negative one because the covariance is negative
+146|$23 and $4|$23 and $8|$25 and $4
+148|455|488|499
+150|They are mutually exclusive and independent.|They are mutually exclusive but dependent.|They are neither mutually exclusive nor independent.
+151|It is divided by four.|It is multiplied by two.|It is unchanged.
+154|7|8|0.075
+156|It falls to one fourth of its previous value.|It becomes twice its original value.|It remains fixed at its original value.

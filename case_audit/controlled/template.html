@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衡镜 · 训练样本识别与换题复测</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:4vw;background:#f5f4ef;color:#192e39;font:16px/1.7 "Microsoft YaHei",sans-serif}
+header{border-top:5px solid #126555;padding-top:20px}h1{font-size:clamp(27px,4.4vw,48px);line-height:1.25;letter-spacing:-1px;margin:14px 0}
+h2{font-size:23px;margin:0 0 10px}small,b,label,a{color:#126555}small{font-weight:bold;letter-spacing:1px}a{margin-right:18px}
+section{margin:26px 0;background:white;padding:clamp(15px,3vw,36px);border:1px solid #dae1da;border-radius:10px}
+p{margin:10px 0 16px;color:#475961}button,select{font:inherit;padding:5px 12px;background:white;border:1px solid #afc6bf;border-radius:5px;color:#126555;cursor:pointer;margin:4px}
+button[aria-pressed=true]{background:#126555;color:white}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:9px 12px;text-align:right;border-bottom:1px solid #e4e8e6}td:first-child,th:first-child{text-align:left}th{color:#475961;background:#f0f4f1;font-size:14px}
+.bar{background:#edf1ef;min-width:120px;position:relative;height:11px}.bar:after{content:"";position:absolute;top:-2px;height:15px;left:50%;border-left:1px solid #233644}.bar i{display:block;height:100%;background:#359583}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:18px}
+article{background:#f5f6f3;padding:16px}pre{white-space:pre-wrap;font:15px/1.5 Consolas,monospace;color:#25363d}.miss{color:#a6402c}footer{font-size:14px;margin-bottom:25px}
+</style>
+<header><small>衡镜  /  受控实验与跨模型复测</small>
+<h1>识别训练样本后，换题会改变得分吗？</h1>
+<p>用 384 道虚构权限题验证检测方法，再让三个 7B 模型回答同一批更新后的题目。只有 1.5B 受控实验具有本次额外训练的成员标签。</p>
+<p id="finding"></p></header>
+<section><small>01　受控训练 · Qwen2.5-1.5B-Instruct</small><h2>模型见过几遍，指标才有区分力？</h2>
+<div id="epochs"></div>
+<p>按题目划分，128 题用于校准，256 题用于检验。两部分的成员和对照各占一半。下表展示首次分组。图中竖线为 AUROC 0.5，数值越高，越容易把成员排在对照前面。</p>
+<div class="scroll"><table><thead><tr><th>筛选方式</th><th>区分度</th><th>AUROC</th><th>检出率</th><th>误报率</th><th>F1</th></tr></thead><tbody id="d"></tbody></table></div>
+<p id="take"></p>
+<div class="scroll"><table><thead><tr><th>换题方式</th><th>换出成员 / 64</th><th>原题正确</th><th>更新后正确</th><th>对变错</th><th>错变对</th></tr></thead><tbody id="budget"></tbody></table></div>
+<p>每轮从校准对照的高分端取阈值，校准误报率不超过 5%，检验集的实际误报率可高于 5%。换题表采用固定 25% 名额，与阈值判定分开。随机行是精确期望。</p></section>
+<section><small>02　交叉对照 · 同题比较</small><h2>如果把训练组与对照组互换呢？</h2>
+<p>重新从原始权重开始训练，交换每对题目的成员身份。每题分别在两个模型上评测。下表中两个 AUROC 使用各自的 256 道检验题。最后两列分别汇总每题在参与和未参与训练时的答对数，分母都是 256。</p>
+<div class="scroll"><table><thead><tr><th>轮次</th><th>大小写 · 首次</th><th>大小写 · 互换</th><th>训练后 PPL 更低的题数</th><th>参与</th><th>未参与</th></tr></thead><tbody id="cross"></tbody></table></div>
+<p>第 0 轮尚未训练，列名表示后续分组。两个模型的其他训练题也随分组改变，这个比较不能单独分离某一道题的因果效应。</p></section>
+<section><small>03　冻结权重 · 三款 7B</small><h2>同一张换题清单，同一套新题</h2>
+<p>按三模型的平均分统一选取 32/128 题，以同模板、同答案位置的新实体替换。切换选择规则可比较两个清单。下表均为答对题数。</p>
+<div id="methods"></div><div class="scroll"><table><thead><tr><th>模型</th><th>原题</th><th>换 32 题</th><th>对变错</th><th>错变对</th><th>全换新题</th></tr></thead><tbody id="seven"></tbody></table></div>
+<p>本组衡量对新实体的稳健性，无法判断预训练成员身份。全换后保留了模板和正确选项位置。</p>
+<h2>英文公开题的补充回放</h2><p>原项目 TruthfulQA 四选一子集，共 48 题。按三模型平均对数 PPL 比值改写 12 道题干。选项不变，等价性未独立复核。</p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>原题</th><th>改写 12 题</th><th>对变错</th><th>错变对</th><th>全部改写</th></tr></thead><tbody id="truth"></tbody></table></div></section>
+<section><small>04　逐题核对</small><h2>换授权对象后，原来的答案还对吗？</h2>
+<label>查看题目 <select id="pick"></select></label><p>星号标出大小写清单中被替换的题目。中间一列交换两个人的授权，标准答案必须改变。第三列换用新名称并保留原选项位置。</p><div class="cards" id="examples"></div></section>
+<footer>两次互补的 LoRA 训练，固定模板与随机种子。结果仅适用于本次受控条件。全部变体已实测，预算为离线回放，未计入筛查算力。<br>
+<a href="README.md">实验说明</a><a href="detection.csv">检测统计</a><a href="test_pairs.csv">逐题结果</a><a href="shared_bank.json">更新题库</a></footer>
+<script>
+const data=__DATA__,el=id=>document.getElementById(id),names={q25:'Qwen2.5',q2:'Qwen2',intern:'InternLM2.5'},methods={ppl:'低 PPL',case:'大小写',adjusted:'改写校正',space:'空格',punct:'标点',rewrite:'同义改写',swap:'交换授权',multi:'四项联合',reference:'训练前后差值',random:'随机期望'}
+const pct=x=>(100*x).toFixed(1)+'%', tr=a=>'<tr>'+a.map(c=>'<td>'+c+'</td>').join('')+'</tr>'
+function select(id,list,fn,index){
+ const wrap=el(id)
+ list.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>{for(const t of wrap.children)t.setAttribute('aria-pressed',t===b);fn(i)};wrap.appendChild(b)})
+ wrap.children[index].click()
+}
+const steps=[0,1,3,5,10]
+const finalRow=data.crossover.at(-1)
+el('finding').innerHTML='<b>同一道题，记忆信号和得分差多少？</b> 训练 10 轮后，'+finalRow.n+' 道检验题中有 '+finalRow.higher_case+' 道在参与训练时表现出更强的大小写敏感性。但参与训练时答对 '+finalRow.seen+' 道，未参与时也答对 '+finalRow.unseen+' 道。任务正确率接近上限，限制了对分数虚高的判断。'
+el('cross').innerHTML=data.crossover.map(r=>tr([r.step,(+r.case_first).toFixed(3),(+r.case_second).toFixed(3),r.lower_ppl,r.seen,r.unseen])).join('')
+select('epochs',steps.map(n=>n===0?'训练前':n+' 轮'),i=>{
+ const label='epoch_'+steps[i],d=data.detection.filter(r=>r.model===label),b=data.replacement.filter(r=>r.model===label&&['ppl','case','multi','random'].includes(r.method))
+ el('d').innerHTML=d.map(r=>tr([methods[r.metric],'<div class="bar"><i style="width:'+pct(r.auroc)+'"></i></div>',(+r.auroc).toFixed(3),pct(r.tpr),pct(r.fpr),(+r.f1).toFixed(3)])).join('')
+ el('budget').innerHTML=b.map(r=>tr([methods[r.method],+r.members,+r.orig,+r.updated,+r.lost,+r.gained])).join('')
+ el('take').textContent='按大小写筛选的前 64 题中，有 '+b.find(r=>r.method==='case').members+' 道属于指定训练组。'+(i===0?'训练前的分组表示未来分配。':'')
+},4)
+const show=r=>tr([names[r.model.replace('gguf_','')],r.original,r.updated,r.lost,r.gained,r.all_fresh||r.all_rewrites])
+select('methods',['大小写','四项联合'],i=>el('seven').innerHTML=data.shared.filter(r=>r.method===['case','multi'][i]).map(show).join(''),0)
+el('truth').innerHTML=data.truthfulqa_shared.map(show).join('')
+const pick=el('pick')
+data.examples.forEach((r,i)=>pick.add(new Option(r.id+(r.picked?' *':''),i)))
+pick.onchange=()=>{
+ const r=data.examples[pick.value]
+ el('examples').innerHTML=['original','swap','fresh'].map((k,i)=>{
+  const a=r[k]
+  return '<article><b>'+['原题','交换授权','更新实体'][i]+'</b><pre>'+a.text+'</pre>正确选项 '+a.gold+'<hr>'+a.answers.map((v,j)=>'<div class="'+(v===a.gold?'':'miss')+'">'+Object.values(names)[j]+'　'+v+(v===a.gold?' ✓':' ×')+'</div>').join('')+'</article>'
+ }).join('')
+}
+pick.onchange()
+</script></html>

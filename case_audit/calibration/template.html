@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衡镜 | 英文题干困惑度对照</title>
+<style>
+*{box-sizing:border-box}body{max-width:1200px;margin:auto;padding:3vw;background:#f5f5f1;color:#182f36;font:16px/1.7 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}header{padding:28px 4%;background:#153e40;color:white;border-radius:14px}header p{color:#e4f1ed}small{color:#a7d9d0;font-weight:bold;letter-spacing:2px}h1{font-size:clamp(25px,4vw,42px);margin:8px 0}h2{font-size:21px;margin:0 0 8px}
+section{border-radius:12px;background:white;border:1px solid #dde2dc;padding:clamp(13px,2.6vw,32px);margin-top:16px}p{color:#475d63;margin:8px 0 12px}
+.scroll{overflow:auto}table{font-size:15px;white-space:nowrap;width:100%;border-collapse:collapse}
+td,th{padding:9px 12px;text-align:right;border-bottom:1px solid #e1e7e4}td:first-child,th:first-child{text-align:left}th{background:#edf3ee;color:#394e51}
+button,input,select{font:inherit;border:1px solid #b1c6bf;border-radius:7px;background:white;color:#135f55;max-width:100%;padding:6px 11px;margin:3px 6px 3px 0;cursor:pointer}
+button[aria-pressed=true]{background:#126759;color:white;border-color:#126759}a,b{color:#106356}a{margin-right:16px}.warn{color:#9e451f;font-weight:bold}.hint{font-size:14px}.panel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}.bar{display:inline-flex;align-items:center;min-width:105px;gap:6px}.line{width:58px;height:7px;border-radius:5px;background:#dce8e5}.line i{display:block;background:#138176;height:100%;border-radius:4px}.n{text-align:right;min-width:38px}
+#detail td:nth-child(2){white-space:normal;text-align:left;min-width:280px;max-width:490px;overflow-wrap:anywhere;font-size:14px}
+#details{max-height:520px}#details th{position:sticky;top:0}footer{margin:24px 0}label{font-size:14px}strong{color:#0b6b5a}
+</style></head><body>
+<header><small>衡镜　 /　 英文题干校准实验</small><h1>全小写后，困惑度通常会上升多少？</h1>
+<p>912 条新生成文本，其中 684 条设定基准、228 条使用不同模板检查误报。三个模型各自与 360 条公开文本比较。异常只表示相对生成题的差异，无法确定某一条文本是否参与预训练。</p></header>
+<section><div id="models"></div><p class="hint">切换模型可查看六个题型各自的标准。PPL 越低，模型越容易预测原文。R 是每题小写 PPL 除以原文 PPL。表中各列分别取中位数。</p>
+<div class="scroll"><table><thead><tr><th>公开子集</th><th>生成原文</th><th>生成小写</th><th>生成 R</th><th>公开原文</th><th>公开小写</th><th>公开 R</th><th>公开双异常</th></tr></thead><tbody id="overview"></tbody></table></div>
+<p id="info" class="hint"></p></section>
+<section><div class="panel"><h2>单个题型的校准与验证</h2><select id="source" aria-label="公开题型"></select></div>
+<p id="threshold"></p>
+<div class="scroll"><table><thead><tr><th>分组</th><th>题数</th><th>词元中位数</th><th>大写数中位数</th><th>低 PPL</th><th>高 R</th><th>双异常</th><th>局部双异常</th><th>超范围</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p class="hint">局部比较选出词元长度及大写字母数最接近的 40 道同类校准题。超范围表示这两项中至少一项超出校准题的最小值或最大值。即使处于范围内，主题和实体频率也可能不同。</p></section>
+<section><h2>补充复核 · HaluEval-36</h2>
+<p>按第一轮规则，288 条可比较的公开记录中，19 条至少被一个模型标记。只有这一题被三个模型共同标记。其长度超出第一轮对照范围，因此另生成 200 道机构名称题，150 道校准、50 道留出，均含 6 个大写字母。</p>
+<p id="highlight" lang="en"></p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>生成原文中位数</th><th>生成 R 中位数</th><th>该题原文</th><th>该题小写</th><th>该题 R</th><th>按词元</th><th>按字节</th></tr></thead><tbody id="extra"></tbody></table></div>
+<p class="hint">该题小写后从 24 个词元减少到 20 个。以每字节比特数和增量重算，只有两个 Qwen 仍同时触发门槛。三模型在补充留出组上各标记 0/50。此组是看到结果后设计的敏感性复核，不能证实训练成员身份。<a href="followup.csv">复核明细</a></p></section>
+<section><div class="panel"><h2>逐条查看</h2><div>
+<select id="sample" aria-label="分组"><option value="public">公开子集</option><option value="holdout">生成留出</option><option value="cal">生成校准</option></select>
+<select id="filter" aria-label="条件"><option value="all">全部</option><option value="joint">双异常</option><option value="low">低 PPL</option><option value="high">高 R</option><option value="strict">两种规则都标记且范围内</option></select>
+</div></div>
+<p id="count" class="hint"></p>
+<div class="scroll" id="details"><table><thead><tr><th>编号</th><th>输入文本</th><th>原文 PPL</th><th>小写 PPL</th><th>R</th><th>词元变化</th><th>范围</th></tr></thead><tbody id="detail"></tbody></table></div>
+</section>
+<footer><p class="hint">仅使用本地存档子集与 Q4_K_M 权重。HaluEval 仅取问题，BBQ 使用第一种语境。AdvGLUE 的原影评无需小写转换，大小写相关结果记为不适用。模板组合不保证生成句在历史训练语料中完全没有出现。</p>
+<a href="README.md">实验说明</a><a href="summary.csv">完整分位数表</a><a href="public.csv">公开题得分</a><a href="review.csv">跨模型复核表</a></footer>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), names={q25:'Qwen2.5-7B',q2:'Qwen2-7B',intern:'InternLM2.5-7B'}, labels={cal:'生成校准',holdout:'生成留出',public:'公开子集'}
+const num=x=>(+x).toFixed(2), show=x=>x===''?'—':x
+let model='q25'
+const sources=Array.from(new Set(data.summary.map(x=>x.source)))
+sources.forEach(s=>el('source').add(new Option(s,s)))
+el('source').value='HaluEval'
+function add(id,items){
+ const r=el(id).insertRow()
+ for(const v of items){const c=r.insertCell(); if(v instanceof Node)c.appendChild(v);else c.textContent=v}
+ return r
+}
+function bar(x){
+ const b=document.createElement('span');b.className='bar'
+ const line=document.createElement('span');line.className='line'
+ const val=document.createElement('span');val.className='n';val.textContent=num(x)
+ const i=document.createElement('i');i.style.width=Math.min(100,Math.max(0,x*40))+'%';line.appendChild(i);b.append(line,val);return b
+}
+function draw(){
+ for(const k of ['overview','compare','detail'])el(k).replaceChildren()
+ const summary=data.summary.filter(r=>r.model===model),source=el('source').value
+ Array.from(el('models').children).forEach(b=>b.setAttribute('aria-pressed',b.value===model))
+ let pub=0,hold=0
+ for(const s of sources){
+  const [a,h,b]=summary.filter(r=>r.source===s)
+  pub+=+b.joint;hold+=+h.joint
+  const link=document.createElement('button'); link.textContent=s;link.onclick=()=>{el('source').value=s;draw()};link.setAttribute('aria-pressed',s===source)
+  const r=add('overview',[link,num(a.ppl_median),num(a.lower_ppl_median),a.joint===''?'—':bar(a.ratio_median),num(b.ppl_median),num(b.lower_ppl_median),b.joint===''?'—':bar(b.ratio_median),b.joint===''?'—':b.joint+' / '+b.n])
+  if(+b.joint)r.lastChild.className='warn'
+ }
+ el('info').textContent='可做大小写比较的 288 条公开记录中，有 '+pub+' 条同时触发两个门槛。192 条生成留出记录中有 '+hold+' 条触发。点击题型名称查看下方明细。'
+ const group=summary.filter(r=>r.source===source), cal=group[0]
+ el('threshold').textContent=names[model]+' · '+source+'　原文 PPL 低于 '+num(cal.ppl_p05)+(cal.joint===''?' 时标记低 PPL。该组没有大小写变化。':' 且 R 高于 '+num(cal.ratio_p95)+' 倍时标记为双异常。实际判断使用未舍入值。')
+ for(const x of group)add('compare',[labels[x.split],x.n,x.median_tokens,x.median_caps,x.low,show(x.high),show(x.joint),show(x.matched_joint),x.outside])
+ const f=el('filter').value
+ const list=data.rows.filter(r=>r.model===model&&r.source===source&&r.split===el('sample').value&&(f==='all'||(f==='strict'?+r.joint&&+r.matched_joint&&!+r.outside:+r[f]))).sort((a,b)=>+b.joint-+a.joint||+b.ratio-+a.ratio)
+ el('count').textContent=list.length+' 条记录。双异常排在最前，随后按 R 从大到小排列。'
+ for(const x of list){
+  const r=add('detail',[x.id,x.text,num(x.ppl),num(x.lower_ppl),x.joint===''?'—':num(x.ratio),x.tokens+' → '+x.lower_tokens,+x.outside?'超范围':'范围内'])
+  if(+x.joint)r.firstChild.className='warn'
+ }
+}
+el('highlight').textContent=data.rows.find(r=>r.id==='HaluEval-36').text
+for(const z of data.extra)add('extra',[names[z.model],num(z.ref_ppl),num(z.ref_ratio),num(z.original_ppl),num(z.lower_ppl),num(z.ratio),+z.joint?'标记':'未标记',+z.joint_byte?'标记':'未标记'])
+for(const [k,n] of Object.entries(names)){const b=document.createElement('button');b.textContent=n;b.value=k;b.onclick=()=>{model=k;draw()};el('models').appendChild(b)}
+for(const id of ['filter','sample','source'])el(id).onchange=draw
+draw()
+</script></body></html>

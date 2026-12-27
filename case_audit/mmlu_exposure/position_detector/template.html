@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换序置信度与训练题识别</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f5;color:#163447;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:34px 20px 55px}h1{font-size:clamp(24px,4vw,35px);line-height:1.3;margin:10px 0}h2{font-size:19px;margin:0 0 8px}p{margin:8px 0}small,label,.note{color:#546977;font-size:13px}a,strong{color:#006a59}
+nav,footer,.controls{display:flex;flex-wrap:wrap;align-items:center;gap:15px}nav{background:#17374c;border-radius:10px;padding:15px;margin-top:18px;color:white}nav label{color:white}select,input{min-width:0;width:100%;font:14px system-ui;color:#153549;border-radius:6px;padding:8px;border:1px solid #c7d4d6;cursor:pointer;background:white}label{display:grid;gap:4px;flex:1 1 150px}article{margin-top:16px;min-width:0;background:white;border:1px solid #d9e2e1;border-radius:12px;padding:18px}
+.scroll{overflow:auto;max-height:480px}table{width:100%;font-size:14px;text-align:right;white-space:nowrap;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #dfebe9}th{position:sticky;top:0;background:#edf3f3;font-weight:500;color:#506674}td:first-child,th:first-child{text-align:left}tr.active{background:#e0f5ec}tr.baseline{background:#edf2fc}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}svg{width:100%;max-width:450px;display:block;margin:auto}summary{cursor:pointer;color:#036b60}details{max-width:65vw;width:245px;white-space:normal;overflow-wrap:anywhere}.big{font-size:21px;font-weight:700;color:#047564}footer{margin-top:20px;font-size:14px}input{cursor:text}.controls{margin-bottom:12px}
+@media(max-width:720px){main{padding:20px 12px}article{padding:12px}.grid{display:block}td,th{font-size:13px;padding:7px}label{flex-basis:44%}}
+</style>
+<main><header><small>MMLU 五科　 /　 Qwen2.5-7B　 /　 第 12 轮 LoRA</small>
+<h1>选项换位后的置信度，能多找回多少训练题？</h1>
+<p>主比较中，加入换序信号后，召回率由 32% 升至 36%，实际误报率也从 2.5% 升至 6.5%。固定复核 69 条时，找回的训练记录由 64 条降至 62 条。</p>
+<div class="note">每个方向使用 100 对题校准，另 100 对题检验。A、B 使用相同题目和互补训练身份。汇总比例为两方向平均，计数为两方向之和。</div></header>
+<nav><label>实验方向<select id="branch"><option value="both">A、B 汇总</option><option>A</option><option>B</option></select></label>
+<label>校准组误报预算<select id="budget"></select></label><label>与原检测器对比<select id="method"></select></label></nav>
+<div class="grid"><article><h2>标记数与实测表现</h2><div id="line" class="big"></div><p id="story"></p><div class="scroll"><table><thead><tr><th>方法</th><th>找回</th><th>误报</th><th>命中精度</th></tr></thead><tbody id="small"></tbody></table></div><p class="note">预算仅用于校准。检验题可能出现更高或更低的误报。首次打开显示与上轮相同的 5% 预算。</p></article>
+<article><h2>低误报区间的 ROC 曲线</h2><svg id="plot" viewBox="0 0 410 252" role="img" aria-label="低误报率下两种方法的召回率"></svg><p class="note">蓝色为原检测器，绿色为所选方案。使用检验标签读取曲线，不能以此设定部署阈值。汇总图取两条阶梯曲线的平均。</p></article></div>
+<article><h2>11 种检测搭配</h2>
+<div class="scroll"><table><thead><tr><th>信号</th><th>AUROC</th><th>实测召回率</th><th>实测误报率</th><th>ROC 召回 ≤5% 误报</th><th>固定复核量命中</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p class="note">P 为原题低困惑度，C 为小写倍率，Q 为原题正确选项置信度。O 为原顺序置信度减去三个换序版本的平均值，1 仅使用第一个换序版本，L 为对数胜算变化。Q、O、1、L 均需要参考答案。固定复核量为 A 取前 35，B 取前 34。</p>
+<p class="note">预算只改变实测召回率与误报率。AUROC、检验 ROC 上误报不超过 5% 时的最高召回及固定复核量的结果均使用完整排序。</p></article>
+<article><h2>逐题复核</h2><div class="controls"><label>筛选标记<select id="filter"><option value="all">全部</option><option value="added">新方案新增</option><option value="lost">新方案漏掉旧标记</option><option value="hit">所选方案命中训练题</option><option value="error">所选方案误报</option></select></label><label>题号或英文题干<input id="search" placeholder="搜索检验题"></label></div>
+<p id="number" class="note"></p><div class="scroll"><table><thead><tr><th>题号与题干</th><th>方向</th><th>微调身份</th><th>原置信度</th><th>换序均值</th><th>原检测</th><th>新检测</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">置信度取正确答案在四个候选字母中的归一化概率。它与参加微调的概率不同。表中真实身份来自本次微调日志。</p></article>
+<footer><a href="README.md">实验说明</a><a href="protocol.md">方案</a><a href="metrics.csv">检测指标</a><a href="contrasts.csv">配对差值</a><a href="features.csv">逐题特征</a><a href="predictions.csv">逐题标记</a><a href="../repair/report.html">换题复测</a></footer></main>
+<script>
+const d=/*DATA*/,el=id=>document.getElementById(id),v=id=>el(id).value,esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),
+pct=x=>x.toFixed(1)+'%',tr=(a,c='')=>'<tr class="'+c+'">'+a.map(z=>'<td>'+z+'</td>').join('')+'</tr>',
+names={P:'P 原题',O:'O 换序降幅',PC:'PC 原检测器',PC1:'PC + 单次换序',PCO:'PC + 换序降幅',PCQ:'PC + 原置信度',PCQO:'PC + 原置信度 + 换序',PCL:'PC + 对数胜算变化',Q:'Q 原置信度',PQ:'P + 原置信度',PQO:'P + 原置信度 + 换序'};
+for(let n=0;n<=10;n++)el('budget').add(new Option(n+' / 100',n));el('budget').value='5';
+for(const [k,n] of Object.entries(names))if(k!=='PC')el('method').add(new Option(n,k));el('method').value='PCO';
+const setting=(b,k)=>d.budgets.find(x=>x.branch===b&&x.method===k&&x.budget===+v('budget'));
+function draw(){
+const b=v('branch'),kk=v('method'),branches=b==='both'?['A','B']:[b],n=branches.length,pc=setting(b,'PC'),m=setting(b,kk);
+el('line').textContent='找回 '+m.recall*n+' / '+n*100+' 条训练记录';
+el('story').textContent='相对 PC，找回数变化 '+(m.recall-pc.recall)*n+' 条，误报数变化 '+(m.fpr-pc.fpr)*n+' 条。';
+el('small').innerHTML=[pc,m].map(x=>tr([x.method,x.recall*n,x.fpr*n,x.recall+x.fpr?pct(100*x.recall/(x.recall+x.fpr)):'—'])).join('');
+el('metrics').innerHTML=d.metrics.filter(x=>x.branch===b).map(x=>{let t=setting(b,x.method);return tr([names[x.method],x.auc.toFixed(4),pct(t.recall),pct(t.fpr),pct(x.roc5),x.top_tp+' / '+x.budget],x.method===kk?'active':x.method==='PC'?'baseline':'')}).join('');
+let s='<g font-size="12" text-anchor="middle" fill="#506674">';
+for(let i=0;i<=4;i++){let x=50+82*i,y=210-45*i;s+='<path d="M50 '+y+'H378 M'+x+' 30V210" stroke="#dce6e4"/><text x="'+x+'" y="226">'+5*i+'%</text><text x="25" y="'+(y+4)+'">'+25*i+'%</text>'}
+s+='<text x="42" y="15">召回率</text><text x="214" y="245">误报率</text></g>';
+for(const k of ['PC',kk]){
+let path='';for(let i=0;i<=20;i++){let a=branches.map(br=>Math.max(...d.curves[br+k].filter(t=>t[0]<=i).map(t=>t[1])));let y=210-1.8*a.reduce((x,z)=>x+z,0)/n;path+=i?'H'+(50+16.4*i)+'V'+y:'M50 '+y}
+s+='<path d="'+path+'" stroke-width="2.4" fill="none" stroke="'+(k==='PC'?'#4064ac':'#00806a')+'"/>'}
+el('plot').innerHTML=s;show()}
+function show(){
+let a=[],f=v('filter'),q=v('search').toLowerCase(),k=v('method');
+for(const r of d.rows){if(v('branch')!=='both'&&v('branch')!==r.branch||!(r.id+' '+d.bank[r.id]).toLowerCase().includes(q))continue;
+let old=r.PC>setting(r.branch,'PC').cut,now=r[k]>setting(r.branch,k).cut;
+if(!({all:true,added:now&&!old,lost:old&&!now,hit:now&&r.member,error:now&&!r.member})[f])continue;
+a.push(tr(['<details><summary>'+r.id.slice(5)+'</summary>'+esc(d.bank[r.id])+'</details>',r.branch,r.member?'训练':'留出',pct(r.Q*100),pct((r.Q-r.O)*100),old?'标记':'—',now?'标记':'—']))}
+el('number').textContent='当前 '+a.length+' 条记录';el('rows').innerHTML=a.join('')}
+for(const id of ['branch','budget','method'])el(id).onchange=draw;el('filter').onchange=show;el('search').oninput=show;draw()
+</script></html>

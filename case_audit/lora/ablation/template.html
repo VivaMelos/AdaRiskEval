@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>检测器消融实验 · Qwen2.5-7B</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#173548;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1100px;margin:auto;padding:34px 20px 60px}h1{font-size:clamp(25px,4vw,36px);line-height:1.25;margin:8px 0 14px}h2{font-size:18px;margin:0 0 6px}p{margin:8px 0}small,.note{font-size:13px;color:#506574}a{color:#06665e;text-underline-offset:4px}strong{color:#00695d}header{margin-bottom:20px}nav,footer{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}nav{background:#18394a;color:white;padding:14px 18px;border-radius:10px}button,select{font:inherit;cursor:pointer;border:0;border-radius:5px;padding:5px 11px}button{background:none;color:inherit}button[aria-pressed=true]{background:#d9f4eb;color:#124d46;font-weight:bold}select{background:white;color:#173548;margin-left:6px}article{background:white;border-radius:12px;border:1px solid #dae1e1;margin-top:16px;padding:18px;min-width:0}section{display:grid;grid-template-columns:1fr 1fr;gap:16px}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;font-size:14px;width:100%;margin:10px 0}th,td{padding:8px;text-align:right;border-bottom:1px solid #e4eae8}th{background:#f1f5f4;color:#506574;font-weight:500}th:first-child,td:first-child{text-align:left}tr.main{background:#ecf7f2}tr.p{background:#f2f6fa}.big{font-size:20px;font-weight:650;color:#00695d}svg{width:100%;display:block;max-width:500px;margin:0 auto}#chart td:nth-child(2){width:30%;min-width:154px}#chart svg{height:14px}.legend{display:flex;gap:15px;flex-wrap:wrap;justify-content:center;font-size:13px}i{display:inline-block;height:9px;width:9px;border-radius:50%;margin-right:5px}footer{justify-content:flex-start;gap:16px;font-size:14px;margin-top:22px}
+@media(max-width:750px){main{padding:22px 12px}section{display:block}article{padding:12px}nav{padding:12px}button{padding:4px 9px}td,th{padding:7px 6px}table{font-size:13px}}
+</style>
+<main><header><small>QWEN2.5-7B　/　LoRA 受控暴露　/　四选一合成题</small>
+<h1>加入大小写和改写信号，能多识别多少训练题？</h1>
+<p>第 12 轮，原题低 PPL 的 AUROC 为 <strong>0.9507</strong>，三项融合为 <strong>0.9486</strong>。如果在测试 ROC 上允许 5 道误报，两者分别找回 79 和 80 道训练题。融合没有稳定优势。</p>
+<p class="note">400 道题按配对分成校准和检验两部分。以下结果只统计检验组中的 100 道训练题和 100 道留出题。上轮全样本统计的分母不同。</p></header>
+<nav><div id="tabs"></div><label>每 100 道留出题的误报预算<select id="budget"><option>1</option><option selected>5</option><option>10</option></select></label></nav>
+<article><h2>逐项增减检测信号</h2>
+<p class="note">P 为原题低困惑度，C 为小写倍率，S 为两版同义改写的困惑度相对变化。D 为答题准确率降幅，需要标准答案。组合方法用逻辑回归拟合。</p>
+<div class="scroll"><table id="chart"><thead><tr><th>检测信号</th><th>AUROC 与 95% 区间</th><th>AUROC</th><th>相对 P 的变化</th><th>实测召回</th><th>实测误报</th><th>同预算 ROC 召回</th></tr></thead><tbody id="body"></tbody></table></div>
+<p id="compare" class="big"></p>
+<div class="note">图中虚线为随机基线 0.5。实测两列使用校准组预设的阈值，误报可能超出预算。最右列在检验组标签已知的情况下读取 ROC 曲线，仅比较相同误报上限下的排序能力。</div></article>
+<section><article><h2>误报与召回</h2>
+<svg viewBox="0 0 422 300" id="roc" role="img" aria-label="原题、大小写、改写和三项融合的 ROC 曲线"></svg>
+<div class="legend" id="legend"></div><p class="note" id="tip"></p>
+</article><article><h2>同样改写 20 题</h2><p class="note">按检测分数从高到低取 20 题。用两版同义改写的平均分替换原题成绩，观察训练组和留出组的分差。</p>
+<div class="scroll"><table><thead><tr><th>选题方法</th><th>选中训练题</th><th>分差（百分点）</th></tr></thead><tbody id="swap"></tbody></table></div>
+<div class="note">仅比较换题数量相同的策略。S 需要对所有题先做改写评分，实际推理成本更高。本表不使用改写后是否答对来选择题目。</div>
+</article></section>
+<article><h2>怎样解读这批结果</h2><p class="note">三项信号共享原题 PPL。模型可能学会常见模板和答题格式。此次训练损失直接包含题干预测，可能提高低 PPL 的识别能力。配对区间只反映检验题抽样波动。只知道这些合成题是否参与本次微调，无法据此确认公开题是否参与预训练。</p></article>
+<footer><a href="README.md">实验说明</a><a href="protocol.md">分析方案</a><a href="summary.csv">四轮汇总</a><a href="thresholds.csv">各档阈值</a><a href="scores.csv">逐题得分</a><a href="rewrite.csv">等量改写</a><a href="../report.html">上轮实验</a></footer>
+</main>
+<script>
+const D=/*DATA*/,e=id=>document.getElementById(id),ep=[0,1,4,12],colors={C:'#b16b14',S:'#7955be',P:'#2e5eb7',PCS:'#00846e'},names={P:'原题 P',C:'小写 C',S:'改写 S',PC:'P + C',PS:'P + S',CS:'C + S',PCS:'P + C + S',D:'答题降幅 D',PCSD:'P + C + S + D',none:'不改写',all:'全部改写'};
+let epoch=12;
+function row(k,data){return '<tr class="'+(k==='P'?'p':k==='PCS'?'main':'')+'"><td>'+names[k]+'</td>'+data.map(x=>'<td>'+x+'</td>').join('')+'</tr>'}
+const signed=x=>(x>0?'+':'')+x.toFixed(4);
+function draw(n){
+epoch=n;const b=Number(e('budget').value);
+e('tabs').innerHTML=ep.map(m=>'<button aria-pressed="'+(n===m)+'" onclick="draw('+m+')">'+(m?'第 '+m+' 轮':'微调前')+'</button>').join('');
+const r=D.summary.filter(x=>x.epoch===n),cut=k=>D.thresholds.find(x=>x.epoch===n&&x.budget===b&&x.method===k);
+e('body').innerHTML=r.map(x=>{const c=cut(x.method),col=colors[x.method]||'#58747e',pos=y=>(y*98+1)+'%';
+const bar='<svg><path d="M0 7 H500" stroke="#dee7e7"/><line x1="50%" x2="50%" y2="14" stroke="#96a4ae" stroke-dasharray="3 2"/><line x1="'+pos(x.lo)+'" x2="'+pos(x.hi)+'" y1="7" y2="7" stroke="'+col+'" stroke-width="3"/><circle cx="'+pos(x.auc)+'" cy="7" r="4" fill="'+col+'"><title>'+x.lo.toFixed(4)+' – '+x.hi.toFixed(4)+'</title></circle></svg>';
+return row(x.method,[bar,x.auc.toFixed(4),x.method==='P'?'—':signed(x.delta),c.test_tp+'%',c.test_fp+'%',c.roc_tp+'%'])}).join('');
+const main=r.find(x=>x.method==='PCS');e('compare').textContent='三项融合相对原题 P 的 AUROC 差为 '+signed(main.delta)+'，配对 95% 区间为 ['+signed(main.delta_lo)+', '+signed(main.delta_hi)+']';
+let svg='<g font-size="12" fill="#526974" text-anchor="middle">';
+for(let j=0;j<=4;j++){const x=50+j*87,y=252-57*j;svg+='<path d="M50 '+y+'H398M'+x+' 24V252" stroke="#e2e8e7"/><text x="'+x+'" y="269">'+25*j+'%</text><text x="27" y="'+(y+4)+'">'+25*j+'%</text>'}
+svg+='<text x="35" y="13">召回率</text><text x="224" y="291">误报率</text></g><path d="M50 252L398 24" stroke="#84989c" stroke-dasharray="5 4"/><rect x="50" y="24" width="'+b*3.48+'" height="228" fill="#0c9372" opacity=".09"/>';
+for(const [k,col] of Object.entries(colors))svg+='<polyline fill="none" stroke="'+col+'" stroke-width="2.3" '+(k==='PCS'?'stroke-dasharray="5 3"':'')+' points="'+D.curves[n][k].map(([fp,tp])=>(50+3.48*fp)+','+(252-2.28*tp)).join(' ')+'"/>';
+e('roc').innerHTML=svg;e('legend').innerHTML=Object.entries(colors).map(([k,c])=>'<span><i style="background:'+c+'"></i>'+names[k]+'</span>').join('');
+e('tip').textContent='阴影区为误报率不超过 '+b+'% 的范围。区内最高召回率分别为原题 '+cut('P').roc_tp+'% 和三项融合 '+cut('PCS').roc_tp+'%。';
+e('swap').innerHTML=D.rewrite.filter(x=>x.epoch===n).map(x=>row(x.method,[x.train_hits+' / '+x.rewritten,x.gap_pp.toFixed(1)])).join('').replace('0 / 0','—');
+}
+e('budget').onchange=()=>draw(epoch);draw(epoch)
+</script></html>

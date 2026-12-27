@@ -1,0 +1,4 @@
+﻿model,n,higher,median_ratio,rewrite_median_ratio,original_stronger,token_count_changed,correct,lower_correct,rewrite_correct,case_flip,rewrite_flip,lost,gained,top12_lost,random12_expected_lost,low_ppl12_lost,caps12_lost,top12_gained,top12_correct,top12_flip,random12_expected_flip
+q25,48,31,1.229045397086272,1.356135805960129,23,14,26,26,28,5,8,1,3,1,0.25,1,0,2,6,4,2.0
+q2,48,33,1.192471102640733,1.5399676777835056,20,14,21,21,22,3,10,1,2,0,0.25,0,0,0,5,2,2.5
+intern,48,44,1.3153114861201538,1.2858468682942825,27,13,30,29,28,2,11,4,2,1,1.0,0,1,0,8,2,2.75

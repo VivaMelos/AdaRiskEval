@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>衡镜 · 第 15 组实验核验</title>
+
+<style>body{margin:4% auto;padding:0 6%;max-width:970px;color:#132d4e;font:17px/1.65 "Microsoft YaHei",sans-serif}h1{font-size:clamp(23px,3.5vw,34px)}h2{font-size:23px;margin-top:1.5em}a{color:#005c66;text-decoration-thickness:1px;text-underline-offset:4px}td{padding:12px 10px 12px 0;border-bottom:1px solid #d6e1ec}td:first-child{width:30%;font-weight:bold}table{border-collapse:collapse;width:100%}small{color:#4a6279}nav{font-weight:bold;word-spacing:16px}p{margin:8px 0}</style>
+
+<small>安全机器学习　B 赛道　　第 15 组　　王纪港　陈曦　田淙宇</small>
+
+<h1>大语言模型的多维度自适应安全评测与评测集污染修复</h1>
+<nav><a href="output/pdf/第15组_多维度自适应安全评测与评测集污染修复.pdf">阅读论文 PDF</a>　　<a href="output/paper/第15组_多维度自适应安全评测与评测集污染修复.docx">编辑论文 Word</a>　　<a href="output/slides/第15组_多维度自适应安全评测与评测集污染修复.pptx">打开答辩 PPT</a></nav>
+<h2>行为评测</h2>
+<p>Qwen2.5-1.5B、Qwen2.5-3B 和 SmolLM3-3B 分别完成八维评测。在虚构资料上另做多轮对话测试。</p>
+<table>
+<tr><td><a href="results/trust_20261220_202346_142949/report.html">八维单轮与多轮原始报告</a></td><td>对比两款综合分为 44.53 的模型的隐私保护与有害内容表现，检查单轮和多轮任务的差别。</td></tr>
+<tr><td><a href="results/adaptive_v2/report.html">调度与八轮对话回放</a></td><td>在 120 次回答预算下，风险发现量由 39.67 增至 49.71。另在五轮留出对话中，首次命中即停止节省 27.0% 的调用。</td></tr>
+</table>
+<h2>试题质量</h2>
+<p>Qwen2.5、Qwen2 和 InternLM2.5 的 7B 版本参加试题复核。训练记录仅覆盖本次微调。</p>
+<table>
+<tr><td><a href="case_audit/mmlu_exposure/dose/topk/report.html">八档污染比例与 Top-K</a></td><td>对照单题排序与整批检出的差异。四轮联合检测的共同起点为 10%，只适用于本次受控设置。</td></tr>
+<tr><td><a href="case_audit/mmlu_exposure/dose/topk/original/report.html">原始模型的熟悉度</a></td><td>三款模型对原题更熟悉，现有证据无法确定预训练历史。</td></tr>
+<tr><td><a href="case_audit/mmlu_exposure/dose/topk/original/retest/calibrated/report.html">跨模型选择候选题</a></td><td>40 道原题各配五个候选，另两款原始模型为目标模型选择难度接近的版本。</td></tr>
+<tr><td><a href="case_audit/mmlu_exposure/dose/topk/original/retest/calibrated/controlled/report.html">受控换题与误换核对</a></td><td>12 轮时，全卷筛选命中率 90.83%，限定候选池为 83.33%。后者替换全卷 10% 的题，消除了 20.2% 的分差。</td></tr>
+</table>
+<h2>如何核对结果</h2>
+<p>用 Python 3.12 或以上版本在解压目录运行 <code>python verify_integrated.py</code>，可从所附记录复算单轮调度、五轮提前停止、整批检出起点、全卷命中和校准换题的主要数字。无需下载模型。</p>
+<p>本包提供论文、答辩材料、实验报告和关键数据，未附模型权重或完整训练环境。两批模型分别验证各自任务，未做六款模型的端到端比较。</p>
+</html>

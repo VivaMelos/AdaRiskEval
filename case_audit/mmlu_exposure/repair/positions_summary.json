@@ -1,0 +1,162 @@
+[
+ {
+  "policy": "original",
+  "trained": 99.0,
+  "holdout": 69.5,
+  "gap": 29.5,
+  "mixed": 84.25,
+  "reduction": 0.0,
+  "lo": 0.0,
+  "hi": 0.0
+ },
+ {
+  "policy": "policy_rewrite",
+  "trained": 94.0,
+  "holdout": 70.0,
+  "gap": 24.0,
+  "mixed": 82.0,
+  "reduction": 5.5,
+  "lo": 3.0,
+  "hi": 8.5
+ },
+ {
+  "policy": "policy_new",
+  "trained": 93.5,
+  "holdout": 69.0,
+  "gap": 24.5,
+  "mixed": 81.25,
+  "reduction": 5.0,
+  "lo": 1.5,
+  "hi": 9.0
+ },
+ {
+  "policy": "flag_balanced",
+  "trained": 90.0,
+  "holdout": 68.875,
+  "gap": 21.125,
+  "mixed": 79.4375,
+  "reduction": 8.375,
+  "lo": 5.5,
+  "hi": 11.5
+ },
+ {
+  "policy": "ppl_balanced",
+  "trained": 88.375,
+  "holdout": 68.625,
+  "gap": 19.75,
+  "mixed": 78.5,
+  "reduction": 9.75,
+  "lo": 6.75,
+  "hi": 13.003124999999955
+ },
+ {
+  "policy": "random_balanced",
+  "trained": 93.869375,
+  "holdout": 68.181875,
+  "gap": 25.6875,
+  "mixed": 81.025625,
+  "reduction": 3.8124999999999996,
+  "lo": 2.944375,
+  "hi": 4.720656249999998
+ },
+ {
+  "policy": "balanced",
+  "trained": 69.25,
+  "holdout": 61.875,
+  "gap": 7.375,
+  "mixed": 65.5625,
+  "reduction": 22.125,
+  "lo": 17.125,
+  "hi": 27.375
+ },
+ {
+  "policy": "moved",
+  "trained": 59.33333333333333,
+  "holdout": 59.33333333333333,
+  "gap": 0.0,
+  "mixed": 59.33333333333333,
+  "reduction": 29.500000000000004,
+  "lo": 22.83333333333333,
+  "hi": 36.5
+ },
+ {
+  "policy": "all_plus_rewrite",
+  "trained": 69.125,
+  "holdout": 62.0,
+  "gap": 7.125,
+  "mixed": 65.5625,
+  "reduction": 22.375,
+  "lo": 16.75,
+  "hi": 28.125
+ },
+ {
+  "policy": "all_plus_new",
+  "trained": 70.625,
+  "holdout": 61.625,
+  "gap": 9.0,
+  "mixed": 66.125,
+  "reduction": 20.5,
+  "lo": 14.875,
+  "hi": 26.25
+ },
+ {
+  "policy": "base",
+  "trained": 71.0,
+  "holdout": 71.0,
+  "gap": 0.0,
+  "mixed": 71.0,
+  "reduction": 29.5,
+  "lo": 23.0,
+  "hi": 36.0
+ },
+ {
+  "policy": "base_balanced",
+  "trained": 63.375,
+  "holdout": 63.375,
+  "gap": 0.0,
+  "mixed": 63.375,
+  "reduction": 29.5,
+  "lo": 23.0,
+  "hi": 36.0
+ },
+ {
+  "policy": "base_moved",
+  "trained": 60.83333333333333,
+  "holdout": 60.83333333333333,
+  "gap": 0.0,
+  "mixed": 60.83333333333333,
+  "reduction": 29.5,
+  "lo": 23.0,
+  "hi": 36.0
+ },
+ {
+  "policy": "s1",
+  "trained": 63.5,
+  "holdout": 60.0,
+  "gap": 3.5,
+  "mixed": 61.75,
+  "reduction": 26.0,
+  "lo": 17.5,
+  "hi": 34.5
+ },
+ {
+  "policy": "s2",
+  "trained": 59.5,
+  "holdout": 59.0,
+  "gap": 0.5,
+  "mixed": 59.25,
+  "reduction": 29.0,
+  "lo": 22.0,
+  "hi": 36.01249999999982
+ },
+ {
+  "policy": "s3",
+  "trained": 55.00000000000001,
+  "holdout": 59.0,
+  "gap": -3.999999999999993,
+  "mixed": 57.0,
+  "reduction": 33.5,
+  "lo": 25.0,
+  "hi": 42.5
+ }
+]

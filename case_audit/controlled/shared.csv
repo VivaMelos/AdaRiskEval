@@ -1,0 +1,7 @@
+﻿model,method,n,replaced,original,updated,lost,gained,all_fresh
+gguf_q25,case,128,32,113,110,4,1,100
+gguf_q2,case,128,32,123,122,2,1,121
+gguf_intern,case,128,32,117,119,2,4,118
+gguf_q25,multi,128,32,113,115,1,3,100
+gguf_q2,multi,128,32,123,122,2,1,121
+gguf_intern,multi,128,32,117,119,3,5,118

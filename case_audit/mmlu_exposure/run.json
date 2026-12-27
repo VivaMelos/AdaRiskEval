@@ -1,0 +1,11 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+ "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+ "bank": "60b7e987afe355803e1400afc2e68d09a01ca3ebbd361c97ef822f8e2ab3a735",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+ "seconds": 233.8279999999795,
+ "peak": 7410198016,
+ "seed": 400712,
+ "init": 721903
+}

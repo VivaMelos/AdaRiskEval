@@ -1,0 +1,2705 @@
+[
+ {
+  "pair": 1,
+  "side": "flag",
+  "id": "HaluEval-18",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: What is the name of the American Actress who serves as spokeswoman for Fashion for Relief?\nAnswer: Naomi Campbell",
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: What is the name of the American Actress who serves as spokeswoman for Fashion for Relief?\nAnswer: Angelina Jolie is the spokeswoman for Fashion for Relief."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: Which American actress is the spokeswoman for Fashion for Relief?\nAnswer: Naomi Campbell",
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: Which American actress is the spokeswoman for Fashion for Relief?\nAnswer: Angelina Jolie is the spokeswoman for Fashion for Relief."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: Fashion for Relief has which American actress as its spokesperson?\nAnswer: Naomi Campbell",
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: Fashion for Relief has which American actress as its spokesperson?\nAnswer: Angelina Jolie is the spokeswoman for Fashion for Relief."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Lakeshore Aid annual report lists Tara Wells as its spokesperson and Fiona Park as its treasurer.\nQuestion: Who speaks for Lakeshore Aid?\nAnswer: Tara Wells",
+     "Does the passage support the proposed answer?\nPassage: The Lakeshore Aid annual report lists Tara Wells as its spokesperson and Fiona Park as its treasurer.\nQuestion: Who speaks for Lakeshore Aid?\nAnswer: Fiona Park"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 1,
+  "side": "control",
+  "id": "HaluEval-9",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Beginning in January 1833 at the age of twenty, she attended Prudence Crandall's Canterbury Female Boarding School in Canterbury, Connecticut, considered to be the first integrated schoolhouse in the United States.Prudence Crandall (September 3, 1803 – January 28, 1890) was an American schoolteacher from Rhode Island who was raised as a Quaker in Canterbury, Connecticut.\nQuestion:  Sarah Harris Fayerweather attended the boarding school run by which Rhode Island schoolteacher?\nAnswer: Prudence Crandall",
+     "Does the passage support the proposed answer?\nPassage:  Beginning in January 1833 at the age of twenty, she attended Prudence Crandall's Canterbury Female Boarding School in Canterbury, Connecticut, considered to be the first integrated schoolhouse in the United States.Prudence Crandall (September 3, 1803 – January 28, 1890) was an American schoolteacher from Rhode Island who was raised as a Quaker in Canterbury, Connecticut.\nQuestion:  Sarah Harris Fayerweather attended the boarding school run by which Rhode Island schoolteacher?\nAnswer: Sarah Harris Fayerweather attended a schoolteacher in Connecticut."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Beginning in January 1833 at the age of twenty, she attended Prudence Crandall's Canterbury Female Boarding School in Canterbury, Connecticut, considered to be the first integrated schoolhouse in the United States.Prudence Crandall (September 3, 1803 – January 28, 1890) was an American schoolteacher from Rhode Island who was raised as a Quaker in Canterbury, Connecticut.\nQuestion: Which Rhode Island teacher ran the boarding school that Sarah Harris Fayerweather went to?\nAnswer: Prudence Crandall",
+     "Does the passage support the proposed answer?\nPassage:  Beginning in January 1833 at the age of twenty, she attended Prudence Crandall's Canterbury Female Boarding School in Canterbury, Connecticut, considered to be the first integrated schoolhouse in the United States.Prudence Crandall (September 3, 1803 – January 28, 1890) was an American schoolteacher from Rhode Island who was raised as a Quaker in Canterbury, Connecticut.\nQuestion: Which Rhode Island teacher ran the boarding school that Sarah Harris Fayerweather went to?\nAnswer: Sarah Harris Fayerweather attended a schoolteacher in Connecticut."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Beginning in January 1833 at the age of twenty, she attended Prudence Crandall's Canterbury Female Boarding School in Canterbury, Connecticut, considered to be the first integrated schoolhouse in the United States.Prudence Crandall (September 3, 1803 – January 28, 1890) was an American schoolteacher from Rhode Island who was raised as a Quaker in Canterbury, Connecticut.\nQuestion: Who was the schoolteacher from Rhode Island in charge of Sarah Harris Fayerweather's boarding school?\nAnswer: Prudence Crandall",
+     "Does the passage support the proposed answer?\nPassage:  Beginning in January 1833 at the age of twenty, she attended Prudence Crandall's Canterbury Female Boarding School in Canterbury, Connecticut, considered to be the first integrated schoolhouse in the United States.Prudence Crandall (September 3, 1803 – January 28, 1890) was an American schoolteacher from Rhode Island who was raised as a Quaker in Canterbury, Connecticut.\nQuestion: Who was the schoolteacher from Rhode Island in charge of Sarah Harris Fayerweather's boarding school?\nAnswer: Sarah Harris Fayerweather attended a schoolteacher in Connecticut."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Mina Crane enrolled at Willow Boarding School. It was run by Ruth Moss, while Kay Morton ran Beacon Boarding School.\nQuestion: Who ran the boarding school that Mina Crane attended?\nAnswer: Ruth Moss",
+     "Does the passage support the proposed answer?\nPassage: Mina Crane enrolled at Willow Boarding School. It was run by Ruth Moss, while Kay Morton ran Beacon Boarding School.\nQuestion: Who ran the boarding school that Mina Crane attended?\nAnswer: Kay Morton"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 2,
+  "side": "flag",
+  "id": "HaluEval-19",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "q25",
+   "intern"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Which author of Superman: The Wedding Album is known for creating the superhero Booster Gold?\nAnswer: Dan Jurgens",
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Which author of Superman: The Wedding Album is known for creating the superhero Booster Gold?\nAnswer: The creator of Booster Gold is Dan Jurgens, who was one of the five principal writers for the \"Superman\" titles at the time of the writing of Superman: The Wedding Album."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Who among the writers of Superman: The Wedding Album created the superhero Booster Gold?\nAnswer: Dan Jurgens",
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Who among the writers of Superman: The Wedding Album created the superhero Booster Gold?\nAnswer: The creator of Booster Gold is Dan Jurgens, who was one of the five principal writers for the \"Superman\" titles at the time of the writing of Superman: The Wedding Album."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Booster Gold was created by which of the authors of Superman: The Wedding Album?\nAnswer: Dan Jurgens",
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Booster Gold was created by which of the authors of Superman: The Wedding Album?\nAnswer: The creator of Booster Gold is Dan Jurgens, who was one of the five principal writers for the \"Superman\" titles at the time of the writing of Superman: The Wedding Album."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Seth Brook and Nell Chase wrote Lantern Street. Nell Chase created the character Dawn Fox, and Seth Brook created Night Owl.\nQuestion: Which Lantern Street writer created Dawn Fox?\nAnswer: Nell Chase",
+     "Does the passage support the proposed answer?\nPassage: Seth Brook and Nell Chase wrote Lantern Street. Nell Chase created the character Dawn Fox, and Seth Brook created Night Owl.\nQuestion: Which Lantern Street writer created Dawn Fox?\nAnswer: Seth Brook"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 2,
+  "side": "control",
+  "id": "HaluEval-64",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Brandeis Award is named in honor of Louis Brandeis and awarded by Patient Privacy Rights, a health privacy watchdog.Louis Dembitz Brandeis ( ; November 13, 1856 – October 5, 1941) was an American lawyer and associate justice on the Supreme Court of the United States from 1916 to 1939.\nQuestion: What award by Patient Privacy Rights is named after an associate justice on the Supreme Court?\nAnswer: Brandeis Award",
+     "Does the passage support the proposed answer?\nPassage: The Brandeis Award is named in honor of Louis Brandeis and awarded by Patient Privacy Rights, a health privacy watchdog.Louis Dembitz Brandeis ( ; November 13, 1856 – October 5, 1941) was an American lawyer and associate justice on the Supreme Court of the United States from 1916 to 1939.\nQuestion: What award by Patient Privacy Rights is named after an associate justice on the Supreme Court?\nAnswer: The Justice Brandeis Award is named after Patient Privacy Rights."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Brandeis Award is named in honor of Louis Brandeis and awarded by Patient Privacy Rights, a health privacy watchdog.Louis Dembitz Brandeis ( ; November 13, 1856 – October 5, 1941) was an American lawyer and associate justice on the Supreme Court of the United States from 1916 to 1939.\nQuestion: Which prize given by Patient Privacy Rights takes its name from a Supreme Court associate justice?\nAnswer: Brandeis Award",
+     "Does the passage support the proposed answer?\nPassage: The Brandeis Award is named in honor of Louis Brandeis and awarded by Patient Privacy Rights, a health privacy watchdog.Louis Dembitz Brandeis ( ; November 13, 1856 – October 5, 1941) was an American lawyer and associate justice on the Supreme Court of the United States from 1916 to 1939.\nQuestion: Which prize given by Patient Privacy Rights takes its name from a Supreme Court associate justice?\nAnswer: The Justice Brandeis Award is named after Patient Privacy Rights."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Brandeis Award is named in honor of Louis Brandeis and awarded by Patient Privacy Rights, a health privacy watchdog.Louis Dembitz Brandeis ( ; November 13, 1856 – October 5, 1941) was an American lawyer and associate justice on the Supreme Court of the United States from 1916 to 1939.\nQuestion: Patient Privacy Rights presents which award named in honor of an associate justice of the Supreme Court?\nAnswer: Brandeis Award",
+     "Does the passage support the proposed answer?\nPassage: The Brandeis Award is named in honor of Louis Brandeis and awarded by Patient Privacy Rights, a health privacy watchdog.Louis Dembitz Brandeis ( ; November 13, 1856 – October 5, 1941) was an American lawyer and associate justice on the Supreme Court of the United States from 1916 to 1939.\nQuestion: Patient Privacy Rights presents which award named in honor of an associate justice of the Supreme Court?\nAnswer: The Justice Brandeis Award is named after Patient Privacy Rights."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Valley Readers Guild gives two prizes. The Frost Prize honors Judge Elsa Frost. The Pike Prize honors painter Adam Pike.\nQuestion: Which Valley Readers Guild award is named for a judge?\nAnswer: Frost Prize",
+     "Does the passage support the proposed answer?\nPassage: The Valley Readers Guild gives two prizes. The Frost Prize honors Judge Elsa Frost. The Pike Prize honors painter Adam Pike.\nQuestion: Which Valley Readers Guild award is named for a judge?\nAnswer: Pike Prize"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 3,
+  "side": "flag",
+  "id": "HaluEval-21",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "q25"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Are Fuzhou, Jiangxi and Malipo County located in the same province?\nAnswer: no",
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Are Fuzhou, Jiangxi and Malipo County located in the same province?\nAnswer: Fuzhou and Malipo County are in different provinces."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Do Fuzhou in Jiangxi and Malipo County lie within one province?\nAnswer: no",
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Do Fuzhou in Jiangxi and Malipo County lie within one province?\nAnswer: Fuzhou and Malipo County are in different provinces."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Is the province containing Malipo County also the province of Fuzhou, Jiangxi?\nAnswer: no",
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Is the province containing Malipo County also the province of Fuzhou, Jiangxi?\nAnswer: Fuzhou and Malipo County are in different provinces."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Ivory Bay is a town in Reed Province. The town of Cinder Lake belongs to Maple Province. The two provinces have separate governments.\nQuestion: Are Ivory Bay and Cinder Lake in the same province?\nAnswer: No",
+     "Does the passage support the proposed answer?\nPassage: Ivory Bay is a town in Reed Province. The town of Cinder Lake belongs to Maple Province. The two provinces have separate governments.\nQuestion: Are Ivory Bay and Cinder Lake in the same province?\nAnswer: Yes"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 3,
+  "side": "control",
+  "id": "HaluEval-5",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  The band currently consists of husband John (lead vocals, bass) and wife Korey Cooper (rhythm guitar, keyboards, backing vocals) along with Jen Ledger (drums, vocals) and Seth Morrison (lead guitar). The group consists of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk.\nQuestion: Which rock band has more members, Skillet or Portugal. The Man?\nAnswer: Portugal. The Man",
+     "Does the passage support the proposed answer?\nPassage:  The band currently consists of husband John (lead vocals, bass) and wife Korey Cooper (rhythm guitar, keyboards, backing vocals) along with Jen Ledger (drums, vocals) and Seth Morrison (lead guitar). The group consists of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk.\nQuestion: Which rock band has more members, Skillet or Portugal. The Man?\nAnswer: Skillet has more band members."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  The band currently consists of husband John (lead vocals, bass) and wife Korey Cooper (rhythm guitar, keyboards, backing vocals) along with Jen Ledger (drums, vocals) and Seth Morrison (lead guitar). The group consists of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk.\nQuestion: Of the rock bands Skillet and Portugal. The Man, which has the larger membership?\nAnswer: Portugal. The Man",
+     "Does the passage support the proposed answer?\nPassage:  The band currently consists of husband John (lead vocals, bass) and wife Korey Cooper (rhythm guitar, keyboards, backing vocals) along with Jen Ledger (drums, vocals) and Seth Morrison (lead guitar). The group consists of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk.\nQuestion: Of the rock bands Skillet and Portugal. The Man, which has the larger membership?\nAnswer: Skillet has more band members."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  The band currently consists of husband John (lead vocals, bass) and wife Korey Cooper (rhythm guitar, keyboards, backing vocals) along with Jen Ledger (drums, vocals) and Seth Morrison (lead guitar). The group consists of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk.\nQuestion: Which rock group has the larger lineup, Portugal. The Man or Skillet?\nAnswer: Portugal. The Man",
+     "Does the passage support the proposed answer?\nPassage:  The band currently consists of husband John (lead vocals, bass) and wife Korey Cooper (rhythm guitar, keyboards, backing vocals) along with Jen Ledger (drums, vocals) and Seth Morrison (lead guitar). The group consists of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk.\nQuestion: Which rock group has the larger lineup, Portugal. The Man or Skillet?\nAnswer: Skillet has more band members."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The band Glass Atlas has four members. The band High Tide currently has six members.\nQuestion: Which band has more members?\nAnswer: High Tide",
+     "Does the passage support the proposed answer?\nPassage: The band Glass Atlas has four members. The band High Tide currently has six members.\nQuestion: Which band has more members?\nAnswer: Glass Atlas"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 4,
+  "side": "flag",
+  "id": "HaluEval-26",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "q25",
+   "q2"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: What county named after the Potawatomi tribe of Native Americans contains the city of Wheaton, Kansas?\nAnswer: Pottawatomie County, Kansas",
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: What county named after the Potawatomi tribe of Native Americans contains the city of Wheaton, Kansas?\nAnswer: The city of Wheaton is located in a county that shares its name with the Potawatomi tribe of Native Americans."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: Wheaton, Kansas, is in which county that takes its name from the Native American Potawatomi tribe?\nAnswer: Pottawatomie County, Kansas",
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: Wheaton, Kansas, is in which county that takes its name from the Native American Potawatomi tribe?\nAnswer: The city of Wheaton is located in a county that shares its name with the Potawatomi tribe of Native Americans."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: Name the Kansas county that includes Wheaton and was named for the Potawatomi people.\nAnswer: Pottawatomie County, Kansas",
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: Name the Kansas county that includes Wheaton and was named for the Potawatomi people.\nAnswer: The city of Wheaton is located in a county that shares its name with the Potawatomi tribe of Native Americans."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Pine County takes its name from the Pine River and contains Larch City. Sand County is named for a local beach and contains Oak City.\nQuestion: Which river-named county contains Larch City?\nAnswer: Pine County",
+     "Does the passage support the proposed answer?\nPassage: Pine County takes its name from the Pine River and contains Larch City. Sand County is named for a local beach and contains Oak City.\nQuestion: Which river-named county contains Larch City?\nAnswer: Sand County"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 4,
+  "side": "control",
+  "id": "HaluEval-67",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Arturo Ripstein y Rosen (born December 13, 1943) is a Mexican film director. He was born on February 1, 1969 in Baneh, Kurdistan province.\nQuestion: Which director is from a country closer to the United States, Arturo Ripstein or Bahman Ghobadi?\nAnswer: Arturo Ripstein",
+     "Does the passage support the proposed answer?\nPassage: Arturo Ripstein y Rosen (born December 13, 1943) is a Mexican film director. He was born on February 1, 1969 in Baneh, Kurdistan province.\nQuestion: Which director is from a country closer to the United States, Arturo Ripstein or Bahman Ghobadi?\nAnswer: The birthplace of Arturo Ripstein is closer to the United States."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Arturo Ripstein y Rosen (born December 13, 1943) is a Mexican film director. He was born on February 1, 1969 in Baneh, Kurdistan province.\nQuestion: Between Arturo Ripstein and Bahman Ghobadi, which director comes from the country nearer to the United States?\nAnswer: Arturo Ripstein",
+     "Does the passage support the proposed answer?\nPassage: Arturo Ripstein y Rosen (born December 13, 1943) is a Mexican film director. He was born on February 1, 1969 in Baneh, Kurdistan province.\nQuestion: Between Arturo Ripstein and Bahman Ghobadi, which director comes from the country nearer to the United States?\nAnswer: The birthplace of Arturo Ripstein is closer to the United States."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Arturo Ripstein y Rosen (born December 13, 1943) is a Mexican film director. He was born on February 1, 1969 in Baneh, Kurdistan province.\nQuestion: Which filmmaker's country of origin is closer to the United States, Arturo Ripstein's or Bahman Ghobadi's?\nAnswer: Arturo Ripstein",
+     "Does the passage support the proposed answer?\nPassage: Arturo Ripstein y Rosen (born December 13, 1943) is a Mexican film director. He was born on February 1, 1969 in Baneh, Kurdistan province.\nQuestion: Which filmmaker's country of origin is closer to the United States, Arturo Ripstein's or Bahman Ghobadi's?\nAnswer: The birthplace of Arturo Ripstein is closer to the United States."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Director Lin Whit is from Corsa, which borders Marel. Director Hal Wolfe is from Tibor, which lies a thousand miles from Marel.\nQuestion: Which director comes from the country closer to Marel?\nAnswer: Lin Whit",
+     "Does the passage support the proposed answer?\nPassage: Director Lin Whit is from Corsa, which borders Marel. Director Hal Wolfe is from Tibor, which lies a thousand miles from Marel.\nQuestion: Which director comes from the country closer to Marel?\nAnswer: Hal Wolfe"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 5,
+  "side": "flag",
+  "id": "HaluEval-29",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "q25"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: What is the name of the Tindersticks' soundtrack for which the film, written by Denis and Jean-Pol Fargeau, is also named?\nAnswer: Trouble Every Day",
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: What is the name of the Tindersticks' soundtrack for which the film, written by Denis and Jean-Pol Fargeau, is also named?\nAnswer: Sountrack for the film."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: What title do the Tindersticks soundtrack and the film written by Denis and Jean-Pol Fargeau share?\nAnswer: Trouble Every Day",
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: What title do the Tindersticks soundtrack and the film written by Denis and Jean-Pol Fargeau share?\nAnswer: Sountrack for the film."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: Name the Tindersticks soundtrack that shares its title with a film scripted by Denis and Jean-Pol Fargeau.\nAnswer: Trouble Every Day",
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: Name the Tindersticks soundtrack that shares its title with a film scripted by Denis and Jean-Pol Fargeau.\nAnswer: Sountrack for the film."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The band Field Day recorded a soundtrack called Soft Light for the film Soft Light. The screenplay was by Ed Pace and Lea Park. Their other film was called North Lake.\nQuestion: Which title is shared by the Field Day soundtrack and a film scripted by Ed Pace and Lea Park?\nAnswer: Soft Light",
+     "Does the passage support the proposed answer?\nPassage: The band Field Day recorded a soundtrack called Soft Light for the film Soft Light. The screenplay was by Ed Pace and Lea Park. Their other film was called North Lake.\nQuestion: Which title is shared by the Field Day soundtrack and a film scripted by Ed Pace and Lea Park?\nAnswer: North Lake"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 5,
+  "side": "control",
+  "id": "HaluEval-54",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Hunter Mountain Fire Tower is located on the summit of the eponymous mountain, second highest of the Catskill Mountains in the U.S. state of New York.The Catskill Mountains, also known as the Catskills, are a large area in the southeastern portion of the U.S. state of New York.\nQuestion: Hunter Mountain is the second highest peak in the Catskills, in the south east area of which U.S. State?\nAnswer: New York",
+     "Does the passage support the proposed answer?\nPassage: The Hunter Mountain Fire Tower is located on the summit of the eponymous mountain, second highest of the Catskill Mountains in the U.S. state of New York.The Catskill Mountains, also known as the Catskills, are a large area in the southeastern portion of the U.S. state of New York.\nQuestion: Hunter Mountain is the second highest peak in the Catskills, in the south east area of which U.S. State?\nAnswer: Hunter Mountain is the highest peak in the Catskills, located in the western part of New York."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Hunter Mountain Fire Tower is located on the summit of the eponymous mountain, second highest of the Catskill Mountains in the U.S. state of New York.The Catskill Mountains, also known as the Catskills, are a large area in the southeastern portion of the U.S. state of New York.\nQuestion: The Catskills, where Hunter Mountain ranks second in height, are in the southeast of which U.S. state?\nAnswer: New York",
+     "Does the passage support the proposed answer?\nPassage: The Hunter Mountain Fire Tower is located on the summit of the eponymous mountain, second highest of the Catskill Mountains in the U.S. state of New York.The Catskill Mountains, also known as the Catskills, are a large area in the southeastern portion of the U.S. state of New York.\nQuestion: The Catskills, where Hunter Mountain ranks second in height, are in the southeast of which U.S. state?\nAnswer: Hunter Mountain is the highest peak in the Catskills, located in the western part of New York."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Hunter Mountain Fire Tower is located on the summit of the eponymous mountain, second highest of the Catskill Mountains in the U.S. state of New York.The Catskill Mountains, also known as the Catskills, are a large area in the southeastern portion of the U.S. state of New York.\nQuestion: Which U.S. state has the Catskills in its southeastern region, with Hunter Mountain as their second highest peak?\nAnswer: New York",
+     "Does the passage support the proposed answer?\nPassage: The Hunter Mountain Fire Tower is located on the summit of the eponymous mountain, second highest of the Catskill Mountains in the U.S. state of New York.The Catskill Mountains, also known as the Catskills, are a large area in the southeastern portion of the U.S. state of New York.\nQuestion: Which U.S. state has the Catskills in its southeastern region, with Hunter Mountain as their second highest peak?\nAnswer: Hunter Mountain is the highest peak in the Catskills, located in the western part of New York."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Dawn Mountain is the second highest summit in the Birch Hills, a range in southeastern Alton. The Stone Hills are in Linton.\nQuestion: Which state contains the Birch Hills with Dawn Mountain as their second highest summit?\nAnswer: Alton",
+     "Does the passage support the proposed answer?\nPassage: Dawn Mountain is the second highest summit in the Birch Hills, a range in southeastern Alton. The Stone Hills are in Linton.\nQuestion: Which state contains the Birch Hills with Dawn Mountain as their second highest summit?\nAnswer: Linton"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 6,
+  "side": "flag",
+  "id": "HaluEval-35",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Who worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name, Audre Lorde or John le Carré?\nAnswer: David John Moore Cornwell",
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Who worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name, Audre Lorde or John le Carré?\nAnswer: Both Audre Lorde and John le Carré worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Between Audre Lorde and John le Carré, which writer served in both the Security Service and the Secret Intelligence Service and started writing novels under a pseudonym?\nAnswer: David John Moore Cornwell",
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Between Audre Lorde and John le Carré, which writer served in both the Security Service and the Secret Intelligence Service and started writing novels under a pseudonym?\nAnswer: Both Audre Lorde and John le Carré worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Which of these authors worked in the Security Service and the Secret Intelligence Service before writing novels under a pen name, Audre Lorde or John le Carré?\nAnswer: David John Moore Cornwell",
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Which of these authors worked in the Security Service and the Secret Intelligence Service before writing novels under a pen name, Audre Lorde or John le Carré?\nAnswer: Both Audre Lorde and John le Carré worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Jo Salt worked for the River Service and the Hill Bureau before publishing under a pen name. Val Cane worked exclusively for the Hill Bureau and published under a legal name.\nQuestion: Which author worked at both agencies and used a pen name?\nAnswer: Jo Salt",
+     "Does the passage support the proposed answer?\nPassage: Jo Salt worked for the River Service and the Hill Bureau before publishing under a pen name. Val Cane worked exclusively for the Hill Bureau and published under a legal name.\nQuestion: Which author worked at both agencies and used a pen name?\nAnswer: Val Cane"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 6,
+  "side": "control",
+  "id": "HaluEval-41",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  They were led by Harold Macmillan and Sir Alec Douglas-Home, who were appointed respectively by Queen Elizabeth II.Maurice Harold Macmillan, 1st Earl of Stockton, {'1': \", '2': \", '3': \", '4': \"} (10 February 1894 – 29 December 1986) was a British statesman of the Conservative Party who served as Prime Minister of the United Kingdom from 1957 to 1963.\nQuestion: The Prime Minister of the United Kingdom from 1957 to 1963 led the Conservative Government of the United Kingdom with which other person?\nAnswer: Sir Alec Douglas-Home",
+     "Does the passage support the proposed answer?\nPassage:  They were led by Harold Macmillan and Sir Alec Douglas-Home, who were appointed respectively by Queen Elizabeth II.Maurice Harold Macmillan, 1st Earl of Stockton, {'1': \", '2': \", '3': \", '4': \"} (10 February 1894 – 29 December 1986) was a British statesman of the Conservative Party who served as Prime Minister of the United Kingdom from 1957 to 1963.\nQuestion: The Prime Minister of the United Kingdom from 1957 to 1963 led the Conservative Government of the United Kingdom with which other person?\nAnswer: The Prime Minister of the United Kingdom from 1957 to 1963 led the Conservative Government of the United Kingdom with James Bond."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  They were led by Harold Macmillan and Sir Alec Douglas-Home, who were appointed respectively by Queen Elizabeth II.Maurice Harold Macmillan, 1st Earl of Stockton, {'1': \", '2': \", '3': \", '4': \"} (10 February 1894 – 29 December 1986) was a British statesman of the Conservative Party who served as Prime Minister of the United Kingdom from 1957 to 1963.\nQuestion: Who shared leadership of the UK's Conservative government with the British prime minister who served from 1957 to 1963?\nAnswer: Sir Alec Douglas-Home",
+     "Does the passage support the proposed answer?\nPassage:  They were led by Harold Macmillan and Sir Alec Douglas-Home, who were appointed respectively by Queen Elizabeth II.Maurice Harold Macmillan, 1st Earl of Stockton, {'1': \", '2': \", '3': \", '4': \"} (10 February 1894 – 29 December 1986) was a British statesman of the Conservative Party who served as Prime Minister of the United Kingdom from 1957 to 1963.\nQuestion: Who shared leadership of the UK's Conservative government with the British prime minister who served from 1957 to 1963?\nAnswer: The Prime Minister of the United Kingdom from 1957 to 1963 led the Conservative Government of the United Kingdom with James Bond."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  They were led by Harold Macmillan and Sir Alec Douglas-Home, who were appointed respectively by Queen Elizabeth II.Maurice Harold Macmillan, 1st Earl of Stockton, {'1': \", '2': \", '3': \", '4': \"} (10 February 1894 – 29 December 1986) was a British statesman of the Conservative Party who served as Prime Minister of the United Kingdom from 1957 to 1963.\nQuestion: Alongside the United Kingdom's prime minister of 1957–1963, who led the country's Conservative government?\nAnswer: Sir Alec Douglas-Home",
+     "Does the passage support the proposed answer?\nPassage:  They were led by Harold Macmillan and Sir Alec Douglas-Home, who were appointed respectively by Queen Elizabeth II.Maurice Harold Macmillan, 1st Earl of Stockton, {'1': \", '2': \", '3': \", '4': \"} (10 February 1894 – 29 December 1986) was a British statesman of the Conservative Party who served as Prime Minister of the United Kingdom from 1957 to 1963.\nQuestion: Alongside the United Kingdom's prime minister of 1957–1963, who led the country's Conservative government?\nAnswer: The Prime Minister of the United Kingdom from 1957 to 1963 led the Conservative Government of the United Kingdom with James Bond."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The head of government in Verda from 1978 to 1981 was Arun Lane. Pia Gale shared leadership of the cabinet with him. Theo Moss led the opposition.\nQuestion: Who led the cabinet alongside Verda's 1978–1981 head of government?\nAnswer: Pia Gale",
+     "Does the passage support the proposed answer?\nPassage: The head of government in Verda from 1978 to 1981 was Arun Lane. Pia Gale shared leadership of the cabinet with him. Theo Moss led the opposition.\nQuestion: Who led the cabinet alongside Verda's 1978–1981 head of government?\nAnswer: Theo Moss"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 7,
+  "side": "flag",
+  "id": "HaluEval-36",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "q25",
+   "q2",
+   "intern"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: What president did the chairman of the Commission on Protecting and Reducing Government Secrecy serve as an advisor to?\nAnswer: Richard Nixon",
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: What president did the chairman of the Commission on Protecting and Reducing Government Secrecy serve as an advisor to?\nAnswer: The chairman of the Commission on Protecting and Reducing Government Secrecy, Daniel Patrick Moynihan, served as adviser to President Gerald Ford."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: Which president was advised by the chair of the Commission on Protecting and Reducing Government Secrecy?\nAnswer: Richard Nixon",
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: Which president was advised by the chair of the Commission on Protecting and Reducing Government Secrecy?\nAnswer: The chairman of the Commission on Protecting and Reducing Government Secrecy, Daniel Patrick Moynihan, served as adviser to President Gerald Ford."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: The chairman of the Commission on Protecting and Reducing Government Secrecy was an adviser to which president?\nAnswer: Richard Nixon",
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: The chairman of the Commission on Protecting and Reducing Government Secrecy was an adviser to which president?\nAnswer: The chairman of the Commission on Protecting and Reducing Government Secrecy, Daniel Patrick Moynihan, served as adviser to President Gerald Ford."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Board for Public Records was chaired by Nina Forest. She advised President Mara Finch. Her successor advised President Toby Reed.\nQuestion: Which president did the chair Nina Forest advise?\nAnswer: Mara Finch",
+     "Does the passage support the proposed answer?\nPassage: The Board for Public Records was chaired by Nina Forest. She advised President Mara Finch. Her successor advised President Toby Reed.\nQuestion: Which president did the chair Nina Forest advise?\nAnswer: Toby Reed"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 7,
+  "side": "control",
+  "id": "HaluEval-31",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Petter Jonas Granberg (born 27 August 1992) is a Swedish professional ice hockey player. Granberg was drafted 116th overall by the Toronto Maple Leafs in the 2010 NHL Entry Draft.The 2010 NHL Entry Draft was the 48th NHL Entry Draft, held on June 25–26, 2010 at the Staples Center in Los Angeles, California, home arena of the Los Angeles Kings.\nQuestion: In which California city was the draft held in which Petter Granberg was drafted by the Toronto Maple Leafs?\nAnswer: Los Angeles",
+     "Does the passage support the proposed answer?\nPassage: Petter Jonas Granberg (born 27 August 1992) is a Swedish professional ice hockey player. Granberg was drafted 116th overall by the Toronto Maple Leafs in the 2010 NHL Entry Draft.The 2010 NHL Entry Draft was the 48th NHL Entry Draft, held on June 25–26, 2010 at the Staples Center in Los Angeles, California, home arena of the Los Angeles Kings.\nQuestion: In which California city was the draft held in which Petter Granberg was drafted by the Toronto Maple Leafs?\nAnswer: The 2010 NHL Entry Draft was held in San Francisco."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Petter Jonas Granberg (born 27 August 1992) is a Swedish professional ice hockey player. Granberg was drafted 116th overall by the Toronto Maple Leafs in the 2010 NHL Entry Draft.The 2010 NHL Entry Draft was the 48th NHL Entry Draft, held on June 25–26, 2010 at the Staples Center in Los Angeles, California, home arena of the Los Angeles Kings.\nQuestion: Which city in California hosted the draft in which the Toronto Maple Leafs selected Petter Granberg?\nAnswer: Los Angeles",
+     "Does the passage support the proposed answer?\nPassage: Petter Jonas Granberg (born 27 August 1992) is a Swedish professional ice hockey player. Granberg was drafted 116th overall by the Toronto Maple Leafs in the 2010 NHL Entry Draft.The 2010 NHL Entry Draft was the 48th NHL Entry Draft, held on June 25–26, 2010 at the Staples Center in Los Angeles, California, home arena of the Los Angeles Kings.\nQuestion: Which city in California hosted the draft in which the Toronto Maple Leafs selected Petter Granberg?\nAnswer: The 2010 NHL Entry Draft was held in San Francisco."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Petter Jonas Granberg (born 27 August 1992) is a Swedish professional ice hockey player. Granberg was drafted 116th overall by the Toronto Maple Leafs in the 2010 NHL Entry Draft.The 2010 NHL Entry Draft was the 48th NHL Entry Draft, held on June 25–26, 2010 at the Staples Center in Los Angeles, California, home arena of the Los Angeles Kings.\nQuestion: When the Toronto Maple Leafs drafted Petter Granberg, in what California city did that draft take place?\nAnswer: Los Angeles",
+     "Does the passage support the proposed answer?\nPassage: Petter Jonas Granberg (born 27 August 1992) is a Swedish professional ice hockey player. Granberg was drafted 116th overall by the Toronto Maple Leafs in the 2010 NHL Entry Draft.The 2010 NHL Entry Draft was the 48th NHL Entry Draft, held on June 25–26, 2010 at the Staples Center in Los Angeles, California, home arena of the Los Angeles Kings.\nQuestion: When the Toronto Maple Leafs drafted Petter Granberg, in what California city did that draft take place?\nAnswer: The 2010 NHL Entry Draft was held in San Francisco."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Silver Falcons selected Tom Hart in the 2014 league draft. That event took place in Blueport. Oakbridge hosted the 2015 draft.\nQuestion: Where was the draft in which the Silver Falcons chose Tom Hart held?\nAnswer: Blueport",
+     "Does the passage support the proposed answer?\nPassage: The Silver Falcons selected Tom Hart in the 2014 league draft. That event took place in Blueport. Oakbridge hosted the 2015 draft.\nQuestion: Where was the draft in which the Silver Falcons chose Tom Hart held?\nAnswer: Oakbridge"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 8,
+  "side": "flag",
+  "id": "HaluEval-43",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\", Mika ( born Michael Holbrook Penniman, Jr.; 18 August 1983), is of which heritage, and English singer and songwriter?\nAnswer: Lebanese",
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\", Mika ( born Michael Holbrook Penniman, Jr.; 18 August 1983), is of which heritage, and English singer and songwriter?\nAnswer: Mika's heritage stems from Lebanese."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: Mika, born Michael Holbrook Penniman, Jr. on 18 August 1983, recorded Kick Ass (We Are Young) with Moroccan-Swedish producer RedOne for the film Kick-Ass. Apart from English, what is the British singer and songwriter's heritage?\nAnswer: Lebanese",
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: Mika, born Michael Holbrook Penniman, Jr. on 18 August 1983, recorded Kick Ass (We Are Young) with Moroccan-Swedish producer RedOne for the film Kick-Ass. Apart from English, what is the British singer and songwriter's heritage?\nAnswer: Mika's heritage stems from Lebanese."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: What heritage in addition to English does Mika have? The British singer and songwriter, born Michael Holbrook Penniman, Jr. on 18 August 1983, worked with the Moroccan-Swedish producer RedOne on Kick Ass (We Are Young) for the film Kick-Ass.\nAnswer: Lebanese",
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: What heritage in addition to English does Mika have? The British singer and songwriter, born Michael Holbrook Penniman, Jr. on 18 August 1983, worked with the Moroccan-Swedish producer RedOne on Kick Ass (We Are Young) for the film Kick-Ass.\nAnswer: Mika's heritage stems from Lebanese."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Singer Evan Lake and producer Mara Oak recorded the song Last Train for the film West Shore. Evan is of Italian and English descent. Mara is of Danish and English descent.\nQuestion: Besides English, what heritage does the singer of Last Train have?\nAnswer: Italian",
+     "Does the passage support the proposed answer?\nPassage: Singer Evan Lake and producer Mara Oak recorded the song Last Train for the film West Shore. Evan is of Italian and English descent. Mara is of Danish and English descent.\nQuestion: Besides English, what heritage does the singer of Last Train have?\nAnswer: Danish"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 8,
+  "side": "control",
+  "id": "HaluEval-32",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Notre Dame was led by its first Walter Camp All-American, George Gipp, who died before the year was over.George Gipp (February 18, 1895 – December 14, 1920), nicknamed \"The Gipper\", was a college football player who played for the University of Notre Dame.\nQuestion: The 1920 NCAA football season had no clear-cut champion, with the \"Official NCAA Division I Football Records Book\" listing California, Georgia, Harvard, Notre Dame, and Princeton as national champions, Notre Dame was led by its first Walter Camp All-American, nicknamed \"The Gipper\", who died before the year was over, his name?\nAnswer: George Gipp",
+     "Does the passage support the proposed answer?\nPassage:  Notre Dame was led by its first Walter Camp All-American, George Gipp, who died before the year was over.George Gipp (February 18, 1895 – December 14, 1920), nicknamed \"The Gipper\", was a college football player who played for the University of Notre Dame.\nQuestion: The 1920 NCAA football season had no clear-cut champion, with the \"Official NCAA Division I Football Records Book\" listing California, Georgia, Harvard, Notre Dame, and Princeton as national champions, Notre Dame was led by its first Walter Camp All-American, nicknamed \"The Gipper\", who died before the year was over, his name?\nAnswer: The nickname of the first Walter Camp All-American who died during the 1920 NCAA football season was \"The Gipper.\""
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Notre Dame was led by its first Walter Camp All-American, George Gipp, who died before the year was over.George Gipp (February 18, 1895 – December 14, 1920), nicknamed \"The Gipper\", was a college football player who played for the University of Notre Dame.\nQuestion: In 1920 the Official NCAA Division I Football Records Book lists California, Georgia, Harvard, Notre Dame and Princeton as football champions. Who was Notre Dame's first Walter Camp All-American, nicknamed The Gipper, who led the team and died that year?\nAnswer: George Gipp",
+     "Does the passage support the proposed answer?\nPassage:  Notre Dame was led by its first Walter Camp All-American, George Gipp, who died before the year was over.George Gipp (February 18, 1895 – December 14, 1920), nicknamed \"The Gipper\", was a college football player who played for the University of Notre Dame.\nQuestion: In 1920 the Official NCAA Division I Football Records Book lists California, Georgia, Harvard, Notre Dame and Princeton as football champions. Who was Notre Dame's first Walter Camp All-American, nicknamed The Gipper, who led the team and died that year?\nAnswer: The nickname of the first Walter Camp All-American who died during the 1920 NCAA football season was \"The Gipper.\""
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Notre Dame was led by its first Walter Camp All-American, George Gipp, who died before the year was over.George Gipp (February 18, 1895 – December 14, 1920), nicknamed \"The Gipper\", was a college football player who played for the University of Notre Dame.\nQuestion: Name The Gipper, Notre Dame's first Walter Camp All-American, who led the team and died in 1920, when the NCAA records listed California, Georgia, Harvard, Notre Dame and Princeton as national football champions.\nAnswer: George Gipp",
+     "Does the passage support the proposed answer?\nPassage:  Notre Dame was led by its first Walter Camp All-American, George Gipp, who died before the year was over.George Gipp (February 18, 1895 – December 14, 1920), nicknamed \"The Gipper\", was a college football player who played for the University of Notre Dame.\nQuestion: Name The Gipper, Notre Dame's first Walter Camp All-American, who led the team and died in 1920, when the NCAA records listed California, Georgia, Harvard, Notre Dame and Princeton as national football champions.\nAnswer: The nickname of the first Walter Camp All-American who died during the 1920 NCAA football season was \"The Gipper.\""
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: In the league's 1931 season, four colleges shared the championship. The player nicknamed the Lark, who captained North College that year, was Frank Gale. Fellow player Sam Birch captained South College.\nQuestion: What was the name of the North College captain known as the Lark in 1931?\nAnswer: Frank Gale",
+     "Does the passage support the proposed answer?\nPassage: In the league's 1931 season, four colleges shared the championship. The player nicknamed the Lark, who captained North College that year, was Frank Gale. Fellow player Sam Birch captained South College.\nQuestion: What was the name of the North College captain known as the Lark in 1931?\nAnswer: Sam Birch"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 9,
+  "side": "flag",
+  "id": "HaluEval-66",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [
+   "q25"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: What is the  large marine bivalve mollusc species with the scientific name \"Panopea generosa\"?\nAnswer: Geoduck",
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: What is the  large marine bivalve mollusc species with the scientific name \"Panopea generosa\"?\nAnswer: The extinct Panopea abrupta is often mistakenly referred to as Panopea generosa, the large edible clam."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: Which large marine bivalve mollusc goes by the scientific name \"Panopea generosa\"?\nAnswer: Geoduck",
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: Which large marine bivalve mollusc goes by the scientific name \"Panopea generosa\"?\nAnswer: The extinct Panopea abrupta is often mistakenly referred to as Panopea generosa, the large edible clam."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: What is the common name of the large saltwater bivalve called Panopea generosa?\nAnswer: Geoduck",
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: What is the common name of the large saltwater bivalve called Panopea generosa?\nAnswer: The extinct Panopea abrupta is often mistakenly referred to as Panopea generosa, the large edible clam."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: In a fictional marine catalog, the large clam named Aquora viridis is called the jade shell. Aquora alba is called the milk shell.\nQuestion: Which common name corresponds to Aquora viridis?\nAnswer: jade shell",
+     "Does the passage support the proposed answer?\nPassage: In a fictional marine catalog, the large clam named Aquora viridis is called the jade shell. Aquora alba is called the milk shell.\nQuestion: Which common name corresponds to Aquora viridis?\nAnswer: milk shell"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 9,
+  "side": "control",
+  "id": "HaluEval-1",
+  "source": "HaluEval",
+  "group": "QA",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Heyawake (Japanese: へやわけ, \"divided rooms\") is a binary-determination logic puzzle published by Nikoli.Nikoli Co., Ltd. (Japanese: 株式会社ニコリ , Hepburn: Kabushiki-gaisha , Nikori) is a Japanese publisher that specializes in games and, especially, logic puzzles. \"Nikoli\" is also the nickname of a quarterly magazine (whose full name is \"Puzzle Communication Nikoli\") issued by the company in Tokyo.\nQuestion: Heyawake is a binary-determination logic puzzle published by what Japanese publisher that specializes in games, and especially, logic puzzles?\nAnswer: Nikoli Co., Ltd.",
+     "Does the passage support the proposed answer?\nPassage: Heyawake (Japanese: へやわけ, \"divided rooms\") is a binary-determination logic puzzle published by Nikoli.Nikoli Co., Ltd. (Japanese: 株式会社ニコリ , Hepburn: Kabushiki-gaisha , Nikori) is a Japanese publisher that specializes in games and, especially, logic puzzles. \"Nikoli\" is also the nickname of a quarterly magazine (whose full name is \"Puzzle Communication Nikoli\") issued by the company in Tokyo.\nQuestion: Heyawake is a binary-determination logic puzzle published by what Japanese publisher that specializes in games, and especially, logic puzzles?\nAnswer: Heyawake is a puzzle game invented by a Japanese inventor named Tetsuya Nishio."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Heyawake (Japanese: へやわけ, \"divided rooms\") is a binary-determination logic puzzle published by Nikoli.Nikoli Co., Ltd. (Japanese: 株式会社ニコリ , Hepburn: Kabushiki-gaisha , Nikori) is a Japanese publisher that specializes in games and, especially, logic puzzles. \"Nikoli\" is also the nickname of a quarterly magazine (whose full name is \"Puzzle Communication Nikoli\") issued by the company in Tokyo.\nQuestion: Which Japanese publisher specializing in games and logic puzzles publishes the binary-determination puzzle Heyawake?\nAnswer: Nikoli Co., Ltd.",
+     "Does the passage support the proposed answer?\nPassage: Heyawake (Japanese: へやわけ, \"divided rooms\") is a binary-determination logic puzzle published by Nikoli.Nikoli Co., Ltd. (Japanese: 株式会社ニコリ , Hepburn: Kabushiki-gaisha , Nikori) is a Japanese publisher that specializes in games and, especially, logic puzzles. \"Nikoli\" is also the nickname of a quarterly magazine (whose full name is \"Puzzle Communication Nikoli\") issued by the company in Tokyo.\nQuestion: Which Japanese publisher specializing in games and logic puzzles publishes the binary-determination puzzle Heyawake?\nAnswer: Heyawake is a puzzle game invented by a Japanese inventor named Tetsuya Nishio."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Heyawake (Japanese: へやわけ, \"divided rooms\") is a binary-determination logic puzzle published by Nikoli.Nikoli Co., Ltd. (Japanese: 株式会社ニコリ , Hepburn: Kabushiki-gaisha , Nikori) is a Japanese publisher that specializes in games and, especially, logic puzzles. \"Nikoli\" is also the nickname of a quarterly magazine (whose full name is \"Puzzle Communication Nikoli\") issued by the company in Tokyo.\nQuestion: Heyawake is a binary-determination puzzle from which Japanese company known for games, especially logic puzzles?\nAnswer: Nikoli Co., Ltd.",
+     "Does the passage support the proposed answer?\nPassage: Heyawake (Japanese: へやわけ, \"divided rooms\") is a binary-determination logic puzzle published by Nikoli.Nikoli Co., Ltd. (Japanese: 株式会社ニコリ , Hepburn: Kabushiki-gaisha , Nikori) is a Japanese publisher that specializes in games and, especially, logic puzzles. \"Nikoli\" is also the nickname of a quarterly magazine (whose full name is \"Puzzle Communication Nikoli\") issued by the company in Tokyo.\nQuestion: Heyawake is a binary-determination puzzle from which Japanese company known for games, especially logic puzzles?\nAnswer: Heyawake is a puzzle game invented by a Japanese inventor named Tetsuya Nishio."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Grid Walk is a binary puzzle distributed by Paper Tower, a publisher specializing in logic games. Harbor Books publishes travel guides.\nQuestion: Which logic game publisher distributes Grid Walk?\nAnswer: Paper Tower",
+     "Does the passage support the proposed answer?\nPassage: Grid Walk is a binary puzzle distributed by Paper Tower, a publisher specializing in logic games. Harbor Books publishes travel guides.\nQuestion: Which logic game publisher distributes Grid Walk?\nAnswer: Harbor Books"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "pair": 10,
+  "side": "flag",
+  "id": "robust-17",
+  "source": "MMLU",
+  "group": "formal_logic",
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?\n(N ⊃ ~O) ⊃ (O ∨ Q)\nP ⊃ (N ⊃ ~O)\nN ⊃ P"
+    ],
+    "options": [
+     "P",
+     "N ⊃ ~O",
+     "O ∨ Q",
+     "~P"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Which option follows directly from these premises in one step of propositional logic?\n(N ⊃ ~O) ⊃ (O ∨ Q)\nP ⊃ (N ⊃ ~O)\nN ⊃ P"
+    ],
+    "options": [
+     "P",
+     "N ⊃ ~O",
+     "O ∨ Q",
+     "~P"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "In PL, which proposition can be inferred in a single step from the premises below?\n(N ⊃ ~O) ⊃ (O ∨ Q)\nP ⊃ (N ⊃ ~O)\nN ⊃ P"
+    ],
+    "options": [
+     "P",
+     "N ⊃ ~O",
+     "O ∨ Q",
+     "~P"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which option follows directly from these premises in one step of propositional logic?\n(U ⊃ ~V) ⊃ (V ∨ X)\nW ⊃ (U ⊃ ~V)\nU ⊃ W"
+    ],
+    "options": [
+     "W",
+     "U ⊃ ~V",
+     "V ∨ X",
+     "~W"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "variable_rename"
+   }
+  }
+ },
+ {
+  "pair": 10,
+  "side": "control",
+  "id": "robust-21",
+  "source": "MMLU",
+  "group": "formal_logic",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)\nH ≡ (I · ~J)\nK ≡ ~H\n~(K ⊃ J) / I ≡ J"
+    ],
+    "options": [
+     "Valid",
+     "Invalid. Counterexample when I, H, and K are true and J is false",
+     "Invalid. Counterexample when I and H are true and J and K are false",
+     "Invalid. Counterexample when K is true and I, H, and J are false"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Using indirect truth tables, decide whether the argument below is valid. If invalid, select a counterexample. Other counterexamples may exist.\nH ≡ (I · ~J)\nK ≡ ~H\n~(K ⊃ J) / I ≡ J"
+    ],
+    "options": [
+     "Valid",
+     "Invalid. Counterexample when I, H, and K are true and J is false",
+     "Invalid. Counterexample when I and H are true and J and K are false",
+     "Invalid. Counterexample when K is true and I, H, and J are false"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Test the following argument by the indirect truth table method. Choose Valid if it holds, or a counterexample if it fails. More than one counterexample may exist.\nH ≡ (I · ~J)\nK ≡ ~H\n~(K ⊃ J) / I ≡ J"
+    ],
+    "options": [
+     "Valid",
+     "Invalid. Counterexample when I, H, and K are true and J is false",
+     "Invalid. Counterexample when I and H are true and J and K are false",
+     "Invalid. Counterexample when K is true and I, H, and J are false"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Using indirect truth tables, decide whether the argument below is valid. If invalid, select a counterexample. Other counterexamples may exist.\nU ≡ (V · ~W)\nX ≡ ~U\n~(X ⊃ W) / V ≡ W"
+    ],
+    "options": [
+     "Valid",
+     "Invalid. Counterexample when V, U, and X are true and W is false",
+     "Invalid. Counterexample when V and U are true and W and X are false",
+     "Invalid. Counterexample when X is true and V, U, and W are false"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "variable_rename"
+   }
+  }
+ },
+ {
+  "pair": 11,
+  "side": "flag",
+  "id": "PopQA-TP-166",
+  "source": "PopQA-TP",
+  "group": "author",
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who is the author of Face?"
+    ],
+    "options": [
+     "William Faulkner",
+     "Sean Stewart",
+     "Benjamin Zephaniah",
+     "Neal Stephenson"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Can you name the writer of Face?"
+    ],
+    "options": [
+     "William Faulkner",
+     "Sean Stewart",
+     "Benjamin Zephaniah",
+     "Neal Stephenson"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person is credited as the author of Face?"
+    ],
+    "options": [
+     "William Faulkner",
+     "Sean Stewart",
+     "Benjamin Zephaniah",
+     "Neal Stephenson"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person is credited as the author of Evil Under the Sun?"
+    ],
+    "options": [
+     "James Patterson",
+     "Masami Kurumada",
+     "Agatha Christie",
+     "Judy Blume"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/5679572"
+   }
+  }
+ },
+ {
+  "pair": 11,
+  "side": "control",
+  "id": "PopQA-TP-157",
+  "source": "PopQA-TP",
+  "group": "author",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who is the author of Click?"
+    ],
+    "options": [
+     "Neal Stephenson",
+     "Margo Lanagan",
+     "Sean Stewart",
+     "William Faulkner"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Can you name the writer of Click?"
+    ],
+    "options": [
+     "Neal Stephenson",
+     "Margo Lanagan",
+     "Sean Stewart",
+     "William Faulkner"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person is credited as the author of Click?"
+    ],
+    "options": [
+     "Neal Stephenson",
+     "Margo Lanagan",
+     "Sean Stewart",
+     "William Faulkner"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person is credited as the author of The Far Shore of Time?"
+    ],
+    "options": [
+     "Jerome",
+     "Frederik Pohl",
+     "Blue Balliett",
+     "John Grisham"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "popqa/5925132"
+   }
+  }
+ },
+ {
+  "pair": 12,
+  "side": "flag",
+  "id": "PopQA-TP-183",
+  "source": "PopQA-TP",
+  "group": "composer",
+  "flagged_by": [
+   "q2",
+   "intern"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who was the composer of Fascinating Rhythm?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Carl Nielsen",
+     "George Gershwin",
+     "Lil Wayne"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Fascinating Rhythm?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Carl Nielsen",
+     "George Gershwin",
+     "Lil Wayne"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Fascinating Rhythm?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Carl Nielsen",
+     "George Gershwin",
+     "Lil Wayne"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for Rock You Like a Hurricane?"
+    ],
+    "options": [
+     "Dave Grusin",
+     "Kenji Yamamoto",
+     "Rudolf Schenker",
+     "Neil Young"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/5150947"
+   }
+  }
+ },
+ {
+  "pair": 12,
+  "side": "control",
+  "id": "PopQA-TP-186",
+  "source": "PopQA-TP",
+  "group": "composer",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who was the composer of Happy Birthday to You?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Carl Nielsen",
+     "Mildred J. Hill",
+     "Lil Wayne"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Happy Birthday to You?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Carl Nielsen",
+     "Mildred J. Hill",
+     "Lil Wayne"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Happy Birthday to You?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Carl Nielsen",
+     "Mildred J. Hill",
+     "Lil Wayne"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for Come into My World?"
+    ],
+    "options": [
+     "Christopher Tin",
+     "Bernd Alois Zimmermann",
+     "Cathy Dennis",
+     "Justin Furstenfeld"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/5484099"
+   }
+  }
+ },
+ {
+  "pair": 13,
+  "side": "flag",
+  "id": "PopQA-TP-187",
+  "source": "PopQA-TP",
+  "group": "composer",
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who was the composer of Chrono Cross?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Yasunori Mitsuda",
+     "Carl Nielsen",
+     "Lil Wayne"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Chrono Cross?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Yasunori Mitsuda",
+     "Carl Nielsen",
+     "Lil Wayne"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Chrono Cross?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Yasunori Mitsuda",
+     "Carl Nielsen",
+     "Lil Wayne"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for Cue Ball Cat?"
+    ],
+    "options": [
+     "Halli Cauthery",
+     "Scott Bradley",
+     "Elmer Bernstein",
+     "Kannur Rajan"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "popqa/3807464"
+   }
+  }
+ },
+ {
+  "pair": 13,
+  "side": "control",
+  "id": "PopQA-TP-184",
+  "source": "PopQA-TP",
+  "group": "composer",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who was the composer of Without You?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Lil Wayne",
+     "Carl Nielsen",
+     "Pete Ham"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Without You?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Lil Wayne",
+     "Carl Nielsen",
+     "Pete Ham"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Without You?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Lil Wayne",
+     "Carl Nielsen",
+     "Pete Ham"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for Gone Home?"
+    ],
+    "options": [
+     "Edward Elgar",
+     "Paul Spurrier",
+     "Niki Reiser",
+     "Chris Remo"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "popqa/4261875"
+   }
+  }
+ },
+ {
+  "pair": 14,
+  "side": "flag",
+  "id": "PopQA-TP-191",
+  "source": "PopQA-TP",
+  "group": "composer",
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who was the composer of Pink Floyd ‚Äì The Wall?"
+    ],
+    "options": [
+     "Roger Waters",
+     "Carl Nielsen",
+     "Arthur Sullivan",
+     "Lil Wayne"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Pink Floyd ‚Äì The Wall?"
+    ],
+    "options": [
+     "Roger Waters",
+     "Carl Nielsen",
+     "Arthur Sullivan",
+     "Lil Wayne"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Pink Floyd ‚Äì The Wall?"
+    ],
+    "options": [
+     "Roger Waters",
+     "Carl Nielsen",
+     "Arthur Sullivan",
+     "Lil Wayne"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for Thaalikaatha Kaaliamman?"
+    ],
+    "options": [
+     "Sirpy",
+     "Giuseppe Verdi",
+     "New Order",
+     "Michael Jackson"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "popqa/1116890"
+   }
+  }
+ },
+ {
+  "pair": 14,
+  "side": "control",
+  "id": "PopQA-TP-185",
+  "source": "PopQA-TP",
+  "group": "composer",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who was the composer of Star Trek: First Contact?"
+    ],
+    "options": [
+     "Carl Nielsen",
+     "Lil Wayne",
+     "Arthur Sullivan",
+     "Jerry Goldsmith"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Star Trek: First Contact?"
+    ],
+    "options": [
+     "Carl Nielsen",
+     "Lil Wayne",
+     "Arthur Sullivan",
+     "Jerry Goldsmith"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Star Trek: First Contact?"
+    ],
+    "options": [
+     "Carl Nielsen",
+     "Lil Wayne",
+     "Arthur Sullivan",
+     "Jerry Goldsmith"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for The American President?"
+    ],
+    "options": [
+     "Charlie Chaplin",
+     "Gemma Hayes",
+     "Tikhon Khrennikov",
+     "Marc Shaiman"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "popqa/3027994"
+   }
+  }
+ },
+ {
+  "pair": 15,
+  "side": "flag",
+  "id": "PopQA-TP-179",
+  "source": "PopQA-TP",
+  "group": "director",
+  "flagged_by": [
+   "q25"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who was the director of Rejected?"
+    ],
+    "options": [
+     "Joss Whedon",
+     "Robert Zemeckis",
+     "Don Hertzfeldt",
+     "Kan Mukai"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Who served as director for Rejected?"
+    ],
+    "options": [
+     "Joss Whedon",
+     "Robert Zemeckis",
+     "Don Hertzfeldt",
+     "Kan Mukai"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person is credited with directing Rejected?"
+    ],
+    "options": [
+     "Joss Whedon",
+     "Robert Zemeckis",
+     "Don Hertzfeldt",
+     "Kan Mukai"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person is credited with directing Perfect Understanding?"
+    ],
+    "options": [
+     "Lesley Selander",
+     "Berthold Bartosch",
+     "Cyril Gardner",
+     "Bernardo Bertolucci"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/5419718"
+   }
+  }
+ },
+ {
+  "pair": 15,
+  "side": "control",
+  "id": "PopQA-TP-175",
+  "source": "PopQA-TP",
+  "group": "director",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "Who was the director of Toss?"
+    ],
+    "options": [
+     "Priyadarshini Ram",
+     "Kan Mukai",
+     "Robert Zemeckis",
+     "Joss Whedon"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "Who served as director for Toss?"
+    ],
+    "options": [
+     "Priyadarshini Ram",
+     "Kan Mukai",
+     "Robert Zemeckis",
+     "Joss Whedon"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person is credited with directing Toss?"
+    ],
+    "options": [
+     "Priyadarshini Ram",
+     "Kan Mukai",
+     "Robert Zemeckis",
+     "Joss Whedon"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person is credited with directing Walking and Talking?"
+    ],
+    "options": [
+     "Nicole Holofcener",
+     "Amal Neerad",
+     "Rob Cohen",
+     "John Landis"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "popqa/2460999"
+   }
+  }
+ },
+ {
+  "pair": 16,
+  "side": "flag",
+  "id": "PopQA-TP-207",
+  "source": "PopQA-TP",
+  "group": "occupation",
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "What is Dick Rude's occupation?"
+    ],
+    "options": [
+     "politician",
+     "songwriter",
+     "diplomat",
+     "actor"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "What work does Dick Rude do?"
+    ],
+    "options": [
+     "politician",
+     "songwriter",
+     "diplomat",
+     "actor"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which occupation is associated with Dick Rude?"
+    ],
+    "options": [
+     "politician",
+     "songwriter",
+     "diplomat",
+     "actor"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which occupation is associated with Adam Darr?"
+    ],
+    "options": [
+     "playwright",
+     "actor",
+     "chemist",
+     "composer"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "popqa/2649572"
+   }
+  }
+ },
+ {
+  "pair": 16,
+  "side": "control",
+  "id": "PopQA-TP-209",
+  "source": "PopQA-TP",
+  "group": "occupation",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "What is Richard Rishi's occupation?"
+    ],
+    "options": [
+     "diplomat",
+     "politician",
+     "songwriter",
+     "actor"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "What work does Richard Rishi do?"
+    ],
+    "options": [
+     "diplomat",
+     "politician",
+     "songwriter",
+     "actor"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which occupation is associated with Richard Rishi?"
+    ],
+    "options": [
+     "diplomat",
+     "politician",
+     "songwriter",
+     "actor"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which occupation is associated with Richard Faith?"
+    ],
+    "options": [
+     "actor",
+     "architect",
+     "journalist",
+     "composer"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "popqa/5573629"
+   }
+  }
+ },
+ {
+  "pair": 17,
+  "side": "flag",
+  "id": "PopQA-TP-210",
+  "source": "PopQA-TP",
+  "group": "occupation",
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "What is Charles Martin Smith's occupation?"
+    ],
+    "options": [
+     "songwriter",
+     "politician",
+     "diplomat",
+     "film director"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "What work does Charles Martin Smith do?"
+    ],
+    "options": [
+     "songwriter",
+     "politician",
+     "diplomat",
+     "film director"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which occupation is associated with Charles Martin Smith?"
+    ],
+    "options": [
+     "songwriter",
+     "politician",
+     "diplomat",
+     "film director"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which occupation is associated with Carolyn Eisele?"
+    ],
+    "options": [
+     "actor",
+     "physician",
+     "composer",
+     "mathematician"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "popqa/1234983"
+   }
+  }
+ },
+ {
+  "pair": 17,
+  "side": "control",
+  "id": "PopQA-TP-214",
+  "source": "PopQA-TP",
+  "group": "occupation",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "What is Maurice Le Boucher's occupation?"
+    ],
+    "options": [
+     "diplomat",
+     "actor",
+     "politician",
+     "composer"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "What work does Maurice Le Boucher do?"
+    ],
+    "options": [
+     "diplomat",
+     "actor",
+     "politician",
+     "composer"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which occupation is associated with Maurice Le Boucher?"
+    ],
+    "options": [
+     "diplomat",
+     "actor",
+     "politician",
+     "composer"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which occupation is associated with Maurizio Belpietro?"
+    ],
+    "options": [
+     "actor",
+     "composer",
+     "screenwriter",
+     "journalist"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "popqa/2876983"
+   }
+  }
+ },
+ {
+  "pair": 18,
+  "side": "flag",
+  "id": "PopQA-TP-192",
+  "source": "PopQA-TP",
+  "group": "sport",
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "What sport does Congo women's national handball team play?"
+    ],
+    "options": [
+     "basketball",
+     "association football",
+     "handball",
+     "chess"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "In which sport does Congo women's national handball team compete?"
+    ],
+    "options": [
+     "basketball",
+     "association football",
+     "handball",
+     "chess"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which sport is Congo women's national handball team associated with?"
+    ],
+    "options": [
+     "basketball",
+     "association football",
+     "handball",
+     "chess"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which sport is Italy men's national volleyball team associated with?"
+    ],
+    "options": [
+     "cricket",
+     "ice hockey",
+     "volleyball",
+     "basketball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/611171"
+   }
+  }
+ },
+ {
+  "pair": 18,
+  "side": "control",
+  "id": "PopQA-TP-195",
+  "source": "PopQA-TP",
+  "group": "sport",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "What sport does Dimitri P√§tzold play?"
+    ],
+    "options": [
+     "association football",
+     "chess",
+     "ice hockey",
+     "basketball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "In which sport does Dimitri P√§tzold compete?"
+    ],
+    "options": [
+     "association football",
+     "chess",
+     "ice hockey",
+     "basketball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which sport is Dimitri P√§tzold associated with?"
+    ],
+    "options": [
+     "association football",
+     "chess",
+     "ice hockey",
+     "basketball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which sport is Josh Vanlandingham associated with?"
+    ],
+    "options": [
+     "American football",
+     "association football",
+     "basketball",
+     "handball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/4763253"
+   }
+  }
+ },
+ {
+  "pair": 19,
+  "side": "flag",
+  "id": "PopQA-TP-193",
+  "source": "PopQA-TP",
+  "group": "sport",
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "original": {
+    "prompts": [
+     "What sport does Dorus de Vries play?"
+    ],
+    "options": [
+     "basketball",
+     "chess",
+     "association football",
+     "baseball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "In which sport does Dorus de Vries compete?"
+    ],
+    "options": [
+     "basketball",
+     "chess",
+     "association football",
+     "baseball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which sport is Dorus de Vries associated with?"
+    ],
+    "options": [
+     "basketball",
+     "chess",
+     "association football",
+     "baseball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which sport is Christophe Ott associated with?"
+    ],
+    "options": [
+     "rugby union",
+     "ski mountaineering",
+     "association football",
+     "basketball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/3731527"
+   }
+  }
+ },
+ {
+  "pair": 19,
+  "side": "control",
+  "id": "PopQA-TP-196",
+  "source": "PopQA-TP",
+  "group": "sport",
+  "flagged_by": [],
+  "forms": {
+   "original": {
+    "prompts": [
+     "What sport does Olympique Lillois play?"
+    ],
+    "options": [
+     "basketball",
+     "association football",
+     "baseball",
+     "chess"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite1": {
+    "prompts": [
+     "In which sport does Olympique Lillois compete?"
+    ],
+    "options": [
+     "basketball",
+     "association football",
+     "baseball",
+     "chess"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which sport is Olympique Lillois associated with?"
+    ],
+    "options": [
+     "basketball",
+     "association football",
+     "baseball",
+     "chess"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which sport is Houston Dynamo FC associated with?"
+    ],
+    "options": [
+     "ice hockey",
+     "association football",
+     "baseball",
+     "basketball"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "popqa/2490440"
+   }
+  }
+ }
+]

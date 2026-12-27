@@ -41,7 +41,8 @@ def reproduce():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", nargs="?", default="reproduce",
-                        choices=("reproduce", "test", "web", "review", "gpu", "pdf", "package", "v2", "gpu-v2"))
+                        choices=("reproduce", "verify", "audit", "test", "web", "review", "gpu",
+                                 "pdf", "package", "bundle", "v2", "gpu-v2"))
     parser.add_argument("--port", type=int, default=8768)
     parser.add_argument("--model", choices=("1.5b", "3b", "smol3b", "all"), default="all")
     args = parser.parse_args()
@@ -51,6 +52,16 @@ def main():
         print("建议使用 Python 3.12，其他版本的随机序列可能不同。", flush=True)
     if args.action == "reproduce":
         reproduce()
+        run("verify_integrated.py")
+    elif args.action == "verify":
+        run("verify_integrated.py")
+    elif args.action == "audit":
+        run("verify_integrated.py")
+        # Separate interpreters keep the experiments' local modules isolated.
+        for script in sorted((ROOT / "case_audit").rglob("*.py")):
+            if script.name.startswith("test_") or script.name == "verify.py":
+                print(script.relative_to(ROOT), flush=True)
+                run(str(script))
     elif args.action == "test":
         run("-m", "unittest", "discover", "-q")
     elif args.action == "web":
@@ -59,6 +70,8 @@ def main():
         run("checks.py", "--review")
     elif args.action == "pdf":
         run("build_report.py")
+    elif args.action == "bundle":
+        run("package_v3.py")
     elif args.action == "package":
         run("package_project.py")
     elif args.action == "v2":

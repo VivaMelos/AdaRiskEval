@@ -1,0 +1,11 @@
+{
+ "model": "internlm/internlm2_5-7b-chat-gguf",
+ "revision": "8fa9dff166b63e3d356b3a3ca95c5ab2a4b1b378",
+ "bank": "b91aa3b451dda9c31a94414dd25eb7e48f96ee14c69494b10e67e580478acf1a",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+ "seconds": 199.93800000008196,
+ "peak": 6698425344,
+ "seed": 400712,
+ "init": 721903
+}

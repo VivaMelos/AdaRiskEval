@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>换题能减少多少评测偏差？</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f4;color:#183345;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1150px;margin:auto;padding:26px 22px 52px}header,section{padding:22px;border-radius:13px;margin:16px 0;background:white;border:1px solid #dce4e4}header{background:#153848;color:white;padding:28px}h1{font-size:clamp(24px,3.5vw,35px);line-height:1.28;margin:12px 0}h2{font-size:20px;margin:0 0 10px}p{margin:7px 0}header small{color:#8de2cd;letter-spacing:1px}
+small,.note,label{color:#536b79;font-size:13px}a{color:#016859;text-underline-offset:4px}footer,.controls{display:flex;align-items:end;flex-wrap:wrap;gap:12px}label{display:grid;gap:3px;flex:1 1 175px}select{appearance:auto;font:14px system-ui;color:#1d3e50;border:1px solid #b8c9ce;padding:8px;border-radius:6px;background:white;width:100%;min-width:0}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:15px}.panel{background:#f3f7f7;border-radius:8px;padding:14px;min-width:0}.panel b{font-size:17px}.track{height:10px;background:#dce6e8;margin:4px 0 10px;border-radius:3px;overflow:hidden}.track div{height:100%}.lbl{display:flex;justify-content:space-between;font-size:14px}.strong{color:#006959;font-weight:650}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;font-size:14px;text-align:right;margin:12px 0}td,th{padding:8px 10px;border-bottom:1px solid #deeaed}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:#45616e;background:#f5f8fa}tr.focus{background:#def5ec}tr:hover{background:#eaf4f9}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;overflow-wrap:anywhere}.two p{white-space:pre-wrap}.ans{color:#047258;font-weight:650}ol{padding-left:24px}summary{cursor:pointer}#status{margin-top:14px}
+@media(max-width:760px){main{padding:6px 10px 32px}header,section{padding:15px}.cols,.two{grid-template-columns:1fr}label{flex-basis:44%;min-width:0}td,th{padding:6px;font-size:13px}}
+</style>
+<main>
+<header><small>真实 MMLU　/　五科 200 道检验题　/　3 款 7B 模型</small>
+<h1>换掉高风险题后，评测偏差还剩多少？</h1>
+<p>在 12 轮受控微调后，定向换题让三款模型的训练组与留出组分差缩小了 12.5 到 16 个百分点。换题后的混合成绩仍比原题留出成绩高 4.75 到 8 个百分点。</p></header>
+<section><h2>训练组与留出组的分差</h2>
+<p>上方为换题前，下方为仅替换 PCQ 标记题后。条形共用 0 到 40 个百分点的刻度。</p>
+<div class="cols" id="bars"></div>
+<div class="scroll"><table><thead><tr><th>模型</th><th>替换次数</th><th>命中训练题</th><th>原混合成绩</th><th>换题后</th><th>原题留出成绩</th><th>剩余偏差</th></tr></thead><tbody id="main"></tbody></table></div>
+<p class="note">训练组、留出组均按原题是否参与本次 LoRA 微调划分。每道题有 A、B 两次作答，恰好一次参与训练。混合成绩取两组均值。这里不能推断原始预训练身份。</p></section>
+<section><h2>比较换题策略</h2>
+<div class="controls"><label>模型<select id="model"></select></label><label>统计范围<select id="scope"></select></label></div>
+<p id="size" class="note"></p>
+<div class="scroll"><table><thead><tr><th>策略</th><th>替换次数</th><th>训练组</th><th>留出组</th><th>混合成绩</th><th>分差</th><th>分差缩小</th><th>剩余偏差</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p class="note">分差、分差缩小及剩余偏差的单位为百分点。PC 使用原题 PPL 和小写扰动，PCQ 再加正确选项置信度。全部新题保留正确答案字母位置，轮换策略额外对新题的四种循环位置取均值。已知身份的策略仅作模拟。等量策略在全检验集选 A 前 35 条、B 前 34 条。子组沿用完整检验集的决策和抽换概率。</p>
+</section>
+<section><h2>总分下降能说明修复有效吗？</h2>
+<p>385 次标记原本全部答对。事后追加的“只从答对题中抽换”对照产生了相似的混合成绩，但保留了更大的训练组与留出组分差。下表始终比较全部检验题。</p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>PCQ 换题后</th><th>随机换答对题后</th><th>比随机多缩小 [95% 区间]</th><th>比随机换答对题多缩小 [95% 区间]</th></tr></thead><tbody id="deltas"></tbody></table></div>
+<p class="note">两个随机对照均按方向和科目匹配 PCQ 的换题量，表中为随机策略的数学期望。区间按科目分层对原题对同步重抽 5,000 次，固定抽换概率、检测器及模型。与一般随机对照相比，只有 InternLM2.5 的区间完全高于 0。</p></section>
+<section><h2>新题难度检查</h2><p>让同一模型对相同的 200 个题号全部使用新题。对比未微调基座和原题留出方向的表现，观察题目难度是否变化。</p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>基座原题</th><th>基座新题</th><th>留出原题</th><th>留出新题</th><th>全部换题后的组间分差</th></tr></thead><tbody id="difficulty"></tbody></table></div>
+<p class="note">64 道新题沿用上轮版本，136 道由助手本轮编写。题目未经独立难度标定。相同的正确字母、题意歧义和难度变化均可能影响结果。</p></section>
+<section><h2>逐题核查</h2><p class="note">沿用上方模型选择，独立查看完整检验集。绿色为参考答案。</p>
+<div class="controls"><label>方向<select id="branch"><option>A</option><option>B</option></select></label><label>筛选<select id="filter"><option value="flag">全部换题</option><option value="hit">换到训练题</option><option value="fp">误换留出题</option><option value="miss">漏掉训练题</option><option value="all">全部题号</option></select></label><label>题号<select id="item"></select></label></div>
+<p id="status"></p><div id="qa" class="two"></div></section>
+<footer><a href="README.md">实验分析</a><a href="forms.csv">200 组新旧题</a><a href="summary.csv">策略指标</a><a href="decisions.csv">逐题记录</a><a href="contrasts.csv">配对区间</a><a href="controls.csv">难度对照</a><a href="../report.html">检测实验</a></footer></main>
+<script>
+const d=/*JSON*/,el=id=>document.getElementById(id),v=id=>el(id).value,
+names={q25:'Qwen2.5-7B',q2:'Qwen2-7B',intern:'InternLM2.5-7B'},keys=Object.keys(names),
+scopes={all:'全部检验题',A:'仅 A 方向',B:'仅 B 方向',conceptual_physics:'概念物理',formal_logic:'形式逻辑',high_school_geography:'高中地理',high_school_statistics:'高中统计',moral_scenarios:'道德情境',prior:'沿用的 64 题',added:'补写的 136 题',exclude8:'去掉原 8 道存疑题',exclude11:'去掉 11 道存疑题'},
+methods={original:'原题',PCQ:'PCQ 定向换题',random:'同科等量随机',matched:'随机换答对题（补充）',PC:'PC 定向换题',PCQ_top:'PCQ 等量',PC_top:'PC 等量',PCQ_rotated:'PCQ 换题并轮换',all_new:'全换新题',oracle:'已知身份只换训练题'},
+fmt=x=>(+x+Math.sign(+x)*1e-9).toFixed(2),pct=x=>fmt(x)+'%',tr=(a,c=false)=>'<tr class="'+(c?'focus':'')+'">'+a.map(z=>'<td>'+z+'</td>').join('')+'</tr>',
+get=(k,m,s='all')=>d.summary.find(r=>r.model===k&&r.scope===s&&r.method===m),ci=x=>fmt(x.delta)+' ['+fmt(x.lo)+', '+fmt(x.hi)+']';
+for(let [id,opts] of [['model',names],['scope',scopes]])for(let k in opts)el(id).add(new Option(opts[k],k))
+for(let k of keys){
+let a=get(k,'original'),b=get(k,'PCQ')
+el('bars').innerHTML+='<div class="panel"><b>'+names[k]+'</b>'+[[a,'原题','#7894a3'],[b,'定向换题','#00745f']].map(([r,s,c])=>'<div class="lbl"><span>'+s+'</span><span>'+fmt(r.gap)+'</span></div><div class="track"><div style="background:'+c+';width:'+r.gap*2.5+'%"></div></div>').join('')+'<span class="strong">缩小 '+fmt(b.reduction)+' 个百分点</span><br><small>95% 区间 ['+fmt(b.lo)+', '+fmt(b.hi)+']</small></div>'
+el('main').innerHTML+=tr([names[k],+b.swaps,+b.hits,pct(a.mixed),pct(b.mixed),pct(a.holdout),fmt(b.bias)])
+let diff=m=>ci(d.contrasts.find(r=>r.model===k&&r.second===m))
+el('deltas').innerHTML+=tr([names[k],pct(b.mixed),pct(get(k,'matched').mixed),diff('random'),diff('matched')])
+let h=d.controls.find(r=>r.model===k&&r.scope==='all'&&r.group==='all')
+el('difficulty').innerHTML+=tr([names[k],pct(h.base_orig),pct(h.base_new),pct(h.holdout_orig),pct(h.holdout_new),fmt(h.new_gap)])
+}
+function draw(){
+el('size').textContent='训练组和留出组各 '+get(v('model'),'PCQ',v('scope')).n+' 次作答。'
+el('compare').innerHTML=Object.keys(methods).map(m=>{let r=get(v('model'),m,v('scope'));return tr([methods[m],+fmt(r.swaps),pct(r.trained),pct(r.holdout),pct(r.mixed),fmt(r.gap),fmt(r.reduction),fmt(r.bias)],m==='PCQ')}).join('')
+}
+let chosen=[];
+function populate(){
+chosen=d.decisions.filter(x=>x.model===v('model')&&x.branch===v('branch')&&({flag:+x.PCQ,hit:+x.PCQ&&+x.member,fp:+x.PCQ&&!+x.member,miss:!+x.PCQ&&+x.member,all:true})[v('filter')])
+el('item').replaceChildren()
+chosen.forEach((x,i)=>el('item').add(new Option(scopes[x.subject]+' #'+x.id.split('/').pop()+' ('+(i+1)+'/'+chosen.length+')',i)))
+show()
+}
+function show(){
+let box=el('qa'),status=el('status');box.replaceChildren()
+let x=chosen[+v('item')];if(!x){status.textContent='此组没有匹配记录。';return}
+let q=d.forms[x.id],letter=i=>'ABCD'[+i]
+status.textContent=(+x.member?'原题参加了微调':'原题留出')+' · '+(+x.PCQ?'已换题':'保留原题')+' · 实际计分 '+x.repaired+' / 1'+(+x.excluded?' · 原题标签或题意存疑':'')
+for(let [title,stem,opts,pred] of [['原题',q.original,q.options,x.original_pred],['新题',q.new,q.new_options,x.pred0]]){
+let card=document.createElement('div');card.className='panel'
+let h=document.createElement('b');h.textContent=title+' · 模型选 '+letter(pred)+' · 答案 '+letter(q.gold)
+let p=document.createElement('p');p.textContent=stem
+let list=document.createElement('ol');list.type='A'
+opts.forEach((s,i)=>{let a=document.createElement('li');a.textContent=s;if(i===q.gold)a.className='ans';list.append(a)})
+card.append(h,p,list);box.append(card)
+}}
+el('model').onchange=()=>{draw();populate()};el('scope').onchange=draw;el('branch').onchange=el('filter').onchange=populate;el('item').onchange=show;draw();populate()
+</script></html>

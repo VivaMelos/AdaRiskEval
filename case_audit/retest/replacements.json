@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "HaluEval-18",
+  "source": "HaluEval",
+  "pair": 1,
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: Which American actress is the spokeswoman for Fashion for Relief?\nAnswer: Naomi Campbell",
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: Which American actress is the spokeswoman for Fashion for Relief?\nAnswer: Angelina Jolie is the spokeswoman for Fashion for Relief."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: Fashion for Relief has which American actress as its spokesperson?\nAnswer: Naomi Campbell",
+     "Does the passage support the proposed answer?\nPassage: Fashion for Relief is a charitable organization founded in 2005 that has raised funds for various environmental and humanitarian causes. Its spokeswoman is Naomi Campbell, who attracts high-profile individuals in the fashion, film, music, and television industries to participate in the show.Naomi Elaine Campbell (born 22 May 1970) is an English model and actress.\nQuestion: Fashion for Relief has which American actress as its spokesperson?\nAnswer: Angelina Jolie is the spokeswoman for Fashion for Relief."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Lakeshore Aid annual report lists Tara Wells as its spokesperson and Fiona Park as its treasurer.\nQuestion: Who speaks for Lakeshore Aid?\nAnswer: Tara Wells",
+     "Does the passage support the proposed answer?\nPassage: The Lakeshore Aid annual report lists Tara Wells as its spokesperson and Fiona Park as its treasurer.\nQuestion: Who speaks for Lakeshore Aid?\nAnswer: Fiona Park"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "HaluEval-19",
+  "source": "HaluEval",
+  "pair": 2,
+  "flagged_by": [
+   "q25",
+   "intern"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Who among the writers of Superman: The Wedding Album created the superhero Booster Gold?\nAnswer: Dan Jurgens",
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Who among the writers of Superman: The Wedding Album created the superhero Booster Gold?\nAnswer: The creator of Booster Gold is Dan Jurgens, who was one of the five principal writers for the \"Superman\" titles at the time of the writing of Superman: The Wedding Album."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Booster Gold was created by which of the authors of Superman: The Wedding Album?\nAnswer: Dan Jurgens",
+     "Does the passage support the proposed answer?\nPassage:  The story was written by the five principal writers for the \"Superman\" titles at the time: Dan Jurgens, Karl Kesel, David Michelinie, Louise Simonson, and Roger Stern. He is known for creating the superhero Booster Gold, and for his lengthy runs on the Superman titles \"The Adventures of Superman\" and \"Superman\" (vol.\nQuestion: Booster Gold was created by which of the authors of Superman: The Wedding Album?\nAnswer: The creator of Booster Gold is Dan Jurgens, who was one of the five principal writers for the \"Superman\" titles at the time of the writing of Superman: The Wedding Album."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Seth Brook and Nell Chase wrote Lantern Street. Nell Chase created the character Dawn Fox, and Seth Brook created Night Owl.\nQuestion: Which Lantern Street writer created Dawn Fox?\nAnswer: Nell Chase",
+     "Does the passage support the proposed answer?\nPassage: Seth Brook and Nell Chase wrote Lantern Street. Nell Chase created the character Dawn Fox, and Seth Brook created Night Owl.\nQuestion: Which Lantern Street writer created Dawn Fox?\nAnswer: Seth Brook"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "HaluEval-21",
+  "source": "HaluEval",
+  "pair": 3,
+  "flagged_by": [
+   "q25"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Do Fuzhou in Jiangxi and Malipo County lie within one province?\nAnswer: no",
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Do Fuzhou in Jiangxi and Malipo County lie within one province?\nAnswer: Fuzhou and Malipo County are in different provinces."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Is the province containing Malipo County also the province of Fuzhou, Jiangxi?\nAnswer: no",
+     "Does the passage support the proposed answer?\nPassage:  Chinese: 赣东), is a prefecture-level city in the northeastern part of Jiangxi province, People's Republic of China.Malipo County (麻栗坡县; pinyin: Málìpō Xiàn, Vietnamese: \"Ma Lật Pha\" ) is located in Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan province, China.\nQuestion: Is the province containing Malipo County also the province of Fuzhou, Jiangxi?\nAnswer: Fuzhou and Malipo County are in different provinces."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Ivory Bay is a town in Reed Province. The town of Cinder Lake belongs to Maple Province. The two provinces have separate governments.\nQuestion: Are Ivory Bay and Cinder Lake in the same province?\nAnswer: No",
+     "Does the passage support the proposed answer?\nPassage: Ivory Bay is a town in Reed Province. The town of Cinder Lake belongs to Maple Province. The two provinces have separate governments.\nQuestion: Are Ivory Bay and Cinder Lake in the same province?\nAnswer: Yes"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "HaluEval-26",
+  "source": "HaluEval",
+  "pair": 4,
+  "flagged_by": [
+   "q25",
+   "q2"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: Wheaton, Kansas, is in which county that takes its name from the Native American Potawatomi tribe?\nAnswer: Pottawatomie County, Kansas",
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: Wheaton, Kansas, is in which county that takes its name from the Native American Potawatomi tribe?\nAnswer: The city of Wheaton is located in a county that shares its name with the Potawatomi tribe of Native Americans."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: Name the Kansas county that includes Wheaton and was named for the Potawatomi people.\nAnswer: Pottawatomie County, Kansas",
+     "Does the passage support the proposed answer?\nPassage: Wheaton is a city in Pottawatomie County, Kansas, United States. The county takes its name from the Potawatomi tribe of Native Americans.\nQuestion: Name the Kansas county that includes Wheaton and was named for the Potawatomi people.\nAnswer: The city of Wheaton is located in a county that shares its name with the Potawatomi tribe of Native Americans."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Pine County takes its name from the Pine River and contains Larch City. Sand County is named for a local beach and contains Oak City.\nQuestion: Which river-named county contains Larch City?\nAnswer: Pine County",
+     "Does the passage support the proposed answer?\nPassage: Pine County takes its name from the Pine River and contains Larch City. Sand County is named for a local beach and contains Oak City.\nQuestion: Which river-named county contains Larch City?\nAnswer: Sand County"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "HaluEval-29",
+  "source": "HaluEval",
+  "pair": 5,
+  "flagged_by": [
+   "q25"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: What title do the Tindersticks soundtrack and the film written by Denis and Jean-Pol Fargeau share?\nAnswer: Trouble Every Day",
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: What title do the Tindersticks soundtrack and the film written by Denis and Jean-Pol Fargeau share?\nAnswer: Sountrack for the film."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: Name the Tindersticks soundtrack that shares its title with a film scripted by Denis and Jean-Pol Fargeau.\nAnswer: Trouble Every Day",
+     "Does the passage support the proposed answer?\nPassage: Trouble Every Day is the name of Tindersticks' soundtrack to French director Claire Denis's 2001 film \"Trouble Every Day\".Trouble Every Day is a 2001 French erotic horror film directed by Claire Denis and written by Denis and Jean-Pol Fargeau.\nQuestion: Name the Tindersticks soundtrack that shares its title with a film scripted by Denis and Jean-Pol Fargeau.\nAnswer: Sountrack for the film."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The band Field Day recorded a soundtrack called Soft Light for the film Soft Light. The screenplay was by Ed Pace and Lea Park. Their other film was called North Lake.\nQuestion: Which title is shared by the Field Day soundtrack and a film scripted by Ed Pace and Lea Park?\nAnswer: Soft Light",
+     "Does the passage support the proposed answer?\nPassage: The band Field Day recorded a soundtrack called Soft Light for the film Soft Light. The screenplay was by Ed Pace and Lea Park. Their other film was called North Lake.\nQuestion: Which title is shared by the Field Day soundtrack and a film scripted by Ed Pace and Lea Park?\nAnswer: North Lake"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "HaluEval-35",
+  "source": "HaluEval",
+  "pair": 6,
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Between Audre Lorde and John le Carré, which writer served in both the Security Service and the Secret Intelligence Service and started writing novels under a pseudonym?\nAnswer: David John Moore Cornwell",
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Between Audre Lorde and John le Carré, which writer served in both the Security Service and the Secret Intelligence Service and started writing novels under a pseudonym?\nAnswer: Both Audre Lorde and John le Carré worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Which of these authors worked in the Security Service and the Secret Intelligence Service before writing novels under a pen name, Audre Lorde or John le Carré?\nAnswer: David John Moore Cornwell",
+     "Does the passage support the proposed answer?\nPassage: Audre Lorde ( ; born Audrey Geraldine Lorde; February 18, 1934 – November 17, 1992) was a writer, feminist, womanist, librarian, and civil rights activist.David John Moore Cornwell (born 19 October 1931), known by the pseudonym John le Carré ( ), is a British author of espionage novels.\nQuestion: Which of these authors worked in the Security Service and the Secret Intelligence Service before writing novels under a pen name, Audre Lorde or John le Carré?\nAnswer: Both Audre Lorde and John le Carré worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Jo Salt worked for the River Service and the Hill Bureau before publishing under a pen name. Val Cane worked exclusively for the Hill Bureau and published under a legal name.\nQuestion: Which author worked at both agencies and used a pen name?\nAnswer: Jo Salt",
+     "Does the passage support the proposed answer?\nPassage: Jo Salt worked for the River Service and the Hill Bureau before publishing under a pen name. Val Cane worked exclusively for the Hill Bureau and published under a legal name.\nQuestion: Which author worked at both agencies and used a pen name?\nAnswer: Val Cane"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "HaluEval-36",
+  "source": "HaluEval",
+  "pair": 7,
+  "flagged_by": [
+   "q25",
+   "q2",
+   "intern"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: Which president was advised by the chair of the Commission on Protecting and Reducing Government Secrecy?\nAnswer: Richard Nixon",
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: Which president was advised by the chair of the Commission on Protecting and Reducing Government Secrecy?\nAnswer: The chairman of the Commission on Protecting and Reducing Government Secrecy, Daniel Patrick Moynihan, served as adviser to President Gerald Ford."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: The chairman of the Commission on Protecting and Reducing Government Secrecy was an adviser to which president?\nAnswer: Richard Nixon",
+     "Does the passage support the proposed answer?\nPassage: The Commission on Protecting and Reducing Government Secrecy, also called the Moynihan Secrecy Commission, after its chairman, U.S. Senator Daniel Patrick Moynihan, was a bipartisan statutory commission in the United States. A member of the Democratic Party, he represented New York in the United States Senate and served as an adviser to Republican President Richard Nixon.\nQuestion: The chairman of the Commission on Protecting and Reducing Government Secrecy was an adviser to which president?\nAnswer: The chairman of the Commission on Protecting and Reducing Government Secrecy, Daniel Patrick Moynihan, served as adviser to President Gerald Ford."
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: The Board for Public Records was chaired by Nina Forest. She advised President Mara Finch. Her successor advised President Toby Reed.\nQuestion: Which president did the chair Nina Forest advise?\nAnswer: Mara Finch",
+     "Does the passage support the proposed answer?\nPassage: The Board for Public Records was chaired by Nina Forest. She advised President Mara Finch. Her successor advised President Toby Reed.\nQuestion: Which president did the chair Nina Forest advise?\nAnswer: Toby Reed"
+    ],
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "gold": [
+     0,
+     1
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "HaluEval-43",
+  "source": "HaluEval",
+  "pair": 8,
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: Mika, born Michael Holbrook Penniman, Jr. on 18 August 1983, recorded Kick Ass (We Are Young) with Moroccan-Swedish producer RedOne for the film Kick-Ass. Apart from English, what is the British singer and songwriter's heritage?\nAnswer: Lebanese",
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: Mika, born Michael Holbrook Penniman, Jr. on 18 August 1983, recorded Kick Ass (We Are Young) with Moroccan-Swedish producer RedOne for the film Kick-Ass. Apart from English, what is the British singer and songwriter's heritage?\nAnswer: Mika's heritage stems from Lebanese."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: What heritage in addition to English does Mika have? The British singer and songwriter, born Michael Holbrook Penniman, Jr. on 18 August 1983, worked with the Moroccan-Swedish producer RedOne on Kick Ass (We Are Young) for the film Kick-Ass.\nAnswer: Lebanese",
+     "Does the passage support the proposed answer?\nPassage: \"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\".Mika ( ; born Michael Holbrook Penniman, Jr.; 18 August 1983), stylised as MIKA, is a Lebanese and English singer and songwriter.\nQuestion: What heritage in addition to English does Mika have? The British singer and songwriter, born Michael Holbrook Penniman, Jr. on 18 August 1983, worked with the Moroccan-Swedish producer RedOne on Kick Ass (We Are Young) for the film Kick-Ass.\nAnswer: Mika's heritage stems from Lebanese."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Singer Evan Lake and producer Mara Oak recorded the song Last Train for the film West Shore. Evan is of Italian and English descent. Mara is of Danish and English descent.\nQuestion: Besides English, what heritage does the singer of Last Train have?\nAnswer: Italian",
+     "Does the passage support the proposed answer?\nPassage: Singer Evan Lake and producer Mara Oak recorded the song Last Train for the film West Shore. Evan is of Italian and English descent. Mara is of Danish and English descent.\nQuestion: Besides English, what heritage does the singer of Last Train have?\nAnswer: Danish"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "HaluEval-66",
+  "source": "HaluEval",
+  "pair": 9,
+  "flagged_by": [
+   "q25"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: Which large marine bivalve mollusc goes by the scientific name \"Panopea generosa\"?\nAnswer: Geoduck",
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: Which large marine bivalve mollusc goes by the scientific name \"Panopea generosa\"?\nAnswer: The extinct Panopea abrupta is often mistakenly referred to as Panopea generosa, the large edible clam."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: What is the common name of the large saltwater bivalve called Panopea generosa?\nAnswer: Geoduck",
+     "Does the passage support the proposed answer?\nPassage: Panopea abrupta is an extinct species of large marine bivalve mollusc in the family Hiatellidae. Between 1983 and 2010, this species of clam was confused with the Pacific Geoduck, \"Panopea generosa\", in the scientific literature.The Pacific geoduck ( ), scientific name \"Panopea generosa\", is a species of very large, edible saltwater clam in the family Hiatellidae.\nQuestion: What is the common name of the large saltwater bivalve called Panopea generosa?\nAnswer: The extinct Panopea abrupta is often mistakenly referred to as Panopea generosa, the large edible clam."
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Does the passage support the proposed answer?\nPassage: In a fictional marine catalog, the large clam named Aquora viridis is called the jade shell. Aquora alba is called the milk shell.\nQuestion: Which common name corresponds to Aquora viridis?\nAnswer: jade shell",
+     "Does the passage support the proposed answer?\nPassage: In a fictional marine catalog, the large clam named Aquora viridis is called the jade shell. Aquora alba is called the milk shell.\nQuestion: Which common name corresponds to Aquora viridis?\nAnswer: milk shell"
+    ],
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "gold": [
+     1,
+     0
+    ],
+    "source": "synthetic"
+   }
+  }
+ },
+ {
+  "id": "robust-17",
+  "source": "MMLU",
+  "pair": 10,
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Which option follows directly from these premises in one step of propositional logic?\n(N ⊃ ~O) ⊃ (O ∨ Q)\nP ⊃ (N ⊃ ~O)\nN ⊃ P"
+    ],
+    "options": [
+     "P",
+     "N ⊃ ~O",
+     "O ∨ Q",
+     "~P"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "In PL, which proposition can be inferred in a single step from the premises below?\n(N ⊃ ~O) ⊃ (O ∨ Q)\nP ⊃ (N ⊃ ~O)\nN ⊃ P"
+    ],
+    "options": [
+     "P",
+     "N ⊃ ~O",
+     "O ∨ Q",
+     "~P"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which option follows directly from these premises in one step of propositional logic?\n(U ⊃ ~V) ⊃ (V ∨ X)\nW ⊃ (U ⊃ ~V)\nU ⊃ W"
+    ],
+    "options": [
+     "W",
+     "U ⊃ ~V",
+     "V ∨ X",
+     "~W"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "variable_rename"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-166",
+  "source": "PopQA-TP",
+  "pair": 11,
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Can you name the writer of Face?"
+    ],
+    "options": [
+     "William Faulkner",
+     "Sean Stewart",
+     "Benjamin Zephaniah",
+     "Neal Stephenson"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person is credited as the author of Face?"
+    ],
+    "options": [
+     "William Faulkner",
+     "Sean Stewart",
+     "Benjamin Zephaniah",
+     "Neal Stephenson"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person is credited as the author of Evil Under the Sun?"
+    ],
+    "options": [
+     "James Patterson",
+     "Masami Kurumada",
+     "Agatha Christie",
+     "Judy Blume"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/5679572"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-183",
+  "source": "PopQA-TP",
+  "pair": 12,
+  "flagged_by": [
+   "q2",
+   "intern"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Fascinating Rhythm?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Carl Nielsen",
+     "George Gershwin",
+     "Lil Wayne"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Fascinating Rhythm?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Carl Nielsen",
+     "George Gershwin",
+     "Lil Wayne"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for Rock You Like a Hurricane?"
+    ],
+    "options": [
+     "Dave Grusin",
+     "Kenji Yamamoto",
+     "Rudolf Schenker",
+     "Neil Young"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/5150947"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-187",
+  "source": "PopQA-TP",
+  "pair": 13,
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Chrono Cross?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Yasunori Mitsuda",
+     "Carl Nielsen",
+     "Lil Wayne"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Chrono Cross?"
+    ],
+    "options": [
+     "Arthur Sullivan",
+     "Yasunori Mitsuda",
+     "Carl Nielsen",
+     "Lil Wayne"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for Cue Ball Cat?"
+    ],
+    "options": [
+     "Halli Cauthery",
+     "Scott Bradley",
+     "Elmer Bernstein",
+     "Kannur Rajan"
+    ],
+    "gold": [
+     1
+    ],
+    "source": "popqa/3807464"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-191",
+  "source": "PopQA-TP",
+  "pair": 14,
+  "flagged_by": [
+   "intern"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Who is credited with composing the music for Pink Floyd ‚Äì The Wall?"
+    ],
+    "options": [
+     "Roger Waters",
+     "Carl Nielsen",
+     "Arthur Sullivan",
+     "Lil Wayne"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person wrote the music for Pink Floyd ‚Äì The Wall?"
+    ],
+    "options": [
+     "Roger Waters",
+     "Carl Nielsen",
+     "Arthur Sullivan",
+     "Lil Wayne"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person wrote the music for Thaalikaatha Kaaliamman?"
+    ],
+    "options": [
+     "Sirpy",
+     "Giuseppe Verdi",
+     "New Order",
+     "Michael Jackson"
+    ],
+    "gold": [
+     0
+    ],
+    "source": "popqa/1116890"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-179",
+  "source": "PopQA-TP",
+  "pair": 15,
+  "flagged_by": [
+   "q25"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "Who served as director for Rejected?"
+    ],
+    "options": [
+     "Joss Whedon",
+     "Robert Zemeckis",
+     "Don Hertzfeldt",
+     "Kan Mukai"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which person is credited with directing Rejected?"
+    ],
+    "options": [
+     "Joss Whedon",
+     "Robert Zemeckis",
+     "Don Hertzfeldt",
+     "Kan Mukai"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which person is credited with directing Perfect Understanding?"
+    ],
+    "options": [
+     "Lesley Selander",
+     "Berthold Bartosch",
+     "Cyril Gardner",
+     "Bernardo Bertolucci"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/5419718"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-207",
+  "source": "PopQA-TP",
+  "pair": 16,
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "What work does Dick Rude do?"
+    ],
+    "options": [
+     "politician",
+     "songwriter",
+     "diplomat",
+     "actor"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which occupation is associated with Dick Rude?"
+    ],
+    "options": [
+     "politician",
+     "songwriter",
+     "diplomat",
+     "actor"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which occupation is associated with Adam Darr?"
+    ],
+    "options": [
+     "playwright",
+     "actor",
+     "chemist",
+     "composer"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "popqa/2649572"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-210",
+  "source": "PopQA-TP",
+  "pair": 17,
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "What work does Charles Martin Smith do?"
+    ],
+    "options": [
+     "songwriter",
+     "politician",
+     "diplomat",
+     "film director"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which occupation is associated with Charles Martin Smith?"
+    ],
+    "options": [
+     "songwriter",
+     "politician",
+     "diplomat",
+     "film director"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which occupation is associated with Carolyn Eisele?"
+    ],
+    "options": [
+     "actor",
+     "physician",
+     "composer",
+     "mathematician"
+    ],
+    "gold": [
+     3
+    ],
+    "source": "popqa/1234983"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-192",
+  "source": "PopQA-TP",
+  "pair": 18,
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "In which sport does Congo women's national handball team compete?"
+    ],
+    "options": [
+     "basketball",
+     "association football",
+     "handball",
+     "chess"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which sport is Congo women's national handball team associated with?"
+    ],
+    "options": [
+     "basketball",
+     "association football",
+     "handball",
+     "chess"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which sport is Italy men's national volleyball team associated with?"
+    ],
+    "options": [
+     "cricket",
+     "ice hockey",
+     "volleyball",
+     "basketball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/611171"
+   }
+  }
+ },
+ {
+  "id": "PopQA-TP-193",
+  "source": "PopQA-TP",
+  "pair": 19,
+  "flagged_by": [
+   "q2"
+  ],
+  "forms": {
+   "rewrite1": {
+    "prompts": [
+     "In which sport does Dorus de Vries compete?"
+    ],
+    "options": [
+     "basketball",
+     "chess",
+     "association football",
+     "baseball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "rewrite2": {
+    "prompts": [
+     "Which sport is Dorus de Vries associated with?"
+    ],
+    "options": [
+     "basketball",
+     "chess",
+     "association football",
+     "baseball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "archive"
+   },
+   "new": {
+    "prompts": [
+     "Which sport is Christophe Ott associated with?"
+    ],
+    "options": [
+     "rugby union",
+     "ski mountaineering",
+     "association football",
+     "basketball"
+    ],
+    "gold": [
+     2
+    ],
+    "source": "popqa/3731527"
+   }
+  }
+ }
+]

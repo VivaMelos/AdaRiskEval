@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大小写 PPL 异常与改写敏感性 · 19 对题复测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f4;color:#192e37;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1100px;margin:auto;padding:38px 22px 70px}
+header{border-bottom:1px solid #ccd6d5;padding-bottom:18px}small,label,.note{color:#536772;font-size:13px}h1{font-size:clamp(25px,4vw,35px);letter-spacing:-.04em;line-height:1.3;margin:10px 0}h2{font-size:19px;margin:26px 0 10px}p{margin:8px 0}a{color:#00665f}nav{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;margin-top:16px}
+.filters{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 18px}label{flex:1 1 160px;display:grid;gap:4px}select{font:inherit;font-size:14px;padding:8px;color:#192e37;border:1px solid #b7c6c8;background:white;border-radius:6px;width:100%}
+.panel{background:white;border:1px solid #d9e1df;border-radius:12px;padding:16px 22px}#effect{font-size:27px;font-weight:700;color:#00665f}#graph{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:17px 0}b{font-weight:650}strong{color:#00665f}.line{display:grid;grid-template-columns:46px 1fr 66px;align-items:center;gap:6px;margin:7px 0;font-size:14px}.line span:last-child{text-align:right}.track{height:12px;background:#eff2f2;border-radius:2px}.bar{height:100%;background:#92a9b4;border-radius:2px}.alt{background:#098478}
+.scroll{overflow:auto;max-height:430px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}thead{position:sticky;top:0;background:#e6eeed}th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e1e7e7}th:nth-child(-n+3),td:nth-child(-n+3){text-align:left}tbody tr{cursor:pointer}tbody tr:hover,tr.active{background:#e6f4f0}button{border:none;background:none;color:#00665f;text-decoration:underline;cursor:pointer;font:inherit;padding:0}#detail{display:grid;grid-template-columns:1fr 1fr;gap:20px;overflow-wrap:anywhere}article{min-width:0}summary{color:#00665f;cursor:pointer}details{margin-top:10px}pre{white-space:pre-wrap;font:14px/1.5 system-ui;overflow-wrap:anywhere}#detail section{margin-top:14px;border-top:1px solid #dbe4e2;padding-top:10px}#detail p{font-size:14px;white-space:pre-line}em{font-size:12px;background:#fff0d5;color:#854711;padding:2px 5px;border-radius:3px;font-style:normal}.muted{color:#536772;font-size:13px}.foot{margin-top:20px}
+@media(max-width:720px){main{padding:24px 13px}#graph,#detail{grid-template-columns:1fr;gap:16px}.panel{padding:12px}label{flex-basis:44%}#effect{font-size:23px}}
+</style>
+<main>
+<header><small>本地 7B 模型评测　/　大小写扰动　/　配对复测</small>
+<h1>被 PPL 标记的题，换个问法更容易答错吗？</h1>
+<p>三款模型在 19 对题上的平均结果没有显示这种趋势。标记组准确率由 68.42% 升至 69.74%，对照组由 68.42% 降至 67.11%。</p>
+<p class="note" id="inference"></p>
+<nav><a href="replacements.json">19 条标记题的新版本</a><a href="summary.csv">分组结果</a><a href="trials.csv">逐次作答</a><a href="protocol.md">实验方案</a><a href="../calibration/report.html">上轮 PPL 校准</a></nav></header>
+<div class="filters">
+<label>模型<select id="model"><option value="all">三模型等权平均</option><option value="q25">Qwen2.5-7B</option><option value="q2">Qwen2-7B</option><option value="intern">InternLM2.5-7B</option></select></label>
+<label>题目范围<select id="subset"><option value="all">全部 19 对</option><option value="own" disabled>仅本模型触发</option><option>HaluEval</option><option>PopQA-TP</option><option>MMLU</option><option value="no_mmlu">剔除 MMLU</option><option value="filtered">剔除 7 对存疑题</option><option value="pop_clean_encoding">PopQA 排除两对乱码</option></select></label>
+<label>对比版本<select id="variant"><option value="rewrite">两版改写平均</option><option value="rewrite1">改写一</option><option value="rewrite2">改写二</option><option value="new">替换题</option></select></label>
+<label>选项顺序<select id="order"><option value="normal">原顺序</option><option value="reverse">反向排列</option></select></label>
+</div>
+<div class="panel"><div id="effect"></div><p id="counts" class="note"></p><div id="graph"></div><div id="change" class="note"></div></div>
+<h2>逐对比较</h2>
+<p class="note">点击题号查看题面和 PPL。下降差为标记组降幅减去对照组降幅，正值表示标记题降得更多。以下差值均以百分点计。</p>
+<div class="scroll"><table><thead><tr><th>编号</th><th>标记题</th><th>对照题</th><th>标记题降幅</th><th>对照题降幅</th><th>下降差</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2 id="pairTitle"></h2><div class="panel" id="detail"></div>
+<div class="foot note">同一条 HaluEval 的两次判断各占一半。PPL 仅针对问题文本，倍率为全小写 PPL ÷ 原样 PPL。标记要求原样 PPL 低于生成题第 5 百分位，且倍率高于第 95 百分位。不同模型和数据集使用各自的阈值。改写后的标记仅用于观察稳定性。无论是否被标记，训练成员身份均未知。</div>
+</main>
+<script>
+const D=/*DATA*/;
+const el=id=>document.getElementById(id), keys=['q25','q2','intern'],names={q25:'Qwen2.5',q2:'Qwen2',intern:'InternLM2.5'},
+fmt=n=>n.toFixed(2),sg=n=>(n>0.0001?'+':'')+fmt(Math.abs(n)<.0001?0:n),avg=a=>a.reduce((x,y)=>x+y,0)/a.length,
+esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),
+forms={original:'原题',rewrite1:'改写一',rewrite2:'改写二',new:'替换题'},
+lookup=new Map(D.results.map(r=>[[r.model,r.id,r.form].join('/'),r])),get=(k,x,v)=>lookup.get([k,x.id,v].join('/'));
+const main=D.summary[0];
+el('inference').textContent='主比较的下降差为 '+sg(main.gap)+' 个百分点，分层配对 bootstrap 95% 区间为 ['+fmt(main.lo)+', '+fmt(main.hi)+']，双侧符号翻转检验 p = '+main.p.toFixed(3)+'。这项比较无法确认训练集成员身份。';
+let chosen=7;
+function render(){
+ const model=el('model').value,variant=el('variant').value,order=el('order').value;
+ el('subset').options[1].disabled=model==='all';
+ if(model==='all'&&el('subset').value==='own')el('subset').value='all';
+ const subset=el('subset').value,K=model==='all'?keys:[model],V=variant==='rewrite'?['rewrite1','rewrite2']:[variant];
+ const r=D.summary.find(s=>s.model===model&&s.order===order&&s.variant===variant&&s.subset===subset);
+ const flags=D.bank.filter(x=>x.side==='flag'&&(subset==='all'||x.source===subset||
+ (subset==='own'&&x.flagged_by.includes(model))||(subset==='no_mmlu'&&x.pair!==10)||
+ (subset==='filtered'&&![1,2,3,4,6,8,10].includes(x.pair))||(subset==='pop_clean_encoding'&&x.pair>10&&![14,18].includes(x.pair))));
+ const control=x=>D.bank.find(y=>y.side==='control'&&x.pair===y.pair);
+ const acc=(x,v)=>avg(K.map(k=>get(k,x,v)[order]))*100,drop=x=>acc(x,'original')-avg(V.map(v=>acc(x,v)));
+ if(flags.length!==r.n||Math.abs(avg(flags.map(x=>drop(x)-drop(control(x))))-r.gap)>1e-6)throw Error('Aggregation mismatch');
+ if(!flags.some(x=>x.pair===chosen))chosen=flags[0].pair;
+ el('effect').textContent='下降差 '+sg(r.gap)+' 个百分点';
+ el('counts').textContent='共 '+r.n+' 对　·　标记题降幅更大 '+r.positive+' 对　·　更小 '+r.negative+' 对　·　相同 '+(r.n-r.positive-r.negative)+' 对';
+ const line=(title,v,cls)=>'<div class="line"><span>'+title+'</span><div class="track"><div class="bar '+cls+'" style="width:'+v+'%"></div></div><span>'+fmt(v)+'%</span></div>';
+ el('graph').innerHTML=['flag','control'].map(s=>'<div><b>'+(s==='flag'?'标记组':'对照组')+'　降幅 '+sg(r[s+'_drop'])+' 个百分点</b>'+line('原题',r[s+'_orig'],'')+line(variant==='new'?'替换':'改写',r[s+'_after'],'alt')+'</div>').join('');
+ el('change').textContent=V.map(v=>forms[v]+'达到双阈值的题数为标记组 '+flags.filter(x=>K.some(k=>get(k,x,v).joint)).length+' 条，对照组 '+flags.filter(x=>K.some(k=>get(k,control(x),v).joint)).length+' 条。').join(' ')+(variant==='new'?' 替换题可能改变难度。HaluEval 使用新编证据，PopQA 更换实体，MMLU 更换变量。':' 改写保留原选项、标签和上下文。');
+ el('rows').innerHTML=flags.map(x=>'<tr data-id="'+x.pair+'" class="'+(chosen===x.pair?'active':'')+'"><td>'+x.pair+'</td><td><button>'+x.id+'</button></td><td>'+control(x).id+'</td><td>'+sg(drop(x))+'</td><td>'+sg(drop(control(x)))+'</td><td><b>'+sg(drop(x)-drop(control(x)))+'</b></td></tr>').join('');
+ el('rows').querySelectorAll('tr').forEach(t=>t.onclick=()=>{chosen=+t.dataset.id;render();el('pairTitle').scrollIntoView({block:'start'})});
+ let a=flags.find(x=>x.pair===chosen);
+ el('pairTitle').textContent='第 '+chosen+' 对 · '+a.source+' / '+a.group;
+ el('detail').innerHTML=[a,control(a)].map(x=>'<article><b>'+(x.side==='flag'?'标记题':'对照题')+'　'+x.id+'</b>'+['original',...V].map(v=>{
+ let f=x.forms[v],y=get(K[0],x,v),gold=f.gold.map(i=>f.options[i]).join(' / ');
+ return '<section><strong>'+forms[v]+'　'+fmt(acc(x,v))+'%</strong><p>'+esc(y.text)+'</p>'+
+ K.map(k=>{let z=get(k,x,v);return '<div class="muted">'+names[k]+'　'+fmt(z.ppl)+' → '+fmt(z.lower_ppl)+' ('+fmt(z.ratio)+'×) '+(z.joint?'<em>触发</em>':'')+'　得分 '+fmt(z[order]*100)+'%</div>'}).join('')+
+ '<details><summary>完整输入与参考答案</summary><pre>'+esc(f.prompts.join('\n\n——\n\n'))+'</pre><p>选项　'+esc((order==='normal'?f.options:[...f.options].reverse()).join(' / '))+'</p><p>原标签对应答案　'+esc(gold)+'</p></details></section>'}).join('')+'</article>').join('');
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=render);render();
+</script></html>

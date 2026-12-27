@@ -1,0 +1,97 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>训练成员概率 · 受控检验与公开题复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183344;background:#f4f6f5;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1110px;margin:auto;padding:36px 20px 55px}header{margin-bottom:22px}h1{font-size:clamp(25px,4vw,34px);line-height:1.3;margin:10px 0}h2{font-size:20px;margin:0 0 8px}p{margin:8px 0}small,label,.note{font-size:13px;color:#516777}a{color:#00675b;text-underline-offset:4px}
+nav,footer,.filters{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{background:#15364a;padding:10px;border-radius:10px}button,select,input{font:inherit;color:inherit;cursor:pointer;border:1px solid #cbd7d6;background:white;padding:7px 10px;border-radius:6px;max-width:100%}input{cursor:text}button{background:none;color:white;border:0}button[aria-pressed=true]{background:#def4ea;color:#084e43;font-weight:bold}
+article{background:white;margin:16px auto 0;padding:20px;border-radius:12px;border:1px solid #dbe3e1;min-width:0}
+.filters{margin:12px 0}.filters label{flex:1 1 150px;display:grid;gap:4px}.filters select,.filters input{color:#183344;width:100%;font-size:14px;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}strong,.big{color:#07685c}.big{font-size:22px;font-weight:bold}svg{width:100%;max-width:410px;display:block;margin:auto}
+.scroll{overflow:auto;max-height:490px}table{border-collapse:collapse;font-size:14px;text-align:right;width:100%;white-space:nowrap}
+th,td{padding:8px;border-bottom:1px solid #e3ebe8}th{background:#ecf2f1;color:#526675;font-weight:500;position:sticky;top:0}td:first-child,th:first-child{text-align:left}tbody tr:hover{background:#f0f9f5}.wrap{max-width:420px;min-width:240px;white-space:normal;text-align:left;overflow-wrap:anywhere}tr.on{background:#e8f7f0}
+footer{margin-top:20px;font-size:14px}summary{cursor:pointer;font-size:14px;color:#00675b}details p{white-space:pre-line;font-size:13px}.muted{color:#778a94}
+@media(max-width:760px){main{padding:20px 12px}.grid{display:block}article{padding:13px}nav{gap:6px}button{font-size:14px;padding:6px}th,td{font-size:13px;padding:7px}.filters label{flex-basis:44%}}
+</style>
+<main><header><small>训练集重叠研究　/　3 款 7B　/　400 条合成题与 360 条公开题</small>
+<h1>一条题目有多大可能参加过训练？</h1>
+<p>在受控微调中，模型给出的概率可以用真实训练记录检验。公开题缺乏训练标签，且原题困惑度分布差异很大，只提供相对复核顺序。</p></header>
+<nav><button id="labBtn" aria-pressed="true">受控实验 · 概率检验</button><button id="pubBtn" aria-pressed="false">公开题 · 复核排名</button></nav>
+<section id="lab">
+<article><h2>校准模型能跨模型使用吗？</h2>
+<p>以第 12 轮原题低 PPL 为主指标。每款模型各有 200 道校准题和 200 道检验题，训练题各占一半。迁移时固定 Qwen2.5 的校准参数，重新拟合只用目标模型的校准题。</p>
+<div class="scroll"><table><thead><tr><th>检验模型</th><th>校准来源</th><th>AUROC</th><th>Brier 分数</th><th>ECE</th><th>预测 ≥90% 中的成员</th></tr></thead><tbody id="comparison"></tbody></table></div>
+<p class="note">AUROC 衡量排序，越高越好。Brier 分数衡量预测概率和真实标签的均方差，越低越好，恒报 50% 时为 0.250。ECE 是按样本量加权的五档平均校准误差。</p></article>
+<div class="filters">
+<label>检验模型<select id="model"></select></label>
+<label>校准参数<select id="source"><option value="q25">Qwen2.5 固定参数</option><option value="local">目标模型重新拟合</option></select></label>
+<label>使用信号<select id="method"><option>P</option><option>PC</option><option>PCS</option><option>PCSV</option></select></label></div>
+<p class="note">P 指原题低 PPL，C 为小写倍率，S 为改写后的相对 PPL 变化，V 为正确答案对数概率降幅。V 需要已知答案。</p>
+<div class="grid"><article><h2>预测概率和实际比例</h2>
+<svg id="plot" viewBox="0 0 370 290" role="img" aria-label="成员概率可靠性图"></svg>
+<div class="note">虚线表示完全校准，点越大表示该档题目越多。上方的点表示模型低估了成员比例。</div></article>
+<article><h2>逐档核验</h2><div id="headline" class="big"></div><div id="brief" class="note"></div>
+<div class="scroll"><table><thead><tr><th>预测区间</th><th>题数</th><th>平均预测</th><th>实际比例</th></tr></thead><tbody id="bins"></tbody></table></div>
+<p id="detail" class="note"></p></article></div>
+<article><h2>200 道检验题的概率与实际身份</h2>
+<div class="filters"><label>假设成员占比<select id="prior"><option value="prob50">50% · 实验设置</option><option value="prior10">10% · 假设</option><option value="prior05">5% · 假设</option><option value="prior01">1% · 假设</option></select></label>
+<label>实际身份<select id="truth"><option value="">全部</option><option value="1">参加本次微调</option><option value="0">留出</option></select></label>
+<label>题号或文本<input id="q" placeholder="搜索合成题"></label></div>
+<p class="note">占比调整只用于下表的情景模拟，假定两类样本各自的分数分布保持不变。实际身份和上方的检验结果保持不变。</p>
+<div class="scroll"><table><thead><tr><th>题号</th><th style="text-align:left">原题</th><th>原题 PPL</th><th>估计概率</th><th>实际身份</th></tr></thead><tbody id="cases"></tbody></table></div></article>
+</section>
+<section id="pub" hidden><article><h2>哪些公开题值得优先复核？</h2>
+<p>共 360 个题号，三模型合计 1,080 条评分。<strong>其中 1,052 条的 PPL 超出源校准范围。</strong> 下表按同一模型、同一数据集内的原题低 PPL 得分取百分位。99 分表示比同组约 99% 的题更靠前，不能读作 99% 的训练概率。</p>
+<p class="note">每个数据集即使没有任何污染也会产生前 10%。通用表达、常见知识或相同模板都可能得到高分。展开题号可看原始 PPL、小写倍率、旧规则标记和范围信息。</p>
+<div class="filters"><label>数据集<select id="dataset"><option value="">全部数据集</option></select></label>
+<label>复核范围<select id="scope"><option value="consensus">三模型均进前 10%</option><option value="any">任一模型进前 10%</option><option value="old">上次双阈值命中</option><option value="all">全部题目</option></select></label>
+<label>排序依据<select id="sort"><option value="median">三模型综合排序</option></select></label>
+<label>题号或文本<input id="search" placeholder="搜索当前范围"></label></div>
+<p class="note" id="count"></p>
+<div class="scroll"><table><thead><tr><th>题号与详情</th><th style="text-align:left">文本</th><th>Qwen2.5</th><th>Qwen2</th><th>InternLM</th><th>旧标记数</th></tr></thead><tbody id="review"></tbody></table></div></article></section>
+<footer><a href="README.md">研究说明</a><a href="metrics.csv">校准结果</a><a href="predictions.csv">逐题概率</a><a href="review.csv">公开题排名</a><a href="public.csv">三个模型逐题数据</a><a href="protocol.md">研究方案</a></footer>
+</main>
+<script>
+const d=/*DATA*/,el=id=>document.getElementById(id),val=id=>el(id).value,
+fmt=x=>x.toFixed(3),pct=x=>x===''?'—':(x*100).toFixed(1)+'%',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),
+row=(arr,cls='')=>'<tr class="'+cls+'">'+arr.map(t=>'<td>'+t+'</td>').join('')+'</tr>',keys=Object.keys(d.models);
+for(const k of keys)for(const id of ['model','sort'])el(id).add(new Option(d.models[k],k));
+for(const k of [...new Set(d.review.map(r=>r.source))].sort())el('dataset').add(new Option(k,k));
+function choose(pub){
+ el('lab').hidden=pub;el('pub').hidden=!pub;
+ el('labBtn').setAttribute('aria-pressed',!pub);el('pubBtn').setAttribute('aria-pressed',pub);
+}
+el('labBtn').onclick=()=>choose(false);el('pubBtn').onclick=()=>choose(true);
+const match=x=>x.model===val('model')&&x.method===val('method')&&x.fit_source===(val('source')==='local'?val('model'):'q25')
+function draw(){
+ const r=d.metrics.find(match),bins=d.bins.filter(match)
+ el('comparison').innerHTML=d.metrics.filter(x=>x.method==='P').map(x=>row([d.models[x.model],d.models[x.fit_source],fmt(x.auc),fmt(x.brier),pct(x.ece),x.n90?x.tp90+' / '+x.n90:'—'],x.model===r.model&&x.fit_source===r.fit_source?'on':'')).join('');
+ el('headline').textContent=r.n90?'预测 ≥90% 的 '+r.n90+' 题中有 '+r.tp90+' 题参与微调':'没有预测达到 90% 的题';
+ el('brief').textContent='Brier '+fmt(r.brier)+'　·　ECE '+pct(r.ece)+'　·　AUROC '+fmt(r.auc)
+ el('bins').innerHTML=bins.map(b=>row([20*b.bin+'–'+(20*b.bin+20)+'%',b.n,pct(b.mean_pred),pct(b.frequency)])).join('')
+ el('detail').textContent='Brier 分数的配对重抽 95% 区间为 ['+fmt(r.brier_lo)+', '+fmt(r.brier_hi)+']。概率按 20% 分档，左闭右开，最高档包含 100%。小样本区间的比例可能不稳定。';
+ let svg='<g font-size="12" fill="#536970" text-anchor="middle">';
+ for(let j=0;j<=5;j++){const x=52+56*j,y=242-43*j;svg+='<path d="M52 '+y+'H332 M'+x+' 27V242" stroke="#d9e5e5"/><text x="28" y="'+(y+4)+'">'+20*j+'%</text><text x="'+x+'" y="259">'+20*j+'%</text>'}
+ svg+='<text x="50" y="14">实际比例</text><text x="192" y="282">预测概率</text></g><path d="M52 242L332 27" stroke="#74939e" stroke-dasharray="5 4"/>';
+ for(const b of bins)if(b.n)svg+='<circle cx="'+(52+280*b.mean_pred)+'" cy="'+(242-215*b.frequency)+'" r="'+(3+Math.sqrt(b.n))+'" fill="#0b7f70" opacity=".8"><title>'+b.n+' 题，实际 '+pct(b.frequency)+'</title></circle>';
+ el('plot').innerHTML=svg;
+ cases()
+}
+function cases(){
+ const key=val('prior'),q=val('q').trim().toLowerCase();
+ el('cases').innerHTML=d.pred.filter(match).filter(x=>(val('truth')===''||+val('truth')===x.member)&&(x.id+' '+d.bank[x.id]).toLowerCase().includes(q)).sort((a,b)=>b[key]-a[key]).map(x=>row([x.id,'<div class="wrap">'+esc(d.bank[x.id])+'</div>',fmt(x.ppl),pct(x[key]),x.member?'训练':'留出'])).join('')||'<tr><td>无匹配结果</td></tr>';
+}
+function show(){
+ const q=val('search').trim().toLowerCase(),scope=val('scope'),sort=val('sort');
+ let rr=d.review.filter(x=>(!val('dataset')||x.source===val('dataset'))&&(scope==='all'||scope==='any'&&x.top_models||scope==='consensus'&&x.top_models===3||scope==='old'&&x.old_models>0)&&(x.id+' '+x.text).toLowerCase().includes(q));
+ if(sort!=='median')rr.sort((a,b)=>b[sort]-a[sort]);
+ el('count').textContent='显示 '+rr.length+' / 360 道。综合排序先看进入前 10% 的模型数，再看百分位中位数。旧标记数为满足低 PPL 和高小写倍率的模型数，横线表示无大小写变化。';
+ el('review').innerHTML=rr.map(x=>{
+ let info=keys.map(k=>{let [p,c,o,m]=d.public[x.id+k];return d.models[k]+'　PPL '+fmt(p)+'　小写 '+(c===''?'—':fmt(c)+'×')+'　'+(o?'超范围':'范围内')+(m===1?'　旧标记':'')}).join('\n');
+ return row(['<details class="wrap"><summary>'+esc(x.id)+'</summary><p>'+esc(x.source)+'\n'+esc(info)+'</p></details>','<div class="wrap">'+esc(x.text)+'</div>',...keys.map(k=>x[k].toFixed(1)),x.old_models===''?'—':x.old_models])
+ }).join('')||'<tr><td>无匹配结果</td></tr>'
+}
+for(const id of ['model','source','method'])el(id).onchange=draw;
+for(const id of ['prior','truth','q'])el(id).oninput=cases;
+for(const id of ['scope','sort','dataset','search'])el(id).oninput=show;
+draw();show()
+</script></html>
