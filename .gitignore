@@ -1,5 +1,9 @@
 .venv/
-models/
+/models/*
+!/models/README.md
+/workspace/*
+!/workspace/README.md
+/.cache/
 __pycache__/
 *.pyc
 results/*
@@ -49,6 +53,7 @@ node_modules/
 
 # Local web uploads and runs stay private even in a checkout with published evidence.
 /results/web_datasets/
+/results/web_generated/
 /results/web_evaluations/
 /results/dashboard_runs/
 

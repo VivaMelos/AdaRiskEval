@@ -1,4 +1,4 @@
-"""Course entry point. The default rebuilds tables and HTML locally without Torch."""
+"""Start AdaRiskEval or run an explicit offline verification or research task."""
 import argparse
 import os
 from pathlib import Path
@@ -14,11 +14,11 @@ def run(*args, python=sys.executable):
 
 
 def reproduce():
-    from run_validation import BASE
-    from checks import ablate, analyze, blind, OUT
-    import trust_analysis
-    import course_stats
-    import supplement
+    from adariskeval.experiments.run_validation import BASE
+    from adariskeval.experiments.checks import ablate, analyze, blind, OUT
+    from adariskeval.experiments import trust_analysis
+    from adariskeval.experiments import course_stats
+    from adariskeval.experiments import supplement
 
     print("1/3  核验主实验并回放 200 个种子", flush=True)
     trust_analysis.analyze(BASE, seeds=200)
@@ -30,9 +30,9 @@ def reproduce():
     course_stats.compute()
     supplement.render()
     print("追加验证  第二版调度与配对反馈分支", flush=True)
-    import adaptive_analysis
+    from adariskeval.experiments import adaptive_analysis
     adaptive_analysis.analyze()
-    import adaptive_length
+    from adariskeval.experiments import adaptive_length
     adaptive_length.analyze()
     print("完成。原始模型回答、人工标签和已排版的报告保持不变。")
     print(OUT / "validation.html")
@@ -40,10 +40,11 @@ def reproduce():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", nargs="?", default="reproduce",
-                        choices=("reproduce", "verify", "audit", "test", "web", "review", "gpu",
+    parser.add_argument("action", nargs="?", default="web",
+                        choices=("reproduce", "verify", "audit", "test", "web", "doctor", "review", "gpu",
                                  "pdf", "package", "bundle", "v2", "gpu-v2"))
     parser.add_argument("--port", type=int, default=8768)
+    parser.add_argument("--no-browser", action="store_true", help="仅启动本机网页服务")
     parser.add_argument("--model", choices=("1.5b", "3b", "smol3b", "all"), default="all")
     args = parser.parse_args()
     if not __debug__:
@@ -64,23 +65,32 @@ def main():
                 run(str(script))
     elif args.action == "test":
         run("-m", "unittest", "discover", "-q")
-    elif args.action == "web":
-        run("dashboard.py", "--port", str(args.port), "--open")
+    elif args.action in ("web","doctor"):
+        from start import PYTHON
+        python=PYTHON if PYTHON.is_file() else sys.executable
+        if args.action=="doctor":
+            from adariskeval.runtime import doctor
+            if Path(sys.executable).absolute()!=Path(python).absolute():
+                run("main.py","doctor",python=python)
+            else:
+                doctor()
+        else:
+            run("dashboard.py","--port",str(args.port),*([] if args.no_browser else ["--open"]),python=python)
     elif args.action == "review":
-        run("checks.py", "--review")
+        run("-m", "adariskeval.experiments.checks", "--review")
     elif args.action == "pdf":
-        run("build_report.py")
+        run("-m", "adariskeval.tools.build_report")
     elif args.action == "bundle":
-        run("package_v3.py")
+        run("-m", "adariskeval.tools.package_v3")
     elif args.action == "package":
-        run("package_project.py")
+        run("-m", "adariskeval.tools.package_project")
     elif args.action == "v2":
-        run("adaptive_analysis.py")
-        import adaptive_length
+        run("-m", "adariskeval.experiments.adaptive_analysis")
+        from adariskeval.experiments import adaptive_length
         adaptive_length.analyze()
     else:
         from start import PYTHON
-        from run_trust import KEYS
+        from adariskeval.experiments.run_trust import KEYS
         if os.name != "nt" or sys.version_info[:2] != (3, 12):
             parser.error("自动安装 GPU 环境需要 Windows x64 和 Python 3.12")
         if args.action=="gpu-v2" and args.model!="all":
@@ -89,7 +99,7 @@ def main():
         for key in models:
             run("start.py", "--prepare", "--gpu", "--model", key)
         options = [] if args.model == "all" else ["--model", args.model]
-        run("run_adaptive.py" if args.action=="gpu-v2" else "run_trust.py", *options, python=PYTHON)
+        run("-m", "adariskeval.experiments.run_adaptive" if args.action=="gpu-v2" else "adariskeval.experiments.run_trust", *options, python=PYTHON)
 
 
 if __name__ == "__main__":

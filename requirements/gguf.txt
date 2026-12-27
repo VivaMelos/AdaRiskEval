@@ -1,0 +1,2 @@
+# Use a compatible prebuilt wheel or provide a C++ toolchain and CMake.
+llama-cpp-python==0.3.37

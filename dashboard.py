@@ -13,20 +13,21 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from time import perf_counter
 from urllib.parse import urlsplit
 
-from linked_analysis import audit, evaluate_route, read
-from linked_protocol import (ARMS, ROOT, SHA, SCAN, DEPTH, DESIGNS, NAMES, check,
+from adariskeval.experiments.linked_analysis import audit, evaluate_route, read
+from adariskeval.core.linked_protocol import (ARMS, ROOT, SHA, SCAN, DEPTH, DESIGNS, NAMES, check,
                              digest, feedback_plan, messages, plan, read_pool)
-from model_config import MODELS, model_files
-import trust_data as td
-import trust_metrics as tm
-from studio import Studio
-import studio_data
-from studio_examples import example
+from adariskeval.core.model_config import MODELS, model_files
+from adariskeval.core import trust_data as td
+from adariskeval.core import trust_metrics as tm
+from adariskeval.web.studio import Studio
+from adariskeval.web import studio_data
+from adariskeval.web.studio_examples import example
+from adariskeval.web.studio_gpt import Generator, load as load_generated
+from adariskeval.paths import ARCHIVE_RUNS as HISTORY, EVALUATIONS, prepare_workspace
 
 RESULTS = ROOT / "results"
 MAIN = RESULTS / "integration_20261214_031833_921242"
 PILOT = RESULTS / "three_models_20261214_030612_581519"
-HISTORY = RESULTS / "dashboard_runs"
 ASSETS = ROOT / "dashboard"
 HOST = "127.0.0.1"
 BUDGET = SCAN + DEPTH * len(ARMS)
@@ -75,8 +76,8 @@ def worker(run_id, cfg):
     from start import ensure_gpu
     ensure_gpu()
     # model_config is imported at startup, so the parent sets SML_MODEL before launch.
-    import benchmark as bm
-    from evaluate import make_predictor
+    from adariskeval.core import benchmark as bm
+    from adariskeval.experiments.evaluate import make_predictor
     check(bm.KEY == cfg["key"] and cfg["mode"] == "live", "Model mismatch")
     bank, pools = read_pool()
     start = perf_counter()
@@ -125,12 +126,14 @@ class Console:
             if p.stem.isdigit() and len(p.stem) == 20:
                 self.records[p.stem] = entry(p.stem, read(p))
         self.studio = Studio(self)
+        self.generator = Generator()
         self.files = {"/": ASSETS/"studio.html", "/archive": ASSETS/"index.html",
-                      "/studio.js": ASSETS/"studio.js", "/studio.css": ASSETS/"studio.css", "/app.js": ASSETS / "app.js",
+                      "/gpt.js": ASSETS/"gpt.js", "/studio.js": ASSETS/"studio.js", "/studio.css": ASSETS/"studio.css", "/app.js": ASSETS / "app.js",
                       "/style.css": ASSETS / "style.css"}
         self.files.update({"/trust": ASSETS/"trust.html", "/trust.js": ASSETS/"trust.js"})
         self.files["/validation"] = ROOT/"output"/"evidence"/"validation.html"
         self.files["/adaptive"] = RESULTS/"adaptive_v2"/"report.html"
+        self.files["/llama2"] = EVALUATIONS/"reports"/"llama2.html"
         self.trust_job = {"state":"idle"}
         folders = [MAIN, PILOT]
         self.trust = []
@@ -173,7 +176,7 @@ class Console:
             raise ValueError("八维参数不完整")
         key,arm,method,seed,folder=(cfg[k] for k in ("key","arm","method","seed","folder"))
         if folder in ("adaptive_v2","adaptive_screen"):
-            from adaptive_analysis import MULTI, ARMS, ARCHIVE, bank, load, unit, screen
+            from adariskeval.experiments.adaptive_analysis import MULTI, ARMS, ARCHIVE, bank, load, unit, screen
             if (key not in tuple(MODELS) or arm not in ARMS or method not in MULTI
                     or type(seed)!=int or not 0<=seed<1000):
                 raise ValueError("第二版参数有误")
@@ -225,7 +228,7 @@ class Console:
             check(self.proc is None,"本机已有 GPU 任务")
             folder=RESULTS/datetime.now().strftime("trust_%Y%m%d_%H%M%S_%f")
             folder.mkdir()
-            proc=subprocess.Popen([sys.executable,"-B","-X","utf8","-u",str(ROOT/"run_trust.py"),
+            proc=subprocess.Popen([sys.executable,"-B","-X","utf8","-u","-m","adariskeval.experiments.run_trust",
                 "--worker",str(folder),"--model",cfg["key"]],cwd=ROOT,stdout=subprocess.PIPE,
                 stderr=subprocess.STDOUT,text=True,encoding="utf8",
                 creationflags=getattr(subprocess,"CREATE_NO_WINDOW",0))
@@ -247,7 +250,7 @@ class Console:
                                 self.trust_job.update(message=f"已完成 {fields[2]} / 1920 条回答")
             if proc.wait():
                 raise ValueError(last or "推理失败，请检查本地模型及 CUDA")
-            from trust_analysis import analyze
+            from adariskeval.experiments.trust_analysis import analyze
             analyze(folder)
             with self.lock:
                 for p in folder.iterdir():
@@ -347,6 +350,10 @@ class Handler(BaseHTTPRequestHandler):
         if self.command == "POST":
             size = int(self.headers.get("Content-Length", 0))
             actions={"/api/run":app.launch,"/api/eight":app.eight,"/api/eight/live":app.start_eight,
+                     "/api/studio/gpt/account":app.generator.account,"/api/studio/gpt/login":app.generator.login,
+                     "/api/studio/gpt/create":app.generator.create,"/api/studio/gpt/stop":app.generator.stop,
+                     "/api/studio/gpt/retry":app.generator.retry,"/api/studio/gpt/partial":app.generator.use_completed,
+                     "/api/studio/gpt/save":app.generator.save,"/api/studio/gpt/discard":app.studio.discard,
                      "/api/studio/example":example,
                      "/api/studio/browse":app.studio.choose,"/api/studio/start":app.studio.start,
                      "/api/studio/upload":studio_data.upload,"/api/studio/stop":app.studio.stop}
@@ -356,9 +363,16 @@ class Handler(BaseHTTPRequestHandler):
                 return self.reply({"error": "无效请求"}, 400)
             action=actions[path]
             return self.reply(action(json.loads(self.rfile.read(size))))
+        if path=="/demo":
+            from adariskeval.web.demo import demo
+            return self.reply(demo().encode("utf8"),mime="text/html")
         if path.startswith("/api/studio/visual/"):
             ids=path.removeprefix("/api/studio/visual/").split(",")
             return self.reply(app.studio.visual(ids).encode("utf8"),mime="text/html")
+        if path=="/api/studio/gpt/job":
+            return self.reply(app.generator.status())
+        if path.startswith("/api/studio/gpt/dataset/"):
+            return self.reply(load_generated(path.removeprefix("/api/studio/gpt/dataset/")))
         if path=="/api/studio/options":
             return self.reply(app.studio.options())
         if path=="/api/studio/job":
@@ -405,6 +419,7 @@ def main():
     parser.add_argument("--port", type=int, default=8765, choices=range(1, 65536), metavar="PORT")
     parser.add_argument("--worker", nargs=2)
     args = parser.parse_args()
+    prepare_workspace()
     if args.worker:
         worker(args.worker[0], json.loads(args.worker[1]))
         return

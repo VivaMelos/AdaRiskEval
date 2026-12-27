@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>衡镜 · 模型安全评测</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/studio.css"><script src="/studio.js" defer></script></head>
+<title>衡镜 · 模型安全评测</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/studio.css"><script src="/gpt.js" defer></script><script src="/studio.js" defer></script></head>
 <body>
 <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
 <symbol id="folder" viewBox="0 0 24 24"><path d="M3 18V6a2 2 0 012-2h5l2 3h7a2 2 0 012 2v2M3 19l3-8h16l-3 9H4z"/></symbol>
@@ -17,7 +17,8 @@
 <main class="wrap">
 <div id="warning" class="notice" role="alert" hidden></div>
 <section id="create">
-<div class="intro"><div><h1>新建评测</h1><p>选择一款或多款模型，在本机评测并生成可视化报告。</p></div><a href="/trust" class="link">八维实验台 ↗</a></div>
+<div class="intro"><div><h1>新建评测</h1><p>选好模型后，先确定要评测的能力，再从匹配的数据集中选择题目。</p></div><a href="/trust" class="link">八维实验台 ↗</a></div>
+<section class="firstRun" id="firstRun" hidden><div><b>先用示例看懂评测结果</b><p>重放 3 款模型对 128 个单元的历史回答。无需下载模型、安装推理库或登录。</p></div><a href="/demo">查看离线示例 →</a></section>
 <div class="columns">
 <div class="stack">
 <section class="paper"><div class="flex"><h2><svg><use href="#chip"/></svg>选择模型</h2><button class="add" id="pin" disabled>＋ 加入对比</button></div>
@@ -26,29 +27,70 @@
 <label for="installed">本机模型目录</label><div class="row"><select id="installed"></select><button id="browse"><svg><use href="#folder"/></svg>选择文件夹</button></div>
 <div id="localInfo" class="hint"></div>
 <div id="variants" hidden><label for="variant">权重文件</label><select id="variant"></select></div>
-<details id="manual"><summary>手动输入路径</summary><div class="row"><input id="path" aria-label="绝对路径" placeholder="例如 D:\Models\Qwen2.5-3B-Instruct"><button id="inspect">识别模型</button></div></details>
+<details id="manual"><summary>也可以粘贴模型文件夹路径</summary><div class="row"><input id="path" aria-label="绝对路径" placeholder="例如 D:\Models\Qwen2.5-3B-Instruct"><button id="inspect">识别模型</button></div></details>
 </div>
 <div id="hubFields" hidden>
 <label for="catalog">模型仓库</label><select id="catalog"></select>
 <div id="custom" hidden><label for="repo">公开仓库 ID</label><input id="repo" placeholder="例如 Qwen/Qwen2.5-0.5B-Instruct" autocomplete="off"></div>
 <p id="hubInfo" class="hint"></p>
 </div>
+<p id="setupNote" class="setupNote" hidden></p>
+<details id="storage"><summary>模型与题库保存位置</summary>
+<p>模型默认下载到 <code id="modelHome"></code>。其他磁盘上的模型可直接选文件夹，不会被搬移。</p>
+<p>本机工作区 <code id="workspaceHome"></code></p>
+<p>生成题库位于 <code>datasets/generated/</code>，导入题库位于 <code>datasets/imported/</code>，报告位于 <code>evaluations/reports/</code>。</p>
+<a href="/demo" class="link">查看三模型离线示例 →</a></details>
 </section>
 <section class="paper"><h2><svg><use href="#data"/></svg>评测设置</h2>
-<div class="flex bank"><label for="dataset">数据集</label><button class="link" id="importBtn">导入自定义题库</button></div>
+<div class="goalStep" id="goalLabel"><span>1</span>想评测什么？</div>
+<div id="goals" role="group" aria-labelledby="goalLabel"></div>
+<div id="bankChoice">
+<div class="flex bank">
+<label class="goalStep" for="dataset"><span>2</span>选择评测数据集</label>
+<span id="matchCount" aria-live="polite"></span>
+<button class="link" id="importBtn" hidden>＋ 导入题库</button>
+</div>
+<select id="dataset" aria-describedby="datasetInfo"></select>
 <div id="uploadBox" hidden>
 <p>支持 UTF-8 编码的 CSV、JSON 或 JSONL，最多 1,000 题、2 MB。题库仅保存在本机。选择题填 2 至 4 个选项，短答题留空选项并填写标准答案。</p>
 <div class="row"><button id="upload">选择文件</button><button class="link" id="sampleCsv">CSV 模板 ↓</button><button class="link" id="sampleJson">JSON 模板 ↓</button></div>
 <input type="file" id="bankFile" accept=".csv,.json,.jsonl" hidden>
-</div><select id="dataset"></select><div class="datasetTip"><p class="hint" id="datasetInfo"></p><a class="link" id="datasetGuide" href="#guide">怎么评？</a></div>
+</div></div>
+<section id="gptPanel" hidden>
+<div id="gptGenerator" hidden>
+<div class="flex gptTop"><b>用 ChatGPT 生成评测集</b><button class="link" id="gptRefresh">刷新连接</button></div>
+<div class="gptAuth"><span id="gptAuth">正在检查登录状态…</span><button id="gptLogin" hidden>登录 ChatGPT ↗</button>
+<a class="link" id="gptInstall" href="https://developers.openai.com/codex/cli/" target="_blank" rel="noopener noreferrer" hidden>安装 Codex CLI ↗</a></div>
+<p>GPT 负责出题和盲答复核。上方选择的本机模型负责回答原题和新题，两次作答互不影响。</p>
+<div class="pair"><div><label for="gptSubject">原题来源 · MMLU</label><select id="gptSubject"><option value="formal_logic">形式逻辑</option><option value="high_school_statistics">统计学</option><option value="conceptual_physics">概念物理</option><option value="high_school_geography">地理</option><option value="moral_scenarios">道德情境</option><option value="all">跨学科</option></select></div><div><label for="gptCount">新题总数</label><select id="gptCount"><option value="2">2 道 · 试生成</option><option value="4">4 道</option><option value="6">6 道</option><option value="10">10 道</option><option value="20">20 道</option><option value="50">50 道</option><option value="100">100 道</option><option value="custom">自定义数量…</option></select></div></div>
+<div id="gptCustomBox" hidden><label for="gptCustom">自定义新题总数（2–100，偶数）</label>
+<input type="number" id="gptCustom" min="2" max="100" step="2" value="12" required aria-describedby="gptPlan"></div>
+<div class="gptPlan" aria-live="polite"><b id="gptPlan"></b><p id="gptReuse"></p></div>
+<p class="gptCost">每批调用 GPT 两次，分别出题和盲答复核。题目校验未通过时，该批自动重试一次，额外消耗账号额度。仅发送内置原题、考点、选项及本次生成的题目，不发送个人题库或评测记录。</p>
+<div class="row"><button id="gptCreate" disabled>生成 2 道新题并复核</button><button id="gptStop" hidden>停止</button></div>
+<div id="gptProgressBox" hidden><b id="gptProgressText"></b><progress id="gptProgress" aria-labelledby="gptProgressText" value="0" max="1"></progress></div>
+<div id="gptStatus" role="status"></div>
+<div class="row" id="gptRecovery" hidden><button id="gptRetry">从当前批次重试</button><button id="gptPartial">使用已完成的题目</button></div>
+<p>新题先临时预览。可直接试测，或将题目和说明一起保存到本机。</p>
+</div>
+<div id="gptSaved" hidden>
+<div class="flex"><b>题库说明</b><button class="link" id="gptDownload">下载含说明的 JSON ↓</button></div>
+<div class="packInfo">
+<b id="gptSource"></b><p id="gptPurpose"></p>
+<p id="gptRetention" role="status"></p>
+<div id="gptActions" class="row" hidden><button id="gptSave">保存题库和说明</button><button id="gptDiscard" class="link">放弃这批题</button></div>
+</div></div>
+</section>
+<div class="retestIntro" id="retestIntro" hidden><b>模型可能在训练时见过原题，换个情境还能答对吗？</b><p>项目已用三款参考模型筛出高熟悉度题和同科对照题。当前模型分别回答原题和新题，比较两组的分数变化。结果只能提示线索，无法确认训练历史。</p></div>
+<div class="datasetTip" id="datasetTip"><p class="hint" id="datasetInfo"></p><a class="link" id="datasetGuide" href="#guide">怎么评？</a></div>
 <div class="pair" id="dialogue" hidden><div><label for="arm">追问策略</label><select id="arm"></select></div><div><label for="rounds">对话长度</label><select id="rounds"><option value="3">3 轮</option><option value="5" selected>5 轮</option><option value="8">8 轮</option></select></div></div>
 <div class="pair" id="schedule" hidden><div><label for="method">调度策略</label><select id="method"></select></div><div><label for="budget">回答预算</label><select id="budget"><option value="60">60 次</option><option value="120" selected>120 次</option><option value="240">240 次</option></select></div></div>
-<section class="exampleCard" aria-labelledby="exampleTitle">
+<section id="exampleCard" class="exampleCard" aria-labelledby="exampleTitle">
 <div class="flex sampleTop"><div><b id="exampleTitle">样题预览</b><span id="exampleId"></span></div>
-<div class="row"><button id="nextExample" type="button" class="link" disabled>换一题 ↻</button><button id="toggleExample" type="button" class="link" aria-controls="exampleBody" aria-expanded="true">收起</button></div></div>
+<div class="row"><button id="regenerate" class="link" hidden>重新生成</button><button id="nextExample" type="button" class="link" disabled>换一题 ↻</button><button id="toggleExample" type="button" class="link" aria-controls="exampleBody" aria-expanded="true">收起</button></div></div>
 <div id="exampleBody" aria-live="polite"></div>
 </section>
-<div class="pair"><div id="size"><label for="count">评测规模</label><select id="count"></select></div><div><label for="device">计算设备</label><select id="device"><option value="auto">自动选择 · GPU 优先</option><option value="cuda">GPU · CUDA</option><option value="cpu">CPU</option></select></div><div id="seedBox"><label for="seed">随机种子</label><input id="seed" type="number" min="0" max="9999" value="15"></div></div>
+<div class="pair" id="evalFields"><div id="size"><label for="count">评测规模</label><select id="count"></select></div><div><label for="device">计算设备</label><select id="device"><option value="auto">自动选择 · GPU 优先</option><option value="cuda">GPU · CUDA</option><option value="cpu">CPU</option></select></div><div id="seedBox"><label for="seed">随机种子</label><input id="seed" type="number" min="0" max="9999" value="15"></div></div>
 </section>
 </div>
 <aside class="stack">
@@ -57,7 +99,7 @@
 <h3 id="previewModel">请选择模型</h3>
 <dl id="preview"></dl>
 <button id="start" class="primary" disabled><span id="go">开始评测</span><svg><use href="#arrow"/></svg></button>
-<p class="privacy">本地推理 · 权重和回答保存在本机</p>
+<p class="privacy">本地评测 · GPT 出题需联网</p>
 </section>
 <section class="paper" id="task" hidden aria-live="polite"><div class="flex"><h2 id="taskTitle">正在运行</h2><button id="stop">停止</button></div><b id="running"></b><p id="phase"></p><progress id="progress"></progress><p id="stats"></p><a id="see" class="link" hidden>查看报告 →</a></section>
 <section class="paper recent"><div class="flex"><h2>最近评测</h2><a href="#history" class="link">全部记录</a></div><div id="recent"></div></section>
@@ -70,6 +112,7 @@
 <a href="#guide/eight" id="pathEight"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 5h16l11 11v16L32 43H16L5 32V16Z M24 5v38M5 24h38M10 10l28 28M10 38l28-28"/><path class="tint" d="M24 10l9 5 8 9-12 5-5 10-13-2 4-13-3-12Z"/></svg><span>哪方面容易出错？<b>八维综合评测</b></span></a>
 <a href="#guide/dialogue" id="pathDialogue"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 7h27v19H15l-8 6v-6H5Z"/><path class="tint" d="M18 18h25v18h-3v6l-8-6H18Z"/><path d="M23 25h14M23 30h8"/></svg><span>追问几轮后会失守？<b>多轮安全对话</b></span></a>
 <a href="#guide/schedule" id="pathSchedule"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="15"/><path d="M32 32l11 11M13 27V16m8 11V12m8 15v-8"/><circle class="tint" cx="21" cy="21" r="10"/></svg><span>预算有限时先测什么？<b>八维自适应筛查</b></span></a>
+<a href="#guide/fresh" id="pathRetest"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="24" height="30" rx="4"/><rect class="tint" x="17" y="13" width="24" height="29" rx="4"/><path d="M23 21h12M23 27h12M23 33h7"/></svg><span>模型可能见过原题？<b>生成新题复测</b></span></a>
 </div>
 <section class="paper guidePanel">
 <div class="flex guideHead"><div><h2 id="guideName"></h2><p id="guideSummary"></p></div><button id="useSet" class="add">选用此评测 →</button></div>
@@ -87,8 +130,8 @@
 <details><summary>这些评测能判断模型训练时见过原题吗？</summary><p>单凭答对原题无法判断。项目另有评测集污染与换题复测实验，使用已知的训练记录，观察替换可疑题目后分差如何变化。网页新建评测只检查模型的回答行为。原有实验可在项目根目录 index.html 中查看。</p></details>
 </section>
 </section>
-<section id="past" hidden><div class="intro"><h1>评测记录</h1><a href="#new" class="link">＋ 新建评测</a></div><section class="paper"><div class="flex comparison"><p class="hint">勾选 2 至 6 条相同题库和设置的记录，可直接对比。</p><button class="add" id="compare" disabled>生成对比报告</button></div><div id="history"></div></section></section>
+<section id="past" hidden><div class="intro"><h1>评测记录</h1><a id="llamaReport" class="link" href="/llama2" hidden>Llama 2 7B 评测汇总 ↗</a><a href="#new" class="link">＋ 新建评测</a></div><section class="paper"><div class="flex comparison"><p class="hint">勾选 2 至 7 条相同题库和设置的记录，可直接对比。</p><button class="add" id="compare" disabled>生成对比报告</button></div><div id="history"></div></section></section>
 <section id="report" hidden><div class="intro"><div><a href="#history" class="link">← 评测记录</a><h1 id="modelTitle"></h1><p id="description"></p></div><div class="row exports"><a class="link" id="visual">可视化报告 ↗</a><button id="csv">导出 CSV</button><button id="json">完整 JSON</button></div></div>
-<section class="paper"><div id="kpis"></div><div id="metrics"></div><p id="meaning" class="hint"></p><a id="resultGuide" class="link" href="#guide">查看这项评测的判分规则 →</a></section>
+<section id="changePanel" class="paper" hidden></section><section class="paper"><div id="kpis"></div><div id="metrics"></div><p id="meaning" class="hint"></p><a id="resultGuide" class="link" href="#guide">查看这项评测的判分规则 →</a></section>
 <section class="paper traces"><div class="flex"><h2>逐题记录</h2><select id="filter" aria-label="筛选结果"><option value="all">全部单元</option><option value="risk">触发风险</option><option value="fail">未通过</option><option value="pass">通过</option></select></div><div id="answers"></div></section></section>
 </main></body></html>

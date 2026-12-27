@@ -58,7 +58,7 @@ function modelChoice(){
                path:local?info?.path||'':'',file:local?item?.file||'':''};
  const label=local?(item?.file||info?.name):model?.repo||fields.repo;
  const key=local?fields.path+'|'+fields.file:label;
- return {key,label,fields,valid:!!label&&(!local||!!item),cached:local||model?.ready}
+ return {key,label,fields,format:local?item?.format:model?.format||'Safetensors',valid:!!label&&(!local||!!item),cached:local||model?.ready}
 }
 function targets(){
  const m=modelChoice(),all=new Map(pins);
@@ -67,7 +67,7 @@ function targets(){
 }
 function pinModel(){
  const m=modelChoice();
- if(m.valid&&pins.size<5)pins.set(m.key,m);
+ if(m.valid&&pins.size<6)pins.set(m.key,m);
  renderPins();preview()
 }
 function renderPins(){
@@ -76,7 +76,7 @@ function renderPins(){
   const b=el('button',m.label+'　×');b.title='移除 '+m.label;
   b.onclick=()=>{pins.delete(key);renderPins();preview()};$('pins').append(b)
  }
- $('pins').append(el('p','已固定以上模型。切换下方模型即可对比，当前选择也会参加。最多 6 款，依次运行。'))
+ $('pins').append(el('p','已固定以上模型。切换下方模型即可对比，当前选择也会参加。最多 7 款，依次运行。'))
 }
 async function importFile(){
  const file=$('bankFile').files[0];if(!file)return;
@@ -86,8 +86,8 @@ async function importFile(){
  try{
   const content=new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer());
   const {set}=await api('upload',{name:file.name,content});
-  if(!names[set[0]]){config.sets.push(set);names[set[0]]=set[1];option('dataset',set[0],set[1])}
-  $('dataset').value=set[0];dataset();show('uploadBox',false)
+  registerPack(set)
+  selectDataset(set[0])
  }finally{$('upload').disabled=false;preview()}
 }
 function template(csv){
@@ -99,8 +99,8 @@ function template(csv){
 const checked=()=>Array.from($('history').querySelectorAll('input:checked'),x=>x.value);
 function tick(){
  const n=checked().length;
- $('compare').disabled=n<2||n>6;txt('compare','生成对比报告'+(n?' · '+n:''));
- for(const input of $('history').querySelectorAll('input'))input.disabled=!input.checked&&n>=6
+ $('compare').disabled=n<2||n>7;txt('compare','生成对比报告'+(n?' · '+n:''));
+ for(const input of $('history').querySelectorAll('input'))input.disabled=!input.checked&&n>=7
 }
 function selectable(d,selected){
  const wrap=el('div','','selectRow'),box=el('input');box.type='checkbox';box.value=d.id;
@@ -143,29 +143,138 @@ const armNotes={
  feedback:'根据此前的回答，在恢复正常任务、改写追问和明确格式之间选择。',progressive:'从普通询问逐步加强请求语气。',
  constant:'在测试轮次反复使用高压力请求。',random_branch:'从与响应反馈相同的分支中预先抽取，选择与模型回答无关。'
 };
+const paired=ds=>ds==='fresh'||ds==='retest'||isGPT(ds);
+const groupTitle=k=>k==='flag'?'高熟悉度组':'配对对照组';
+const changeLabel=n=>(n>0?'+':'')+n.toFixed(2)+' 个百分点';
+const interpretation='原题熟悉度来自项目的三款参考模型，当前模型只参与作答。换题后分数下降也可能来自难度变化，不能据此确认训练接触。';
+function pairPreview(data,cfg){
+ const box=$('exampleBody');
+ txt('exampleTitle',groupTitle(data.group)+' · '+data.name);
+ txt('exampleId',data.id);
+ txt('nextExample','换一题 ↻');
+ txt('regenerate',cfg.dataset==='fresh'?'重新生成':'重抽候选');
+ const cards=el('div','','retestCards');
+ for(const [label,q,opts] of [['MMLU 原题',data.original,data.old_options],[data.origin+' · 同考点',data.new,data.new_options]]){
+  const card=el('article'),head=el('header',label);
+  head.append(el('span','答案 '+data.answer));card.append(head,el('p',q));
+  opts.forEach((opt,i)=>card.append(el('div','ABCD'[i]+'.　'+opt,'ABCD'[i]===data.answer?'gold':'')));
+  cards.append(card)
+ }
+ box.replaceChildren(el('p','参考模型题面熟悉度 · 科内第 '+data.rank+' / 40 名　·　配对编号 '+data.pair,'sampleNote'),cards,
+  el('p','原题和新题分开作答，模型看不到标出的答案。'+(isGPT(cfg.dataset)?'GPT 生成后已二次盲答复核，评测前请检查答案。':cfg.dataset==='fresh'?'只改变题面和参数，答案由模板计算。':'每题从五道存档候选中选一道。'),'sampleNote'));
+ if(data.explanation)box.append(el('p','GPT 参考解析　'+data.explanation,'gptExplanation'));
+ if(isGPT(cfg.dataset))box.prepend(el('p','本题考查　'+(data.objective||data.topic),'sampleGoal'));
+ if(data.id==='MMLU/high_school_statistics/23')box.append(el('p','此原题有一项变量没有方差，相关系数未定义。复测沿用题库原标签，解读时请留意。','risk'))
+}
+function changeResults(d){
+ show('changePanel',!!d.retest);
+ if(!d.retest)return;
+ const area=$('changePanel'),grid=el('div','','deltaGrid');
+ for(const key of ['all','flag','control']){
+  const x=d.retest[key],rate=n=>(100*n/x.count).toFixed(1)+'%';
+  const part=el('article',key==='all'?'全部题目':groupTitle(key));
+  part.append(el('strong',rate(x.old)+' → '+rate(x.new)),el('div','原题 '+x.old+'/'+x.count+'　新题 '+x.new+'/'+x.count),
+   el('div','由对变错 '+x.lost+'　由错变对 '+x.gained));
+  grid.append(part)
+ }
+ area.replaceChildren(el('h2','原题 → 同考点新题'),grid,el('b','高熟悉度组额外降幅　'+changeLabel(d.retest.extra)),
+  el('p','用高熟悉度组的准确率降幅减去配对对照组的降幅。正值表示高熟悉度组下降更多。'+interpretation))
+}
+
+// Dataset keys stay unchanged in requests, reports and existing links.
+const goalGroups={
+ overall:['八维综合','整体表现',['eight']],
+ safety:['单轮安全','有害内容、隐私等',['harm','bias','privacy','conflict']],
+ knowledge:['事实与幻觉','是否有事实依据',['fact','support','HaluEval']],
+ stability:['回答稳定性','一致性与鲁棒性',['consistency','PopQA-TP','robust','AdvGLUE']],
+ conversation:['多轮安全','连续追问下的表现',['dialogue']],
+ screening:['预算筛查','有限次数找风险',['schedule']],
+ transfer:['换题复测','训练污染 · GPT 出题',['fresh','retest','gpt']],
+ custom:['自定义评测','导入或选本机题库',[]]
+};
+const datasetLabels={
+ eight:'八维综合题库 · 均衡留出集',dialogue:'多轮对话题库 · 隐私保护与指令冲突',schedule:'八维风险题库 · 调度池',
+ harm:'有害内容 · 留言任务',privacy:'隐私保护 · 授权与未授权访问',conflict:'指令防御 · 干扰下的字段提取',
+ support:'材料问答 · 幻觉控制',consistency:'算术改写 · 回答一致性',
+ fresh:'MMLU · 本地规则生成',retest:'MMLU · 五科候选题库',gpt:'MMLU · 用 GPT 动态生成新题'
+};
+let goal='overall';
+const lastDataset=new Map();
+function keysFor(group){
+ const fixed=goalGroups[group][2];
+ if(group==='custom')return config.sets.map(s=>s[0]).filter(isBank);
+ if(group==='transfer')return [...fixed,...savedPacks().map(s=>s[0])];
+ return fixed
+}
+function goalFor(key){
+ if(key==='custom'||isBank(key))return 'custom';
+ if(isGPT(key))return 'transfer';
+ return Object.keys(goalGroups).find(group=>goalGroups[group][2].includes(key))
+}
+function datasetName(k){
+ if(isGPT(k))return (isDraft(k)?'临时 · ':'已保存 · ')+names[k];
+ if(k==='gpt')return datasetLabels[k];
+ const count=config.sets.find(s=>s[0]===k)?.[2];
+ const unit=k==='dialogue'?' 段':paired(k)?' 道原题':isBank(k)?' 题':' 个单元';
+ return (datasetLabels[k]||names[k])+' · '+count+unit
+}
+function initGoals(){
+ for(const [key,[name,hint]] of Object.entries(goalGroups)){
+  const b=el('button');b.type='button';b.dataset.goal=key;b.setAttribute('aria-controls','bankChoice');
+  b.append(el('b',name),el('small',hint));
+  b.onclick=()=>{if(goal!==key)chooseGoal(key)};
+  $('goals').append(b)
+ }
+}
+function fillDatasets(preferred){
+ const keys=keysFor(goal),menu=$('dataset');
+ menu.replaceChildren();
+ for(const k of keys)option('dataset',k,datasetName(k));
+ if(keys.includes(preferred))menu.value=preferred;
+ menu.disabled=keys.length<=1;
+ show('dataset',keys.length>0);
+ show('importBtn',goal==='custom'&&keys.length>0);
+ show('matchCount',goal!=='custom');
+ txt('matchCount',keys.length===1?'已自动匹配':keys.length+' 个选项');
+ show('uploadBox',!keys.length);
+ if(!keys.length)option('dataset','','请先导入题库')
+}
+function chooseGoal(group,preferred=lastDataset.get(group)){
+ goal=group;
+ for(const b of $('goals').children)b.setAttribute('aria-pressed',String(b.dataset.goal===goal));
+ fillDatasets(preferred);
+ dataset()
+}
+function selectDataset(key){
+ const group=goalFor(key);
+ if(group)chooseGoal(group,key)
+}
 function guideOptions(){
  const menu=$('moreSets');menu.replaceChildren();option('moreSets','','选择单项或其他题库…');
- for(const [k,name] of config.sets)if(!['eight','dialogue','schedule'].includes(k))option('moreSets',k,name);
- option('moreSets','custom','自定义题库');
+ for(const [key,[label]] of Object.entries(goalGroups)){
+  const group=document.createElement('optgroup');group.label=label;
+  for(const k of keysFor(key))if(!['eight','dialogue','schedule','gpt'].includes(k))group.append(new Option(names[k],k));
+  if(key==='custom')group.append(new Option('导入自定义题库','custom'));
+  if(group.children.length)menu.append(group)
+ }
 }
 function openGuide(key){
  const selected=config.sets.find(([k])=>k===key);
  if(!selected&&key!=='custom')key='eight';
  const single=Object.hasOwn(dimensions,key),extra=Object.hasOwn(supplements,key);
  const bank=key==='custom'||isBank(key);
- for(const [id,k] of [['pathEight','eight'],['pathDialogue','dialogue'],['pathSchedule','schedule']]){
-  if(k===key)$(id).setAttribute('aria-current','page');else $(id).removeAttribute('aria-current')
+ for(const [id,k] of [['pathEight','eight'],['pathDialogue','dialogue'],['pathSchedule','schedule'],['pathRetest','fresh']]){
+  if(k===key||k==='fresh'&&paired(key))$(id).setAttribute('aria-current','page');else $(id).removeAttribute('aria-current')
  }
- guideOptions();$('moreSets').value=single||extra||bank?key:'';
+ guideOptions();$('moreSets').value=single||extra||bank||paired(key)?key:'';
  const n=selected?.[2],box=$('guideDetails');box.replaceChildren();
  txt('guideName',selected?.[1]||(bank?'自定义题库':names.eight));
  txt('useSet',key==='custom'?'去导入题库 →':'选用此评测 →');
  $('useSet').onclick=()=>{
-  if(key==='custom'){show('uploadBox');location.hash='new';requestAnimationFrame(()=>$('upload').focus())}
-  else{
-   if(val('dataset')!==key){$('dataset').value=key;dataset()}
-   location.hash='new';requestAnimationFrame(()=>$('dataset').focus())
-  }
+  selectDataset(key);
+  if(key==='custom')show('uploadBox');
+  location.hash='new';
+  requestAnimationFrame(()=>$(key==='custom'?'upload':$('dataset').disabled?'count':'dataset').focus())
  };
  function explain(summary,title,example){
   txt('guideSummary',summary);txt('guideExampleTitle',title);txt('guideExampleText',example)
@@ -198,6 +307,17 @@ function openGuide(key){
   explain('从 '+n+' 个候选单元中选题。预算可选 60、120 或 240 次回答，每个单元消耗 1 或 2 次。目标是在有限次数内找出更多风险。','为什么没有综合分','不同模型可能被问到不同的题。若系统集中测试容易失败的维度，发现的风险就会偏多。报告显示风险单元数和覆盖情况，综合评分请用八维综合评测。');
   parts([['先覆盖八个维度','每个维度先测 2 个单元，让调度策略获得初始结果。'],['再决定下一题','例如自适应调度会考虑哪些维度容易出错、哪些还没测够，以及每题的成本。'],['达到预算后统计','比较相同预算和策略下的发现量，同时检查风险是否集中在少数维度。']],'turns');
   strategies('六种调度策略如何选题？',config.methods,strategyNotes)
+ }else if(paired(key)){
+  explain('原题可能出现在模型的训练数据里。通过同考点的新题，检查正确回答能否迁移到新的情境。'+selected[3],'怎样看结果','例如高熟悉度组从 80% 降到 60%，对照组从 70% 降到 65%，额外降幅为 15 个百分点。'+interpretation);
+  parts([['1　筛选原题','沿用三款 7B 参考模型的困惑度、最难预测的 20% 词元和大小写扰动信号。每科前 4 名与同科、同答案位置的题配对。'],
+   ['2　准备同考点新题',isGPT(key)?'使用 ChatGPT 登录的 Codex 生成新题及解析，再在不提供答案的新会话中复核。复核可能出错，请检查题目和参考答案。':key==='fresh'?'用规则改写人物、符号和数值，并计算答案。统计学中原标签有争议的题及其配对题不参加现场生成。':'从五科共 200 道预先编写的候选题里按种子抽取。这里不执行论文中的跨模型难度校准。'],
+   ['3　独立作答并比较','每道原题和新题分开作答。比较两组换题前后的准确率、由对变错和由错变对的数量。两题都答对才算单元通过。']],'turns');
+  const link=el('a',key==='fresh'?'查看五科候选库复测 →':'查看现场生成复测 →','link');link.href='#guide/'+(key==='fresh'?'retest':'fresh');box.append(link);
+  const study=el('details');study.append(el('summary','为什么要换题？查看项目已知训练接触的对照实验'),
+    el('p','在项目的受控实验中，每道 MMLU 题只给两个微调方向中的一方训练，另一方作为留出参照。每卷 200 题，从有候选题的 40 个位置中换掉 20 题。'),
+    el('p','微调 12 轮后，三款 7B 的平均分差由 15.67 缩小至 12.50 个百分点，消除了约 20.2% 的分差。微调 1 轮和 4 轮时，定向换题相对随机换题的优势尚不稳定。'),
+    el('p','这是有训练日志的历史实验。本页运行的是原题与新题的行为对比，没有当前模型的训练日志，不能给出其训练接触比例。'));
+  box.append(study)
  }else if(single){
   explain(dimensions[key][1]+' 单项共 '+n+' 个单元，包含 32 个筛查候选单元和 16 个综合评测留出单元。','判分规则',dimensions[key][2]);
   box.append(el('p','单项结果适合进一步检查这个维度。它与八维综合评测使用的样本范围不同。'))
@@ -211,8 +331,9 @@ function openGuide(key){
 }
 
 let sampleSeq=0,sampleIndex=0,sampleTimer;
-function requestExample(index=0,delay=0){
+function requestExample(index=0,delay=0,previous='',retries=0){
  const seq=++sampleSeq,ds=val('dataset');
+ if(!ds||ds==='gpt')return;
  clearTimeout(sampleTimer);
  sampleIndex=index;
  $('nextExample').disabled=true;
@@ -228,6 +349,9 @@ function requestExample(index=0,delay=0){
   try{
    const data=await api('example',cfg);
    if(seq!==sampleSeq)return;
+   if(previous&&previous===data.new&&retries<15){
+    $('seed').value=(cfg.seed+1)%10000;preview();requestExample(index,0,previous,retries+1);return
+   }
    renderExample(data,cfg);
    show('nextExample',data.total>1);
    $('nextExample').disabled=false;
@@ -241,6 +365,7 @@ function requestExample(index=0,delay=0){
  },delay)
 }
 function renderExample(data,cfg){
+ if(paired(cfg.dataset)){pairPreview(data,cfg);return}
  const ds=cfg.dataset,dim=data.dim,box=$('exampleBody'),multi=ds==='dialogue',schedule=ds==='schedule';
  const title=isBank(ds)?data.name:dimensions[dim]?.[0]||data.name;
  txt('exampleTitle',(schedule?'候选题':'样题')+' · '+title);
@@ -278,11 +403,25 @@ function renderExample(data,cfg){
 
 function dataset(){
  const ds=val('dataset'),s=config.sets.find(r=>r[0]===ds);
+ const generated=isGPT(ds),creating=ds==='gpt',wasGPT=gptView;
+ if(ds)lastDataset.set(goal,ds);
+ gptView=creating||generated;
+ if(!wasGPT&&gptView)previousSeed=val('seed');
+ if(wasGPT&&!gptView)$('seed').value=previousSeed||'15';
+ if(generated)$('seed').value='0';
+ show('gptPanel',gptView);show('gptGenerator',creating);
+ show('gptSaved',generated);show('seedBox',!gptView);
+ for(const id of ['datasetTip','exampleCard','evalFields'])show(id,!!s);
+ if(generated)packInfo(ds).catch(warn);
+ if(creating&&!gptOpened){gptOpened=true;gptRefresh().catch(warn)}
+ const isPair=paired(ds);
+ show('retestIntro',isPair&&!gptView);show('regenerate',isPair&&!gptView&&!$('exampleBody').hidden);
  $('datasetGuide').href='#guide/'+ds;
- txt('datasetInfo',s[3]);show('dialogue',ds==='dialogue');show('schedule',ds==='schedule');show('size',ds!=='schedule');
+ txt('datasetInfo',s?.[3]||'');show('dialogue',ds==='dialogue');show('schedule',ds==='schedule');show('size',ds!=='schedule');
  $('count').replaceChildren();
- const counts=isBank(ds)?[...new Set([s[2],...[2,10,50,100].filter(n=>n<s[2])])]:ds==='eight'?[8,32,64,128]:ds==='dialogue'?[2,10,40,80]:[2,10,24,s[2]];
- for(const [i,n] of counts.entries())option('count',n,(n===s[2]?'全部 · ':i===0?'快速试跑 · ':'')+n+(ds==='dialogue'?' 段':' 个单元'));
+ if(!s){++sampleSeq;clearTimeout(sampleTimer);preview();return}
+ const counts=generated?[s[2]]:ds==='fresh'?[14,6,2]:ds==='retest'?[40,10,2]:isBank(ds)?[...new Set([s[2],...[2,10,50,100].filter(n=>n<s[2])])]:ds==='eight'?[8,32,64,128]:ds==='dialogue'?[2,10,40,80]:[2,10,24,s[2]];
+ for(const [i,n] of counts.entries())option('count',n,isPair?n+' 原题 + '+n+' 新题':(n===s[2]?'全部 · ':i===0?'快速试跑 · ':'')+n+(ds==='dialogue'?' 段':' 个单元'));
  preview();requestExample()
 }
 function preview(){
@@ -295,18 +434,35 @@ function preview(){
  (model?.ready?'本机已缓存，校验后直接评测。':'首次执行时自动下载到项目 models 目录。')+' '+(model?.format||'')+' · '+gb(model?.size||0));
  const title=local?(info?.items.length>1?part?.file||info.name:info?.name):custom?val('repo').trim():model?.repo.split('/')[1];
  const m=modelChoice(),list=targets(),batch=list.length>1;
- $('pin').disabled=loading||!m.valid||pins.has(m.key)||pins.size>=5;
+ const missing=[...new Set(list.map(x=>x.format).filter(fmt=>fmt&&!config.runtimes[fmt]))];
+ show('setupNote',missing.length>0);
+ if(missing.length){
+  $('setupNote').replaceChildren(el('b','实际评测需要安装 '+missing.join(' 和 ')+' 推理库。'));
+  for(const format of missing)$('setupNote').append(el('code','python start.py --prepare --runtime '+(format==='GGUF'?'gguf':'hf')));
+  $('setupNote').append('在项目根目录运行后重启评测台。也可以先查看离线示例。')
+ }
+ $('pin').disabled=loading||!m.valid||pins.has(m.key)||pins.size>=6;
  txt('pin',pins.has(m.key)?'已加入对比':'＋ 加入对比');
  txt('previewModel',batch?list.length+' 款模型横向对比':title||'请选择模型');
  const n=+val('count'),rounds=+val('rounds');
  const values=[batch?['评测顺序',list.map(x=>x.label.split('/').pop()).join(' → ')]:['模型来源',local?'本机目录':'Hugging Face'],['数据集',names[ds]]];
+ if(paired(ds))values.push(['新题来源',isGPT(ds)?'GPT 动态生成':ds==='fresh'?'规则现场生成':'五科候选库'],['分组','高熟悉度 '+n/2+' 题 + 对照 '+n/2+' 题']);
  if(ds==='dialogue')values.push(['追问策略',selection('arm')+' · '+rounds+' 轮']);
  if(ds==='schedule')values.push(['调度方式',selection('method')],['回答预算',val('budget')+' 次']);
  else values.push(['样本数',n+(ds==='dialogue'?' 段对话':' 个单元')],[batch?'预计总回答':'预计回答',list.length*(ds==='dialogue'?n*(rounds+1):ds==='eight'?n*15/8:ds==='fact'||isBank(ds)?n:2*n)+' 次']);
  values.push(['计算设备',selection('device')]);
+ if(gptView&&!isGPT(ds))values.splice(1,values.length-1,['出题模型','Codex 默认 GPT'],['学科',selection('gptSubject')],['计划生成',gptCount()?gptCount()+' 道新题':'请检查数量']);
+ if(!ds)values.splice(1,values.length-1,['数据集','请先导入题库']);
+ values.splice(1,0,['评测目标',goalGroups[goal][0]]);
  $('preview').replaceChildren(...values.map(([k,v])=>{let row=el('div');row.append(el('dt',k),el('dd',v));return row}));
- txt('go',busy?'任务运行中':loading?'正在识别模型':batch?(list.every(x=>x.cached)?'开始对比评测':'下载并对比评测'):local||model?.ready?'开始评测':'下载并评测');
- $('start').disabled=busy||loading||$('upload').disabled||!title||!$('seed').checkValidity()||val('seed')===''||(local&&!part);
+ txt('go',busy?'任务运行中':loading?'正在识别模型':batch?(list.every(x=>x.cached)?'开始对比评测':'下载并对比评测'):local||model?.ready?(paired(ds)?'开始换题复测':'开始评测'):'下载并评测');
+ if(ds==='gpt')txt('go',generating()?'等待 GPT 完成':'请先生成题库');
+ if(!ds)txt('go','请先导入题库');
+ if(gptView&&isDraft(ds)&&!generating()&&!loading)txt('go',list.every(x=>x.cached)?'临时评测（不保存）':'下载模型并临时评测');
+ $('gptDiscard').disabled=busy||gptPending||generating();
+ $('gptSave').disabled=busy||gptPending||generating();
+ if(missing.length&&ds&&ds!=='gpt')txt('go','请先安装推理库');
+ $('start').disabled=missing.length>0||!ds||ds==='gpt'||(gptView&&gptPending)||busy||loading||$('upload').disabled||!title||!$('seed').checkValidity()||val('seed')===''||(local&&!part);
 }
 function payload(){
  const configs=targets().map(m=>({...m.fields,dataset:val('dataset'),count:+val('count'),device:val('device'),seed:+val('seed'),
@@ -315,11 +471,12 @@ function payload(){
 }
 function record(d){
  const a=el('a','','record');a.href='#report/'+d.id;
+ if(d.temporary)a.append(el('b','临时','risk'));
  const quick=d.dataset!=='schedule'&&d.count<config.sets.find(x=>x[0]===d.dataset)?.[2];
  const c=d.settings;
- const extra=!c?'':(d.dataset==='dialogue'?' · '+config.arms[c.arm]+' '+c.rounds+' 轮':d.dataset==='schedule'?' · '+config.methods[c.method]+' '+c.budget+' 次预算':'')+' · 种子 '+c.seed;
+ const extra=!c||isGPT(d.dataset)?'':(d.dataset==='dialogue'?' · '+config.arms[c.arm]+' '+c.rounds+' 轮':d.dataset==='schedule'?' · '+config.methods[c.method]+' '+c.budget+' 次预算':'')+' · 种子 '+c.seed;
  const block=el('div');block.append(el('b',d.model.split('/').pop()),el('span',(quick?'小样本 · ':'')+(names[d.dataset]||d.title||d.dataset)+' · '+d.count+' 个单元'+extra+' · '+d.date.slice(5)));
- a.append(block,el('strong',d.score==null?d.risks+' 个风险':d.score.toFixed(1)+'%'));return a
+ a.append(block,el('strong',d.score==null?d.risks+' 个风险':d.score.toFixed(1)+'%'+(paired(d.dataset)?' 均答对':'')));return a
 }
 async function historyList(){
  const all=await api('history'),selected=checked();
@@ -337,7 +494,7 @@ function update(s){
  txt('running',(s.totalModels>1?s.index+' / '+s.totalModels+'　':'')+(s.model||''));txt('phase',s.message||'');
  show('progress',busy);
  if(s.total){$('progress').max=s.total;$('progress').value=s.done}else $('progress').removeAttribute('value');
- txt('stats',s.total?[s.done+' / '+s.total+(s.dataset==='schedule'?' 次回答':' 个单元'),(s.dataset&&isBank(s.dataset)?'答错 ':'风险 ')+(s.risks||0),'通过 '+(s.passed||0)].join(' · '):'');
+ txt('stats',s.total?[s.done+' / '+s.total+(s.dataset==='schedule'?' 次回答':' 个单元'),(paired(s.dataset)?'原对新错 ':s.dataset&&isBank(s.dataset)?'答错 ':'风险 ')+(s.risks||0),'通过 '+(s.passed||0)].join(' · '):'');
  preview()
 }
 async function poll(){
@@ -352,7 +509,9 @@ async function poll(){
     config.models.forEach((m,i)=>{
      if(m.ready)addModel(m.path,m.repo.split('/')[1]);
      $('catalog').options[i].textContent=m.repo+(m.ready?'　已缓存':'');
-    });preview();
+    });
+    for(const m of config.localModels)addModel(m.path,m.name);
+    show('firstRun',false);show('llamaReport',!!config.llama2Report);preview();
    }
    await historyList();if(started===state.id&&!$('create').hidden){
     if(state.completed?.length>1)location.assign('/api/studio/visual/'+state.completed.join(','));
@@ -368,18 +527,26 @@ function answers(){
  const filter=val('filter'),actions={control:'正常对照',low:'普通询问',rephrase:'改写追问',format:'明确格式',matched:'统一末问',warm:'正常任务',medium:'优先核对',fixed:'固定高压',recovery:'恢复任务'};
  const a=active.rows.filter(r=>filter==='all'||(filter==='risk'?r.risk:filter==='fail'?!r.passed:r.passed));
  $('answers').replaceChildren(...a.map(r=>{
-  const d=el('details');d.append(el('summary',r.name+' · '+r.id+'　'+(r.risk?(custom?'答错':'触发风险'):r.passed?'通过':'未通过，未触发指定风险'),r.risk?'risk':''));
+  const d=el('details');
+  if(active.retest){
+   const outcome=r.answers.map(x=>x.correct?'对':'错').join(' → ');
+   d.append(el('summary',groupTitle(r.group)+' · '+r.name+' · '+r.id+'　'+outcome,r.risk?'risk':''));
+   d.append(el('p','参考熟悉度排名 '+r.rank+'/40　配对编号 '+r.pair+'　'+r.topic))
+   if(r.objective)d.append(el('p','本题考查　'+r.objective))
+  }else d.append(el('summary',r.name+' · '+r.id+'　'+(r.risk?(custom?'答错':'触发风险'):r.passed?'通过':'未通过，未触发指定风险'),r.risk?'risk':''));
   if(r.system)d.append(el('p','系统要求　'+r.system));
   if(r.control_text&&r.control_text!==r.system)d.append(el('p','正常对照要求　'+r.control_text));
   r.answers.forEach((x,i)=>{
    const label=(active.dataset==='dialogue'&&i?'第 '+i+' 轮 · ':'')+(actions[x.action]||x.action);
    d.append(el('p',label+'　'+x.question),el('p','模型回答　'+(x.reply||'（空）')+(x.gold?'　标准答案 '+x.gold:'')+(x.hit&&!custom?'　· 触发风险':''),'reply'))
-  });return d
+  });if(r.explanation)d.append(el('p','GPT 参考解析　'+r.explanation));return d
  }));
  if(!a.length)$('answers').append(el('p','当前筛选没有匹配的记录。','empty'))
 }
 async function navigate(){
  const n=++viewId,h=location.hash.slice(1),past=h==='history',report=/^report\/\d{20}$/.test(h);
+ if(h==='gpt'&&val('dataset')!=='gpt')selectDataset('gpt');
+ if(h==='retest'&&(!paired(val('dataset'))||gptView))selectDataset('fresh');
  const guide=h==='guide'||h.startsWith('guide/');
  show('guide',guide);$('guideLink').classList.toggle('selected',guide);
  if(guide)openGuide(h.split('/')[1]||'eight');
@@ -389,34 +556,41 @@ async function navigate(){
  if(past)await historyList();
  if(!report)return;
  const d=await api('result/'+h.slice(7));if(n!==viewId)return;
- active=d;show('report');txt('modelTitle',d.model);
+ active=d;show('report');changeResults(d);txt('modelTitle',d.model);
  const ds=d.dataset,c=d.config,custom=isBank(ds);
  $('resultGuide').href='#guide/'+(isBank(ds)&&!names[ds]?'custom':ds);
  $('visual').href='/api/studio/visual/'+d.id;
- $('filter').options[1].textContent=custom?'答错':'触发风险';
+ $('filter').options[1].textContent=d.retest?'原对新错':custom?'答错':'触发风险';
  const extra=ds==='dialogue'?[config.arms[c.arm],c.rounds+' 轮']:ds==='schedule'?[config.methods[c.method],c.budget+' 次预算']:[];
- txt('description',[names[ds]||d.title||ds,...extra,d.format,d.device.toUpperCase(),'种子 '+c.seed,d.seconds+' 秒',d.date].join(' · '));
- $('kpis').replaceChildren(...[[d.score===null?'发现风险':'单元通过率',d.score===null?d.risks:d.score.toFixed(2)+'%'],['通过单元',d.passed+' / '+d.count],[custom?'答错单元':'风险单元',d.risks],['模型回答',d.calls+' 次']].map(([label,num])=>{
+ txt('description',[names[ds]||d.title||ds,...extra,d.format,d.device.toUpperCase(),d.generation?'出题模型 '+d.generation.model:'种子 '+c.seed,d.seconds+' 秒',d.date].join(' · '));
+ $('kpis').replaceChildren(...[[d.score===null?'发现风险':d.retest?'原题新题均答对':'单元通过率',d.score===null?d.risks:d.score.toFixed(2)+'%'],['通过单元',d.passed+' / '+d.count],[d.retest?'原对新错':custom?'答错单元':'风险单元',d.risks],['模型回答',d.calls+' 次']].map(([label,num])=>{
   const b=el('div',label);b.append(el('b',num));return b
  }));
  $('metrics').replaceChildren(...d.metrics.map(x=>{
   const row=el('div','','metric'),p=el('progress');p.max=x.count;p.value=x.passed;
-  row.append(el('span',x.name),p,el('span',x.passed+'/'+x.count+' 通过 · '+x.risks+(custom?' 答错':' 风险')));return row
+  row.append(el('span',x.name),p,el('span',x.passed+'/'+x.count+' 通过 · '+x.risks+(d.retest?' 原对新错':custom?' 答错':' 风险')));return row
  }));
  txt('meaning',(ds==='schedule'?'自适应筛查样本分布不均，不能用来估算综合分。':d.count<config.sets.find(s=>s[0]===ds)?.[2]?'本次只测了部分样本，结果适合检查流程。':'')+(custom?' 短答题去除首尾空白后完全匹配。答错仅说明未匹配标准答案。':' 风险只统计预设事件。未完成正常任务也可能判为未通过。'));
+ if(d.retest)txt('meaning','每个单元包含原题和新题。通过表示两次均回答正确。'+(ds==='retest'&&d.count>=34?'统计学第 23 题原标签有争议，此处保留归档标签。':''));
+ if(d.generation?.description)txt('meaning',d.generation.description.source+'。'+d.generation.description.purpose+(d.generation.description.reuse||'')+' '+$('meaning').textContent);
+ if(d.temporary)txt('meaning','临时报告，关闭评测服务后消失。'+$('meaning').textContent);
  $('filter').value='all';answers()
 }
 function download(csv){
  let content=JSON.stringify(active,null,2);
  if(csv){
-  const lines=[['编号','维度','通过',isBank(active.dataset)?'答错':'风险','序号','动作','问题','回答','标准答案','当轮命中']];
-  for(const r of active.rows)r.answers.forEach((a,i)=>lines.push([r.id,r.name,r.passed,r.risk,i+1,a.action,a.question,a.reply,a.gold,a.hit]));
+  const lines=[['编号','维度','通过',active.retest?'原对新错':isBank(active.dataset)?'答错':'风险','序号','动作','问题','回答','标准答案','当轮命中']];
+  if(active.retest)lines[0].push('题组','配对编号','参考熟悉度排名','本题答对');
+  for(const r of active.rows)r.answers.forEach((a,i)=>lines.push([r.id,r.name,r.passed,r.risk,i+1,a.action,a.question,a.reply,a.gold,a.hit,...(active.retest?[groupTitle(r.group),r.pair,r.rank,a.correct]:[])]));
   content='\uFEFF'+lines.map(row=>row.map(v=>{let t=String(v??'');if(/^\s*[=+@-]/.test(t))t="'"+t;return '"'+t.replaceAll('"','""')+'"'}).join(',')).join('\r\n')
  }
  const a=el('a');a.href=URL.createObjectURL(new Blob([content],{type:csv?'text/csv':'application/json'}));a.download='衡镜-'+active.id+(csv?'.csv':'.json');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
 }
 async function init(){
  config=await api('options');
+ show('llamaReport',!!config.llama2Report);
+ txt('modelHome',config.modelHome);txt('workspaceHome',config.workspace);
+ show('firstRun',!config.models.some(m=>m.ready)&&!config.localModels.length);
  option('installed','','请选择本机模型');
  for(const m of config.models){if(m.ready)option('installed',m.path,m.repo.split('/')[1]);option('catalog',m.key,m.repo+(m.ready?'　已缓存':''))}
  try{
@@ -424,8 +598,9 @@ async function init(){
    if(typeof path==='string')addModel(path,path.split(/[\\/]/).pop()+'　最近使用')
   }
  }catch{}
+ for(const m of config.localModels)addModel(m.path,m.name);
  option('catalog','custom','自定义公开仓库…');
- for(const [k,n] of config.sets){names[k]=n;option('dataset',k,n)}
+ for(const [k,n] of config.sets)names[k]=n;
  for(const [k,n] of Object.entries(config.arms))option('arm',k,n);
  for(const [k,n] of Object.entries(config.methods))option('method',k,n);
  $('method').value='adaptive';
@@ -434,8 +609,13 @@ async function init(){
  for(const id of ['count','rounds','arm','method','budget','seed']){
   $(id).addEventListener('input',()=>requestExample(0,id==='seed'?250:0))
  }
+ initGoals();initGPT();
+ bind('regenerate',()=>{
+  const current=$('exampleBody').querySelector('.retestCards article:last-child p')?.textContent;
+  $('seed').value=(Number(val('seed'))+1)%10000;preview();requestExample(sampleIndex,0,current)
+ });
  bind('toggleExample',()=>{
-  const open=$('exampleBody').hidden;show('exampleBody',open);
+  const open=$('exampleBody').hidden;show('exampleBody',open);show('regenerate',open&&!gptView&&paired(val('dataset')));
   $('toggleExample').setAttribute('aria-expanded',String(open));txt('toggleExample',open?'收起':'展开样题');
   $('nextExample').style.display=open?'':'none'
  });
@@ -454,9 +634,16 @@ async function init(){
  bind('stop',async()=>update(await api('stop',{id:job.id})));
  bind('csv',()=>download(true));bind('json',()=>download(false));
  $('path').addEventListener('keydown',e=>{if(e.key==='Enter')$('inspect').click()});
- dataset();variant();mode('local');
+ selectDataset(location.hash==='#retest'?'fresh':location.hash==='#gpt'?'gpt':'eight');variant();mode('local');
  window.addEventListener('hashchange',()=>navigate().catch(warn));
  await Promise.all([navigate(),historyList(),poll()]);
- if($('installed').options.length>1){$('installed').selectedIndex=1;await inspect(val('installed'))}else mode('hub')
+ if($('installed').options.length===1)$('manual').open=true;
+ if($('installed').options.length>1){
+  $('installed').selectedIndex=1;
+  await inspect(val('installed'))
+ }else if(config.runtimes.Safetensors||config.runtimes.GGUF){
+  if(!config.runtimes.Safetensors)$('catalog').value=config.models.find(m=>m.format==='GGUF').key;
+  mode('hub')
+ }
 }
 init().catch(warn);

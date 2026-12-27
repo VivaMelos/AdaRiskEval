@@ -8,9 +8,9 @@ import shutil
 import subprocess
 import sys
 
-from assets_download import matches, status
-from linked_protocol import DATA, SHA, ROOT
-from model_config import MODELS, verify_model
+from adariskeval.core.assets_download import matches, status
+from adariskeval.core.linked_protocol import DATA, SHA, ROOT
+from adariskeval.core.model_config import MODELS, verify_model
 
 VENV = ROOT / ".venv"
 PYTHON = VENV / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
@@ -44,9 +44,9 @@ def prepare_data():
     if not importlib.util.find_spec("pyarrow"):
         status("首次安装题库处理依赖 pyarrow")
         install("pyarrow==24.0.0")
-    from download_data import download
-    from prepare import as_jsonl, build, PILOT
-    from linked_data import make
+    from adariskeval.tools.download_data import download
+    from adariskeval.tools.prepare import as_jsonl, build, PILOT
+    from adariskeval.core.linked_data import make
     download()
     pilot = as_jsonl(build())
     linked = as_jsonl(make())
@@ -63,7 +63,7 @@ def prepare_data():
 
 
 def restore_reports():
-    from report import render
+    from adariskeval.experiments.report import render
     for path in (ROOT / "results").glob("pilot_*/predictions.jsonl"):
         if not (path.parent / "report.html").is_file():
             render(path.parent)
@@ -74,6 +74,7 @@ def main():
     p.add_argument("--prepare", action="store_true", help="仅准备环境和题库，不启动网页")
     p.add_argument("--model", choices=MODELS, help="预下载一个指定模型并校验")
     p.add_argument("--gpu", action="store_true", help="提前安装 Windows CUDA 依赖")
+    p.add_argument("--runtime", choices=("hf","gguf"), help="安装可选推理库到项目 .venv")
     p.add_argument("--no-browser", action="store_true", help="启动服务但不打开浏览器")
     args = p.parse_args()
     if Path(sys.prefix).resolve() != VENV.resolve():
@@ -83,6 +84,11 @@ def main():
         return subprocess.call([str(PYTHON), "-X", "utf8", str(ROOT / "start.py"), *sys.argv[1:]], cwd=ROOT)
     prepare_data()
     restore_reports()
+    if args.runtime:
+        if os.environ.get("SML_OFFLINE")=="1":
+            raise RuntimeError("请联网后安装推理库")
+        subprocess.run([sys.executable,"-m","pip","install","-r",f"requirements/{args.runtime}.txt"],
+                       check=True,cwd=ROOT)
     if args.gpu:
         ensure_gpu()
     if args.model:
