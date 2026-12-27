@@ -184,17 +184,26 @@ button.link{padding:0;min-height:28px;border:0;background:transparent;font-size:
 #guide .guidePaths a{padding:16px;gap:12px}
 @media(max-width:1020px){#guide .guidePaths{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:740px){#guide .guidePaths,.retestCards,.deltaGrid{grid-template-columns:1fr}.deltaGrid strong{font-size:17px}#guide .guidePaths a{padding:10px 14px}.sampleTop:has(#regenerate:not([hidden]))>div:first-child{flex-basis:100%}}
-#gptPanel{padding:18px;margin-top:16px;background:#f7f6fc;border:1px solid #e2dfef;border-radius:12px;line-height:1.65}
-#gptPanel p,#gptStatus,.gptAuth{font-size:13px;color:#605e75;overflow-wrap:anywhere}
-#gptPanel .gptTop{color:#342456;flex-wrap:wrap}
-#gptPanel .link{color:#584287;font-size:13px}
+#openGpt{min-height:33px;padding:4px 11px;font-size:13px;color:#543883;background:#f7f5ff;border-color:#dcd2ee}
+#openGpt:hover{background:#eee8fb;border-color:#9278c7}
+#gptGenerator{width:min(610px,94vw);max-height:90dvh;margin:auto;overscroll-behavior:contain;background:white;color:var(--text);box-shadow:0 18px 64px #142a2933}
+#gptGenerator::backdrop{background:#122e2a66}
+body:has(#gptGenerator[open]){overflow:hidden}
+#gptGenerator .gptTop{font-size:17px}
+#gptGenerator #gptError{color:#9f3d20}
+#gptPanel{margin-top:16px}
+.gptBox{padding:18px;background:#f7f6fc;border:1px solid #e2dfef;border-radius:12px;line-height:1.65}
+.gptBox p,#gptStatus,.gptAuth{font-size:13px;color:#605e75;overflow-wrap:anywhere}
+.gptBox .gptTop{color:#342456;flex-wrap:wrap}
+.gptBox .link{color:#584287;font-size:13px}
 .gptAuth{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0}
 #gptAuth.connected{color:#07684b;font-weight:600}
 #gptAuth.connected:before{content:"●";font-size:10px;margin-right:6px}
 #gptLogin,#gptCreate{background:#553e87;color:white;border-color:transparent;min-height:40px;padding:0 16px}
 #gptLogin:hover:enabled,#gptCreate:hover:enabled{background:#452c77}
-#gptPanel label{margin-top:12px}
+.gptBox label{margin-top:12px}
 .gptCost{margin:12px 0}
+#gptGenerator .gptFootnote{margin:12px 0 0}
 .gptPlan{margin-top:12px;line-height:1.7;color:#44346a}
 .gptPlan p{margin:3px 0 0}
 #gptReuse,#gptPlan.error{color:#944019}
@@ -210,15 +219,18 @@ button.link{padding:0;min-height:28px;border:0;background:transparent;font-size:
 #gptRetention.draft,#gptDiscard{color:#964018}
 #gptActions{margin-top:10px}
 #gptSave{background:#047055;color:white;border:0;padding:10px 15px}
-#gptPanel .row{flex-wrap:wrap}
+.gptBox .row{flex-wrap:wrap}
 .gptExplanation{border-left:3px solid #8975af;padding-left:10px;margin:10px 0}
 
-@media(max-width:540px){#gptPanel{padding:12px}#gptSaved .flex{flex-wrap:wrap;gap:0}#gptPanel .pair{grid-template-columns:1fr;gap:0}}
+@media(max-width:540px){.gptBox{padding:12px}#gptSaved .flex{flex-wrap:wrap;gap:0}.gptBox .pair{grid-template-columns:1fr;gap:0}}
 
 .goalStep{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:650;color:var(--text)}
 .goalStep span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e1f2eb;color:var(--green);font-size:13px}
 #goalLabel{margin:19px 0 10px}
-#goals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+#goals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 22px}
+.goalSection{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 9px}
+.goalHeading{grid-column:1/-1;display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:#42665d}
+.goalHeading:after{content:'';height:1px;background:var(--edge);flex:1}
 #goals button{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:2px;align-content:center;justify-items:start;min-height:70px;padding:10px 12px;text-align:left;white-space:normal;border-color:var(--edge);line-height:1.5}
 #goals button:hover{border-color:#67a894}
 #goals small{font-size:12px;font-weight:400;color:#607570}
@@ -228,8 +240,8 @@ button.link{padding:0;min-height:28px;border:0;background:transparent;font-size:
 #bankChoice .bank{margin:21px 0 10px;flex-wrap:wrap;gap:6px}
 #matchCount{color:var(--muted);font-size:13px}
 #dataset:disabled{background:#f6f9f8;appearance:none;color:#294c43;opacity:1;cursor:default;padding-right:12px;border-color:var(--edge)}
-@media(max-width:1080px){#goals{grid-template-columns:repeat(2,minmax(0,1fr))}#goals button{min-height:62px;padding:8px 12px}}
-@media(max-width:430px){#goals{gap:7px}#goals button{padding:9px 8px}#goals [aria-pressed=true]:after{right:8px;top:12px}#goals small{font-size:11px}#matchCount{font-size:12px}}
+@media(max-width:1080px){#goals{grid-template-columns:minmax(0,1fr);gap:12px}#goals button{min-height:62px;padding:8px 12px}}
+@media(max-width:430px){.goalSection{column-gap:7px}#goals button{padding:9px 8px}#goals [aria-pressed=true]:after{right:8px;top:12px}#goals small{font-size:11px}#matchCount{font-size:12px}}
 
 .firstRun{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:18px 24px;background:#e5f6eb;border:1px solid #badfc9;border-radius:14px;margin-bottom:18px;color:#105543}
 .firstRun a{background:#086749;color:#fff;padding:10px 16px;font-weight:600;border-radius:9px;white-space:nowrap}

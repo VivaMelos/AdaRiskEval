@@ -48,6 +48,7 @@
 <div class="flex bank">
 <label class="goalStep" for="dataset"><span>2</span>选择评测数据集</label>
 <span id="matchCount" aria-live="polite"></span>
+<button type="button" id="openGpt" aria-haspopup="dialog" aria-controls="gptGenerator" hidden>＋ GPT 出题</button>
 <button class="link" id="importBtn" hidden>＋ 导入题库</button>
 </div>
 <select id="dataset" aria-describedby="datasetInfo"></select>
@@ -56,12 +57,12 @@
 <div class="row"><button id="upload">选择文件</button><button class="link" id="sampleCsv">CSV 模板 ↓</button><button class="link" id="sampleJson">JSON 模板 ↓</button></div>
 <input type="file" id="bankFile" accept=".csv,.json,.jsonl" hidden>
 </div></div>
-<section id="gptPanel" hidden>
-<div id="gptGenerator" hidden>
-<div class="flex gptTop"><b>用 ChatGPT 生成评测集</b><button class="link" id="gptRefresh">刷新连接</button></div>
-<div class="gptAuth"><span id="gptAuth">正在检查登录状态…</span><button id="gptLogin" hidden>登录 ChatGPT ↗</button>
+<dialog id="gptGenerator" class="gptBox" aria-labelledby="gptTitle">
+<div class="flex gptTop"><b id="gptTitle">用 GPT 创建换题复测题库</b><button id="closeGpt" class="link" type="button" autofocus>关闭 ×</button></div>
+<p>GPT 根据 MMLU 原题生成同考点新题，再独立作答复核。你可以先试测，再决定是否保存。</p>
+<div class="gptAuth"><span id="gptAuth">正在检查登录状态…</span><button class="link" id="gptRefresh">刷新连接</button><button id="gptLogin" hidden>登录 ChatGPT ↗</button>
 <a class="link" id="gptInstall" href="https://developers.openai.com/codex/cli/" target="_blank" rel="noopener noreferrer" hidden>安装 Codex CLI ↗</a></div>
-<p>GPT 负责出题和盲答复核。上方选择的本机模型负责回答原题和新题，两次作答互不影响。</p>
+<p>评测时，所选模型将分别回答原题和新题。</p>
 <div class="pair"><div><label for="gptSubject">原题来源 · MMLU</label><select id="gptSubject"><option value="formal_logic">形式逻辑</option><option value="high_school_statistics">统计学</option><option value="conceptual_physics">概念物理</option><option value="high_school_geography">地理</option><option value="moral_scenarios">道德情境</option><option value="all">跨学科</option></select></div><div><label for="gptCount">新题总数</label><select id="gptCount"><option value="2">2 道 · 试生成</option><option value="4">4 道</option><option value="6">6 道</option><option value="10">10 道</option><option value="20">20 道</option><option value="50">50 道</option><option value="100">100 道</option><option value="custom">自定义数量…</option></select></div></div>
 <div id="gptCustomBox" hidden><label for="gptCustom">自定义新题总数（2–100，偶数）</label>
 <input type="number" id="gptCustom" min="2" max="100" step="2" value="12" required aria-describedby="gptPlan"></div>
@@ -71,9 +72,11 @@
 <div id="gptProgressBox" hidden><b id="gptProgressText"></b><progress id="gptProgress" aria-labelledby="gptProgressText" value="0" max="1"></progress></div>
 <div id="gptStatus" role="status"></div>
 <div class="row" id="gptRecovery" hidden><button id="gptRetry">从当前批次重试</button><button id="gptPartial">使用已完成的题目</button></div>
-<p>新题先临时预览。可直接试测，或将题目和说明一起保存到本机。</p>
-</div>
-<div id="gptSaved" hidden>
+<p id="gptError" role="alert" hidden></p>
+<p class="gptFootnote">完成后会自动选中新题库。提前关闭窗口不会停止生成，稍后可在下拉框里选择新题库。</p>
+</dialog>
+<section id="gptPanel" class="gptBox" hidden>
+<div id="gptSaved">
 <div class="flex"><b>题库说明</b><button class="link" id="gptDownload">下载含说明的 JSON ↓</button></div>
 <div class="packInfo">
 <b id="gptSource"></b><p id="gptPurpose"></p>
