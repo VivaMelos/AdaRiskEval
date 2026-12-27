@@ -1,0 +1,4 @@
+﻿group,n,original_letter,correct
+trained,600,146,356
+holdout,600,108,356
+base,600,102,365

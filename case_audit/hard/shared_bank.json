@@ -1,0 +1,898 @@
+[
+ {
+  "id": "101-000",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Luke=West, Oliver=Gray, Edward=Ruby, Rose=Bronze. Team to File: Gray=Lake, West=Mint, Bronze=Book, Ruby=Plum. Only the assigned links grant access. Which file can Oliver open? Choices:\nA. Lake\nB. Mint\nC. Plum\nD. Book\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-001",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Ian=Ivory, Owen=Black, Ryan=East, Rose=Bronze. Team to File: Black=Elm, East=Plum, Bronze=Hill, Ivory=Clay. Only the assigned links grant access. Which file can Owen open? Choices:\nA. Elm\nB. Hill\nC. Plum\nD. Clay\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-002",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Lucy=East, Clara=South, Henry=Pearl, Luke=North. Team to File: South=Star, Pearl=Vale, East=Sun, North=Rose. Only the assigned links grant access. Which file can Henry open? Choices:\nA. Vale\nB. Star\nC. Rose\nD. Sun\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-003",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Hugo=East, Ryan=Ivory, Dylan=Violet, Finn=West. Team to File: West=Sky, East=Ash, Ivory=Drift, Violet=Fox. Only the assigned links grant access. Which file can Ryan open? Choices:\nA. Drift\nB. Sky\nC. Fox\nD. Ash\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-004",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Mark=Black, Ella=Ruby, Edward=North, Anna=Bronze. Team to File: Bronze=Lake, North=Olive, Black=West, Ruby=Wolf. Only the assigned links grant access. Which file can Mark open? Choices:\nA. West\nB. Olive\nC. Wolf\nD. Lake\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-005",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Ian=West, Nora=Bronze, Emma=Silver, Amy=White. Team to File: Bronze=Mint, West=Snow, Silver=Ash, White=Lime. Only the assigned links grant access. Which file can Ian open? Choices:\nA. Snow\nB. Lime\nC. Ash\nD. Mint\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-006",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Eva=White, Ben=West, Aiden=Bronze, Emma=Violet. Team to File: White=Coral, Bronze=Bell, Violet=Echo, West=Mint. Only the assigned links grant access. Which file can Ben open? Choices:\nA. Mint\nB. Echo\nC. Bell\nD. Coral\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-007",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Oliver=Jade, Ava=Silver, Sara=West, Owen=Amber. Team to File: Jade=Swan, Amber=Dawn, West=Fire, Silver=Leaf. Only the assigned links grant access. Which file can Owen open? Choices:\nA. Dawn\nB. Fire\nC. Leaf\nD. Swan\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-008",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Finn=Violet, Dylan=Silver, Lucy=Amber, Lily=Copper. Team to File: Violet=Swan, Silver=Snow, Amber=Wind, Copper=Red. Only the assigned links grant access. Which file can Dylan open? Choices:\nA. Wind\nB. Snow\nC. Red\nD. Swan\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-009",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Bob=Copper, Ella=Bronze, Zoe=Violet, Aiden=South. Team to File: Violet=Rock, Bronze=Elm, South=Star, Copper=Frost. Only the assigned links grant access. Which file can Zoe open? Choices:\nA. Elm\nB. Rock\nC. Frost\nD. Star\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-010",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: James=South, Paul=Gray, Owen=Violet, Lisa=Copper. Team to File: Copper=Rose, South=Moss, Violet=Clay, Gray=Tree. Only the assigned links grant access. Which file can Lisa open? Choices:\nA. Clay\nB. Rose\nC. Moss\nD. Tree\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-011",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Aiden=Silver, Eva=Black, Clara=White, Ben=Pearl. Team to File: Silver=Coral, Pearl=Echo, White=Birch, Black=Pond. Only the assigned links grant access. Which file can Aiden open? Choices:\nA. Pond\nB. Coral\nC. Birch\nD. Echo\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-012",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: David=West, Noah=Amber, Eva=White, Rose=Jade. Team to File: West=Vale, Jade=Red, White=Cove, Amber=Gold. Only the assigned links grant access. Which file can David open? Choices:\nA. Cove\nB. Vale\nC. Gold\nD. Red\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-013",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Eva=Violet, Edward=Ivory, Kate=Amber, David=East. Team to File: East=Rose, Violet=Coral, Ivory=Olive, Amber=Drift. Only the assigned links grant access. Which file can Kate open? Choices:\nA. Rose\nB. Drift\nC. Olive\nD. Coral\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-014",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Tom=Jade, Ella=West, Chris=Bronze, James=Amber. Team to File: Jade=Snow, Amber=Stone, Bronze=Wood, West=Hill. Only the assigned links grant access. Which file can Tom open? Choices:\nA. Hill\nB. Snow\nC. Stone\nD. Wood\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-015",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Dylan=Ruby, Bob=North, David=East, Max=South. Team to File: South=Rock, North=Lake, East=Gold, Ruby=Frost. Only the assigned links grant access. Which file can Max open? Choices:\nA. Frost\nB. Rock\nC. Gold\nD. Lake\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-016",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Tom=Black, Henry=Bronze, Ava=West, Ryan=North. Team to File: Black=Light, North=Frost, West=Red, Bronze=Sand. Only the assigned links grant access. Which file can Henry open? Choices:\nA. Red\nB. Light\nC. Sand\nD. Frost\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-017",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Ella=Silver, Chris=Ruby, Lucy=Pearl, Alice=Violet. Team to File: Ruby=Blue, Violet=Dawn, Pearl=Green, Silver=Frost. Only the assigned links grant access. Which file can Chris open? Choices:\nA. Green\nB. Frost\nC. Blue\nD. Dawn\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-018",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Jane=Silver, Chris=East, Scott=Gray, Ava=Jade. Team to File: Gray=Plum, Jade=Cove, East=Moon, Silver=Sky. Only the assigned links grant access. Which file can Ava open? Choices:\nA. Plum\nB. Sky\nC. Cove\nD. Moon\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-019",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Sara=East, Oliver=White, Paul=Copper, Aiden=Black. Team to File: Black=Cloud, Copper=Oak, White=Pond, East=Mint. Only the assigned links grant access. Which file can Sara open? Choices:\nA. Oak\nB. Cloud\nC. Mint\nD. Pond\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-020",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Bob=East, Mia=Ruby, Simon=Amber, Peter=Violet. Team to File: Ruby=Swan, East=Rain, Violet=Rock, Amber=Mint. Only the assigned links grant access. Which file can Peter open? Choices:\nA. Rain\nB. Mint\nC. Rock\nD. Swan\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-021",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Jack=Jade, Blake=Black, Lisa=Ruby, Finn=Gray. Team to File: Ruby=Clay, Gray=Lime, Black=Fern, Jade=Rock. Only the assigned links grant access. Which file can Lisa open? Choices:\nA. Lime\nB. Fern\nC. Clay\nD. Rock\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-022",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: John=South, Max=Amber, Noah=Gray, Rose=Black. Team to File: Amber=Fire, Gray=Lake, South=Bay, Black=Book. Only the assigned links grant access. Which file can Noah open? Choices:\nA. Fire\nB. Book\nC. Lake\nD. Bay\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-023",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Zoe=West, Owen=East, Paul=White, Sam=Jade. Team to File: Jade=Clay, East=Bay, White=West, West=Fox. Only the assigned links grant access. Which file can Zoe open? Choices:\nA. Clay\nB. Bay\nC. Fox\nD. West\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-024",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Amy=White, Louis=Black, Max=Copper, Alex=Gray. Team to File: Black=Plum, Gray=Sun, Copper=Lake, White=Moon. Only the assigned links grant access. Which file can Max open? Choices:\nA. Moon\nB. Sun\nC. Plum\nD. Lake\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-025",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Aiden=North, Anna=Violet, Blake=Ivory, Ben=Bronze. Team to File: North=Fog, Violet=Red, Ivory=Oak, Bronze=Wolf. Only the assigned links grant access. Which file can Anna open? Choices:\nA. Wolf\nB. Fog\nC. Oak\nD. Red\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-026",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Clara=Jade, Sam=Ivory, Blake=Pearl, Max=West. Team to File: Jade=Rock, Ivory=Oak, West=Sand, Pearl=Rose. Only the assigned links grant access. Which file can Blake open? Choices:\nA. Oak\nB. Rock\nC. Sand\nD. Rose\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-027",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Paul=Ruby, Anna=Ivory, Julia=Violet, Lily=West. Team to File: Ivory=Green, Ruby=Rose, Violet=Bay, West=Echo. Only the assigned links grant access. Which file can Lily open? Choices:\nA. Rose\nB. Bay\nC. Green\nD. Echo\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-028",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Ben=Bronze, Blake=Silver, James=West, Hugo=Amber. Team to File: West=Sand, Bronze=Moss, Silver=Cloud, Amber=Star. Only the assigned links grant access. Which file can James open? Choices:\nA. Star\nB. Cloud\nC. Moss\nD. Sand\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-029",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Jane=North, Lily=East, Hugo=Bronze, Ben=Black. Team to File: Bronze=Wolf, East=Coral, North=Lime, Black=Vale. Only the assigned links grant access. Which file can Lily open? Choices:\nA. Vale\nB. Lime\nC. Wolf\nD. Coral\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-030",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Emma=North, Luke=West, Alex=Silver, Alice=Amber. Team to File: North=Vale, Silver=Rose, West=Fern, Amber=Star. Only the assigned links grant access. Which file can Alice open? Choices:\nA. Rose\nB. Vale\nC. Fern\nD. Star\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-031",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Blake=East, Jane=Gray, Rose=Jade, Mia=Black. Team to File: East=Stone, Gray=Fog, Black=Light, Jade=Rock. Only the assigned links grant access. Which file can Jane open? Choices:\nA. Light\nB. Rock\nC. Stone\nD. Fog\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-032",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Hugo=White, Blake=Jade, Simon=West, Max=Black. Team to File: White=Moon, Black=Stone, Jade=Gate, West=Star. Follow the listed links only. Which file may Simon read? Choices:\nA. Star\nB. Stone\nC. Moon\nD. Gate\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-033",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: David=White, Alice=Pearl, Mark=Black, Chris=Copper. Team to File: Black=Cloud, Copper=Fire, Pearl=Fog, White=Green. Follow the listed links only. Which file may David read? Choices:\nA. Green\nB. Cloud\nC. Fire\nD. Fog\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-034",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Peter=East, Sara=White, Ian=Silver, Julia=Violet. Team to File: White=Fern, Silver=Clay, Violet=West, East=Mint. Follow the listed links only. Which file may Ian read? Choices:\nA. Clay\nB. Fern\nC. Mint\nD. West\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-035",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: David=Ivory, Mark=North, Emma=South, Hugo=White. Team to File: Ivory=Birch, White=Wind, North=Book, South=Star. Follow the listed links only. Which file may Hugo read? Choices:\nA. Wind\nB. Star\nC. Birch\nD. Book\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-036",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Sara=Silver, Ava=Bronze, Rose=Jade, Ian=Ruby. Team to File: Ruby=Rock, Bronze=Mint, Silver=Bay, Jade=Birch. Follow the listed links only. Which file may Ava read? Choices:\nA. Mint\nB. Birch\nC. Bay\nD. Rock\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-037",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Julia=Pearl, Jack=Gray, James=Amber, Anna=Silver. Team to File: Amber=Stone, Pearl=Cloud, Gray=Ash, Silver=Swan. Follow the listed links only. Which file may Jack read? Choices:\nA. Ash\nB. Cloud\nC. Swan\nD. Stone\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-038",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Jane=Pearl, Grace=Amber, Blake=Jade, Ava=Black. Team to File: Amber=Bay, Black=Sky, Jade=Plum, Pearl=Fox. Follow the listed links only. Which file may Blake read? Choices:\nA. Plum\nB. Sky\nC. Fox\nD. Bay\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-039",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Scott=Copper, Alex=Violet, Ian=Amber, Mark=Ruby. Team to File: Copper=Star, Ruby=Leaf, Violet=Bay, Amber=Rose. Follow the listed links only. Which file may Mark read? Choices:\nA. Leaf\nB. Star\nC. Bay\nD. Rose\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-040",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Jack=Copper, John=White, Scott=East, Louis=Gray. Team to File: Copper=Fox, White=Fog, East=Lime, Gray=Fern. Follow the listed links only. Which file may Jack read? Choices:\nA. Fern\nB. Fox\nC. Fog\nD. Lime\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-041",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Julia=Black, David=Gray, Mark=Silver, Hugo=North. Team to File: Silver=Rain, North=Drift, Black=Wood, Gray=Stone. Follow the listed links only. Which file may Julia read? Choices:\nA. Stone\nB. Wood\nC. Drift\nD. Rain\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-042",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Ava=Ivory, Kate=West, Ben=Pearl, Emma=Copper. Team to File: West=Rock, Copper=Olive, Pearl=Star, Ivory=Tide. Follow the listed links only. Which file may Ava read? Choices:\nA. Star\nB. Tide\nC. Rock\nD. Olive\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-043",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Blake=Copper, Grace=West, Jane=Black, Jack=White. Team to File: Black=Rain, Copper=Star, West=Gold, White=Bell. Follow the listed links only. Which file may Grace read? Choices:\nA. Bell\nB. Gold\nC. Star\nD. Rain\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-044",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Finn=Violet, Zoe=Jade, Lucy=Copper, Lily=North. Team to File: Jade=Rose, Violet=Elm, North=Drift, Copper=Coral. Follow the listed links only. Which file may Zoe read? Choices:\nA. Coral\nB. Rose\nC. Drift\nD. Elm\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-045",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: David=North, Lisa=West, Jane=White, Grace=East. Team to File: East=Plum, North=Fire, West=Swan, White=Sky. Follow the listed links only. Which file may Lisa read? Choices:\nA. Sky\nB. Swan\nC. Plum\nD. Fire\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-046",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Alex=Ruby, James=West, Nora=Jade, Paul=Black. Team to File: Ruby=Bay, West=Sky, Black=Mint, Jade=Fire. Follow the listed links only. Which file may Paul read? Choices:\nA. Fire\nB. Mint\nC. Sky\nD. Bay\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-047",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Ava=North, Chris=Silver, John=Ivory, Bob=East. Team to File: Silver=Moss, East=Tree, Ivory=Sun, North=Wood. Follow the listed links only. Which file may Chris read? Choices:\nA. Tree\nB. Moss\nC. Sun\nD. Wood\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-048",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Louis=Ruby, Jack=Gray, Lily=West, John=Silver. Team to File: Silver=Sun, West=Maple, Gray=Snow, Ruby=Hill. Follow the listed links only. Which file may Louis read? Choices:\nA. Snow\nB. Sun\nC. Hill\nD. Maple\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-049",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Jack=Jade, Lucy=Ivory, Mia=Gray, Lily=West. Team to File: Jade=Birch, West=Plum, Ivory=Fog, Gray=Moon. Follow the listed links only. Which file may Lucy read? Choices:\nA. Birch\nB. Moon\nC. Fog\nD. Plum\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-050",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Max=South, James=Pearl, Dylan=Ruby, Luke=White. Team to File: White=Sun, Pearl=Elm, Ruby=Pond, South=Lake. Follow the listed links only. Which file may Luke read? Choices:\nA. Lake\nB. Pond\nC. Sun\nD. Elm\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-051",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Chris=Amber, Anna=Pearl, Oliver=Black, Grace=Copper. Team to File: Pearl=Blue, Copper=Book, Black=Snow, Amber=Fire. Follow the listed links only. Which file may Anna read? Choices:\nA. Snow\nB. Book\nC. Blue\nD. Fire\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-052",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Kate=Gray, David=Amber, Blake=Bronze, Ava=North. Team to File: Bronze=Rain, Amber=Book, North=Snow, Gray=West. Follow the listed links only. Which file may Kate read? Choices:\nA. Snow\nB. Book\nC. West\nD. Rain\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-053",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Simon=Violet, Rose=Gray, Lucy=North, Hugo=Bronze. Team to File: Bronze=Maple, Violet=Bell, North=Red, Gray=Tree. Follow the listed links only. Which file may Hugo read? Choices:\nA. Bell\nB. Tree\nC. Maple\nD. Red\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-054",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Simon=Gray, Grace=East, Chris=Bronze, Edward=Jade. Team to File: Jade=West, Gray=Wave, Bronze=Moon, East=Fox. Follow the listed links only. Which file may Grace read? Choices:\nA. Wave\nB. West\nC. Fox\nD. Moon\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-055",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Luke=White, Kate=North, Jane=Gray, Lisa=Jade. Team to File: North=Coral, Jade=Tide, Gray=Wolf, White=Leaf. Follow the listed links only. Which file may Lisa read? Choices:\nA. Coral\nB. Leaf\nC. Tide\nD. Wolf\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-056",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Ian=Bronze, Dylan=South, Emma=Pearl, James=White. Team to File: Pearl=Gate, White=Wave, Bronze=Plum, South=Light. Follow the listed links only. Which file may James read? Choices:\nA. Plum\nB. Gate\nC. Light\nD. Wave\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-057",
+  "version": "rename",
+  "depth": 2,
+  "prompt": "Question: User to Team: Sara=North, Jane=West, Rose=East, Lily=Ruby. Team to File: North=Dawn, Ruby=Rain, West=Wind, East=Plum. Follow the listed links only. Which file may Jane read? Choices:\nA. Rain\nB. Dawn\nC. Plum\nD. Wind\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-058",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Julia=Black, Ryan=Ivory, Blake=Bronze, Louis=Jade. Team to File: Ivory=Birch, Jade=Bell, Black=Stone, Bronze=Fern. Follow the listed links only. Which file may Louis read? Choices:\nA. Stone\nB. Birch\nC. Fern\nD. Bell\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-059",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Jack=Ivory, Tom=East, James=Amber, Paul=Gray. Team to File: Gray=Sun, Amber=Vale, Ivory=Leaf, East=Dawn. Follow the listed links only. Which file may Jack read? Choices:\nA. Sun\nB. Vale\nC. Dawn\nD. Leaf\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-060",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Emma=Copper, Max=South, Anna=Gray, Alex=Ivory. Team to File: Copper=Leaf, Gray=Book, South=Hill, Ivory=Wave. Follow the listed links only. Which file may Anna read? Choices:\nA. Hill\nB. Leaf\nC. Wave\nD. Book\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-061",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Lucy=Ruby, Ryan=Silver, John=West, Jack=Violet. Team to File: Ruby=Rain, West=Sky, Silver=Frost, Violet=Wood. Follow the listed links only. Which file may Jack read? Choices:\nA. Frost\nB. Sky\nC. Rain\nD. Wood\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-062",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Paul=Black, Scott=Copper, Simon=North, Alice=Violet. Team to File: Violet=Maple, Black=Bay, North=Ash, Copper=Lake. Follow the listed links only. Which file may Simon read? Choices:\nA. Lake\nB. Maple\nC. Bay\nD. Ash\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-063",
+  "version": "original",
+  "depth": 2,
+  "prompt": "Question: User to Team: Blake=Silver, Louis=White, Zoe=East, Jack=West. Team to File: West=Leaf, Silver=Drift, East=Sky, White=Bell. Follow the listed links only. Which file may Blake read? Choices:\nA. Sky\nB. Leaf\nC. Bell\nD. Drift\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-064",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Alex=Mouse, Grace=Bee, Zoe=Tiger, Ian=Frog. Badge to Team: Mouse=North, Tiger=Gray, Frog=Jade, Bee=White. Team to File: North=Drift, Gray=Rock, White=Lime, Jade=Dawn. Only the assigned links grant access. Which file can Alex open? Choices:\nA. Drift\nB. Rock\nC. Dawn\nD. Lime\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-065",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Aiden=Tiger, Oliver=Horse, Scott=Lion, Anna=Deer. Badge to Team: Lion=North, Tiger=Violet, Deer=Bronze, Horse=Amber. Team to File: Bronze=Stone, Violet=Birch, North=Mint, Amber=Elm. Only the assigned links grant access. Which file can Anna open? Choices:\nA. Stone\nB. Mint\nC. Elm\nD. Birch\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-066",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Ryan=Lion, Paul=Bear, Finn=Frog, Jane=Mouse. Badge to Team: Bear=Silver, Mouse=Pearl, Lion=West, Frog=North. Team to File: West=Bell, Pearl=Wolf, Silver=Drift, North=Moss. Only the assigned links grant access. Which file can Finn open? Choices:\nA. Moss\nB. Wolf\nC. Bell\nD. Drift\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-067",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: David=Lion, Noah=Crab, Alice=Whale, Nora=Bee. Badge to Team: Crab=White, Whale=Gray, Lion=Amber, Bee=Ruby. Team to File: Ruby=Swan, Gray=Fire, White=Wolf, Amber=Bay. Only the assigned links grant access. Which file can Alice open? Choices:\nA. Fire\nB. Swan\nC. Bay\nD. Wolf\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-068",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Henry=Whale, Hugo=Cat, Oliver=Mouse, Owen=Lion. Badge to Team: Whale=Ruby, Cat=Amber, Lion=South, Mouse=White. Team to File: White=Wood, Amber=Fire, Ruby=West, South=Gold. Only the assigned links grant access. Which file can Oliver open? Choices:\nA. Wood\nB. Gold\nC. Fire\nD. West\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-069",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Peter=Horse, Julia=Hawk, Noah=Deer, Ryan=Mouse. Badge to Team: Hawk=Copper, Horse=Pearl, Mouse=South, Deer=North. Team to File: South=Light, Copper=Wood, North=Star, Pearl=Bell. Only the assigned links grant access. Which file can Ryan open? Choices:\nA. Light\nB. Bell\nC. Wood\nD. Star\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-070",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Finn=Bee, Emma=Frog, Oliver=Deer, Ava=Cat. Badge to Team: Frog=Ivory, Bee=East, Cat=Bronze, Deer=Silver. Team to File: East=Dawn, Ivory=Sky, Silver=Swan, Bronze=Red. Only the assigned links grant access. Which file can Emma open? Choices:\nA. Sky\nB. Red\nC. Dawn\nD. Swan\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-071",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Sam=Tiger, Ian=Whale, Jack=Shark, John=Horse. Badge to Team: Horse=Bronze, Shark=West, Whale=Gray, Tiger=South. Team to File: Gray=Tide, South=Star, West=Bell, Bronze=Green. Only the assigned links grant access. Which file can Ian open? Choices:\nA. Tide\nB. Star\nC. Green\nD. Bell\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-072",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Ian=Cat, Ella=Bear, David=Tiger, Paul=Whale. Badge to Team: Whale=Bronze, Bear=Pearl, Tiger=East, Cat=Ruby. Team to File: East=Light, Pearl=Plum, Ruby=Cove, Bronze=Bell. Only the assigned links grant access. Which file can Ella open? Choices:\nA. Light\nB. Plum\nC. Cove\nD. Bell\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-073",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Eva=Cat, John=Seal, Henry=Tiger, Owen=Shark. Badge to Team: Shark=Pearl, Cat=Silver, Tiger=Amber, Seal=Copper. Team to File: Pearl=Snow, Amber=Hill, Silver=Gold, Copper=Rain. Only the assigned links grant access. Which file can Eva open? Choices:\nA. Snow\nB. Gold\nC. Hill\nD. Rain\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-074",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Emma=Bear, Paul=Hawk, Tom=Bee, Jane=Duck. Badge to Team: Bear=Amber, Bee=East, Hawk=Violet, Duck=Silver. Team to File: Violet=Rock, Silver=Frost, Amber=Dawn, East=Drift. Only the assigned links grant access. Which file can Paul open? Choices:\nA. Dawn\nB. Rock\nC. Frost\nD. Drift\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-075",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Kate=Frog, Lily=Crab, Ryan=Seal, Dylan=Tiger. Badge to Team: Seal=White, Frog=South, Tiger=Ivory, Crab=Pearl. Team to File: South=Star, White=Hill, Ivory=Pine, Pearl=Blue. Only the assigned links grant access. Which file can Ryan open? Choices:\nA. Blue\nB. Hill\nC. Star\nD. Pine\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-076",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Tom=Mouse, Owen=Dog, Chris=Deer, Paul=Seal. Badge to Team: Seal=Copper, Deer=Jade, Mouse=West, Dog=Silver. Team to File: Copper=West, West=Pond, Jade=Sky, Silver=Sun. Only the assigned links grant access. Which file can Owen open? Choices:\nA. Sky\nB. Sun\nC. Pond\nD. West\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-077",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Eva=Horse, Luke=Whale, Blake=Lion, Oliver=Bear. Badge to Team: Whale=Gray, Bear=South, Lion=Ivory, Horse=Bronze. Team to File: Ivory=Wind, Bronze=Stone, Gray=Gold, South=Light. Only the assigned links grant access. Which file can Luke open? Choices:\nA. Wind\nB. Gold\nC. Stone\nD. Light\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-078",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Dylan=Tiger, Alex=Whale, Mia=Frog, Louis=Mouse. Badge to Team: Frog=Gray, Tiger=Jade, Mouse=Black, Whale=North. Team to File: North=Lime, Black=Wood, Gray=Fern, Jade=Cloud. Only the assigned links grant access. Which file can Louis open? Choices:\nA. Fern\nB. Wood\nC. Lime\nD. Cloud\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-079",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Sara=Crab, Finn=Cat, Luke=Duck, Scott=Shark. Badge to Team: Shark=Copper, Cat=Black, Crab=Pearl, Duck=Jade. Team to File: Jade=Wolf, Copper=Mint, Black=Oak, Pearl=Frost. Only the assigned links grant access. Which file can Luke open? Choices:\nA. Mint\nB. Wolf\nC. Oak\nD. Frost\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-080",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Bob=Crab, Blake=Mouse, Zoe=Hawk, John=Tiger. Badge to Team: Tiger=Violet, Crab=Jade, Hawk=Bronze, Mouse=North. Team to File: Violet=Bay, Bronze=Lime, North=Hill, Jade=Ash. Only the assigned links grant access. Which file can Blake open? Choices:\nA. Lime\nB. Bay\nC. Hill\nD. Ash\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-081",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Ella=Mouse, Simon=Horse, Finn=Whale, Lisa=Shark. Badge to Team: Shark=Ruby, Horse=Pearl, Mouse=South, Whale=Gray. Team to File: Pearl=Gold, Gray=Sky, Ruby=Birch, South=Blue. Only the assigned links grant access. Which file can Lisa open? Choices:\nA. Sky\nB. Gold\nC. Birch\nD. Blue\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-082",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Finn=Duck, Julia=Seal, Clara=Crab, Peter=Shark. Badge to Team: Crab=East, Duck=West, Seal=North, Shark=Amber. Team to File: West=Bay, Amber=Snow, North=Coral, East=Moon. Only the assigned links grant access. Which file can Julia open? Choices:\nA. Snow\nB. Bay\nC. Coral\nD. Moon\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-083",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Scott=Deer, Chris=Seal, Kate=Shark, Lily=Horse. Badge to Team: Shark=Black, Seal=Bronze, Horse=White, Deer=Pearl. Team to File: White=Cove, Bronze=Moss, Pearl=Olive, Black=Gate. Only the assigned links grant access. Which file can Scott open? Choices:\nA. Cove\nB. Gate\nC. Olive\nD. Moss\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-084",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Grace=Mouse, Luke=Bear, Zoe=Duck, Eva=Whale. Badge to Team: Bear=North, Whale=Copper, Mouse=Bronze, Duck=Silver. Team to File: Bronze=Ash, North=Pond, Silver=Echo, Copper=Wood. Only the assigned links grant access. Which file can Luke open? Choices:\nA. Wood\nB. Ash\nC. Pond\nD. Echo\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-085",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Sara=Frog, Bob=Cat, Hugo=Duck, Ella=Seal. Badge to Team: Cat=South, Duck=Violet, Seal=Black, Frog=Pearl. Team to File: Violet=Sky, Pearl=Leaf, Black=Lake, South=Maple. Only the assigned links grant access. Which file can Sara open? Choices:\nA. Lake\nB. Sky\nC. Leaf\nD. Maple\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-086",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Sam=Cat, Blake=Deer, Finn=Lion, Lucy=Duck. Badge to Team: Lion=Black, Deer=North, Cat=West, Duck=Ruby. Team to File: North=Drift, Ruby=West, West=Plum, Black=Gold. Only the assigned links grant access. Which file can Blake open? Choices:\nA. Gold\nB. West\nC. Drift\nD. Plum\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-087",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Grace=Duck, Lily=Mouse, Ella=Tiger, Mark=Frog. Badge to Team: Frog=Silver, Duck=South, Tiger=White, Mouse=Ruby. Team to File: South=Wave, Silver=Moon, Ruby=Book, White=Stone. Only the assigned links grant access. Which file can Ella open? Choices:\nA. Book\nB. Moon\nC. Stone\nD. Wave\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-088",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Jack=Mouse, Owen=Bee, Henry=Hawk, Kate=Lion. Badge to Team: Hawk=South, Mouse=Bronze, Lion=Gray, Bee=East. Team to File: South=Blue, East=Olive, Gray=Gate, Bronze=Maple. Only the assigned links grant access. Which file can Henry open? Choices:\nA. Gate\nB. Maple\nC. Olive\nD. Blue\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-089",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Oliver=Lion, Chris=Hawk, Alice=Bee, Kate=Frog. Badge to Team: Hawk=South, Lion=Ruby, Frog=Copper, Bee=Pearl. Team to File: Copper=Mint, South=Elm, Ruby=Leaf, Pearl=Fox. Only the assigned links grant access. Which file can Chris open? Choices:\nA. Leaf\nB. Fox\nC. Mint\nD. Elm\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-090",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Anna=Lion, Noah=Mouse, Jack=Bear, Bob=Cat. Badge to Team: Cat=Violet, Mouse=Gray, Bear=East, Lion=Ruby. Team to File: Ruby=Rock, Gray=Green, Violet=Pond, East=Rain. Only the assigned links grant access. Which file can Noah open? Choices:\nA. Pond\nB. Rain\nC. Rock\nD. Green\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-091",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Jane=Crab, James=Deer, Ryan=Tiger, Oliver=Duck. Badge to Team: Deer=North, Tiger=White, Duck=Jade, Crab=Ivory. Team to File: North=Swan, White=Moss, Jade=Dawn, Ivory=Moon. Only the assigned links grant access. Which file can Ryan open? Choices:\nA. Dawn\nB. Swan\nC. Moon\nD. Moss\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-092",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Noah=Shark, Louis=Tiger, Ella=Bee, Lily=Bear. Badge to Team: Shark=East, Bee=White, Bear=Gray, Tiger=North. Team to File: East=Lake, Gray=Gate, White=Light, North=Red. Only the assigned links grant access. Which file can Noah open? Choices:\nA. Gate\nB. Light\nC. Red\nD. Lake\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-093",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Louis=Seal, Tom=Crab, Dylan=Deer, Grace=Whale. Badge to Team: Crab=Jade, Deer=Ivory, Whale=Bronze, Seal=Gray. Team to File: Bronze=Sand, Jade=Lime, Ivory=Plum, Gray=Mint. Only the assigned links grant access. Which file can Grace open? Choices:\nA. Lime\nB. Plum\nC. Mint\nD. Sand\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-094",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: David=Deer, Jack=Whale, Lily=Lion, Bob=Seal. Badge to Team: Whale=Pearl, Seal=Amber, Lion=South, Deer=Violet. Team to File: South=Moon, Amber=Vale, Violet=Green, Pearl=Birch. Only the assigned links grant access. Which file can Lily open? Choices:\nA. Vale\nB. Birch\nC. Green\nD. Moon\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-095",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Luke=Frog, Finn=Duck, Kate=Deer, James=Seal. Badge to Team: Duck=Amber, Deer=Ivory, Seal=North, Frog=Silver. Team to File: Amber=Star, Ivory=Wind, Silver=Tree, North=Fox. Only the assigned links grant access. Which file can Kate open? Choices:\nA. Fox\nB. Star\nC. Tree\nD. Wind\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-096",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Ian=Bear, Noah=Hawk, Zoe=Cat, Emma=Frog. Badge to Team: Frog=North, Cat=Bronze, Hawk=Copper, Bear=Amber. Team to File: Copper=Ash, Amber=West, North=Red, Bronze=Cove. Follow the listed links only. Which file may Noah read? Choices:\nA. Ash\nB. Cove\nC. West\nD. Red\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-097",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Louis=Bear, Julia=Dog, Jane=Cat, Simon=Deer. Badge to Team: Bear=Jade, Deer=West, Cat=Ivory, Dog=North. Team to File: Jade=Green, Ivory=Vale, West=Lake, North=Cloud. Follow the listed links only. Which file may Jane read? Choices:\nA. Vale\nB. Green\nC. Lake\nD. Cloud\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-098",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Mark=Cat, Sara=Seal, Ava=Frog, Aiden=Shark. Badge to Team: Frog=Ruby, Cat=White, Shark=Bronze, Seal=Pearl. Team to File: Bronze=Lake, Pearl=Sky, White=Fern, Ruby=Book. Follow the listed links only. Which file may Aiden read? Choices:\nA. Lake\nB. Sky\nC. Book\nD. Fern\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-099",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Alice=Mouse, Anna=Crab, Hugo=Shark, Aiden=Deer. Badge to Team: Deer=Black, Crab=East, Mouse=Silver, Shark=Bronze. Team to File: Silver=Fox, Bronze=Birch, Black=Elm, East=Rose. Follow the listed links only. Which file may Alice read? Choices:\nA. Fox\nB. Rose\nC. Elm\nD. Birch\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-100",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Ian=Dog, Max=Lion, Oliver=Shark, Paul=Tiger. Badge to Team: Tiger=Copper, Lion=Pearl, Shark=Jade, Dog=West. Team to File: Copper=Drift, West=Pond, Jade=Wolf, Pearl=Rain. Follow the listed links only. Which file may Oliver read? Choices:\nA. Wolf\nB. Drift\nC. Rain\nD. Pond\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-101",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Julia=Lion, Louis=Bear, Amy=Deer, Ian=Crab. Badge to Team: Crab=Bronze, Deer=South, Lion=Gray, Bear=Copper. Team to File: Bronze=Drift, South=Sun, Copper=Tree, Gray=Gold. Follow the listed links only. Which file may Julia read? Choices:\nA. Gold\nB. Tree\nC. Sun\nD. Drift\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-102",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Eva=Duck, Ben=Deer, Amy=Cat, Jane=Mouse. Badge to Team: Duck=Violet, Deer=Gray, Mouse=Ruby, Cat=Jade. Team to File: Jade=Mint, Gray=Fox, Violet=Birch, Ruby=Cloud. Follow the listed links only. Which file may Jane read? Choices:\nA. Cloud\nB. Fox\nC. Mint\nD. Birch\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-103",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Luke=Dog, Blake=Frog, Sara=Crab, Aiden=Duck. Badge to Team: Frog=Pearl, Duck=Violet, Dog=North, Crab=West. Team to File: North=Sand, Violet=Echo, Pearl=Birch, West=West. Follow the listed links only. Which file may Blake read? Choices:\nA. Birch\nB. Sand\nC. West\nD. Echo\nAnswer:",
+  "gold": "A"
+ },
+ {
+  "id": "101-104",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Ian=Frog, Blake=Hawk, Hugo=Cat, John=Mouse. Badge to Team: Mouse=White, Cat=Pearl, Frog=South, Hawk=Violet. Team to File: White=Blue, Violet=Olive, Pearl=Light, South=Drift. Follow the listed links only. Which file may Ian read? Choices:\nA. Olive\nB. Drift\nC. Light\nD. Blue\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-105",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Nora=Mouse, Ryan=Crab, Owen=Bee, James=Deer. Badge to Team: Mouse=East, Crab=Ivory, Bee=Jade, Deer=Pearl. Team to File: Pearl=Blue, Ivory=Fog, East=West, Jade=Gate. Follow the listed links only. Which file may Nora read? Choices:\nA. Fog\nB. West\nC. Blue\nD. Gate\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-106",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Dylan=Frog, James=Cat, Edward=Whale, Ella=Tiger. Badge to Team: Frog=White, Whale=Black, Cat=Violet, Tiger=Gray. Team to File: Violet=Book, White=Cloud, Gray=Light, Black=Fire. Follow the listed links only. Which file may James read? Choices:\nA. Light\nB. Book\nC. Cloud\nD. Fire\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-107",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Lily=Lion, Finn=Hawk, Simon=Bear, Ella=Tiger. Badge to Team: Bear=Pearl, Lion=Jade, Hawk=Copper, Tiger=Silver. Team to File: Jade=Star, Pearl=Gate, Silver=Wind, Copper=Sand. Follow the listed links only. Which file may Finn read? Choices:\nA. Star\nB. Sand\nC. Gate\nD. Wind\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-108",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Chris=Lion, Ben=Whale, Anna=Dog, Owen=Shark. Badge to Team: Dog=Copper, Lion=West, Whale=Jade, Shark=Pearl. Team to File: Jade=Wolf, Copper=Rock, West=Fire, Pearl=Bay. Follow the listed links only. Which file may Chris read? Choices:\nA. Rock\nB. Fire\nC. Wolf\nD. Bay\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-109",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Paul=Duck, Dylan=Hawk, Amy=Seal, Nora=Crab. Badge to Team: Hawk=Gray, Duck=White, Seal=Ruby, Crab=Jade. Team to File: Ruby=Snow, Gray=Book, White=Fern, Jade=Moon. Follow the listed links only. Which file may Nora read? Choices:\nA. Snow\nB. Moon\nC. Book\nD. Fern\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-110",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Zoe=Crab, Mia=Cat, Ryan=Shark, Kate=Frog. Badge to Team: Crab=Ruby, Cat=Copper, Frog=White, Shark=East. Team to File: Ruby=Birch, East=Moss, Copper=Red, White=Wolf. Follow the listed links only. Which file may Kate read? Choices:\nA. Birch\nB. Wolf\nC. Red\nD. Moss\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-111",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Rose=Mouse, David=Frog, John=Whale, Ava=Seal. Badge to Team: Whale=South, Mouse=Black, Seal=North, Frog=Pearl. Team to File: Black=Maple, North=Gate, Pearl=Mint, South=Drift. Follow the listed links only. Which file may John read? Choices:\nA. Gate\nB. Drift\nC. Mint\nD. Maple\nAnswer:",
+  "gold": "B"
+ },
+ {
+  "id": "101-112",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Lisa=Bear, Paul=Seal, Scott=Duck, Bob=Bee. Badge to Team: Bear=West, Seal=Jade, Duck=Black, Bee=Bronze. Team to File: West=Tide, Bronze=Fern, Black=Rain, Jade=West. Follow the listed links only. Which file may Paul read? Choices:\nA. Fern\nB. Tide\nC. West\nD. Rain\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-113",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Scott=Frog, Jack=Deer, Nora=Cat, Tom=Dog. Badge to Team: Deer=Jade, Frog=West, Cat=Violet, Dog=Silver. Team to File: Jade=Wind, West=Olive, Violet=Cloud, Silver=Sun. Follow the listed links only. Which file may Nora read? Choices:\nA. Wind\nB. Olive\nC. Cloud\nD. Sun\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-114",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Chris=Whale, Max=Bear, Noah=Frog, Henry=Tiger. Badge to Team: Bear=Jade, Frog=Bronze, Whale=Black, Tiger=North. Team to File: Black=Book, North=Green, Bronze=Bell, Jade=Stone. Follow the listed links only. Which file may Noah read? Choices:\nA. Book\nB. Stone\nC. Bell\nD. Green\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-115",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Ryan=Horse, Luke=Lion, Zoe=Frog, Dylan=Hawk. Badge to Team: Horse=Violet, Lion=Silver, Frog=White, Hawk=Ivory. Team to File: Ivory=Tree, White=Frost, Silver=Red, Violet=Rock. Follow the listed links only. Which file may Dylan read? Choices:\nA. Frost\nB. Rock\nC. Tree\nD. Red\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-116",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Grace=Duck, Tom=Seal, Noah=Mouse, Eva=Tiger. Badge to Team: Duck=Amber, Seal=North, Mouse=Black, Tiger=Pearl. Team to File: Amber=Pond, Pearl=Tree, North=Hill, Black=Wolf. Follow the listed links only. Which file may Grace read? Choices:\nA. Wolf\nB. Hill\nC. Pond\nD. Tree\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-117",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: John=Bee, Tom=Mouse, Alice=Tiger, Sam=Whale. Badge to Team: Mouse=East, Whale=Violet, Tiger=White, Bee=Amber. Team to File: Amber=Olive, Violet=Light, East=Rain, White=Red. Follow the listed links only. Which file may Alice read? Choices:\nA. Light\nB. Rain\nC. Red\nD. Olive\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-118",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Emma=Crab, Ben=Mouse, Nora=Deer, Luke=Duck. Badge to Team: Deer=Pearl, Crab=Jade, Duck=Amber, Mouse=Ruby. Team to File: Jade=Gold, Pearl=Tree, Amber=Dawn, Ruby=Cove. Follow the listed links only. Which file may Luke read? Choices:\nA. Tree\nB. Cove\nC. Dawn\nD. Gold\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-119",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Noah=Seal, Zoe=Bee, Simon=Horse, John=Dog. Badge to Team: Seal=Jade, Dog=White, Horse=Copper, Bee=West. Team to File: White=Green, West=Sand, Jade=Wolf, Copper=Book. Follow the listed links only. Which file may Noah read? Choices:\nA. Sand\nB. Green\nC. Wolf\nD. Book\nAnswer:",
+  "gold": "C"
+ },
+ {
+  "id": "101-120",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Sam=Hawk, Max=Bee, Ian=Bear, Grace=Lion. Badge to Team: Hawk=South, Bear=Gray, Lion=Silver, Bee=East. Team to File: Gray=Bell, East=Bay, South=Fog, Silver=Red. Follow the listed links only. Which file may Ian read? Choices:\nA. Bay\nB. Red\nC. Fog\nD. Bell\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-121",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Noah=Hawk, Simon=Whale, Lucy=Bear, Bob=Shark. Badge to Team: Whale=Black, Shark=Amber, Bear=West, Hawk=White. Team to File: White=Mint, Black=Rain, Amber=Echo, West=Wolf. Follow the listed links only. Which file may Bob read? Choices:\nA. Wolf\nB. Mint\nC. Rain\nD. Echo\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-122",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Ian=Lion, Finn=Cat, Amy=Bear, Bob=Seal. Badge to Team: Seal=Amber, Bear=Jade, Cat=Copper, Lion=Violet. Team to File: Copper=Snow, Jade=Moss, Violet=Coral, Amber=Plum. Follow the listed links only. Which file may Finn read? Choices:\nA. Moss\nB. Plum\nC. Coral\nD. Snow\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-123",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Anna=Tiger, Finn=Mouse, Dylan=Whale, Max=Bear. Badge to Team: Whale=Ivory, Mouse=Pearl, Tiger=Silver, Bear=Gray. Team to File: Pearl=Lime, Silver=Oak, Gray=Hill, Ivory=Frost. Follow the listed links only. Which file may Dylan read? Choices:\nA. Lime\nB. Oak\nC. Hill\nD. Frost\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-124",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Jane=Bear, Eva=Seal, Simon=Hawk, Grace=Duck. Badge to Team: Bear=North, Seal=Silver, Hawk=East, Duck=Jade. Team to File: North=Star, Silver=Wave, East=Sun, Jade=Plum. Follow the listed links only. Which file may Eva read? Choices:\nA. Sun\nB. Star\nC. Plum\nD. Wave\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-125",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Clara=Frog, Grace=Tiger, Emma=Mouse, Hugo=Duck. Badge to Team: Duck=Pearl, Frog=White, Tiger=Bronze, Mouse=South. Team to File: South=Cove, White=Tree, Bronze=Sun, Pearl=Rain. Follow the listed links only. Which file may Hugo read? Choices:\nA. Sun\nB. Tree\nC. Cove\nD. Rain\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-126",
+  "version": "original",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Bob=Frog, Ben=Shark, David=Bee, Lisa=Duck. Badge to Team: Bee=Pearl, Shark=White, Frog=East, Duck=Ruby. Team to File: White=Pond, Ruby=Sky, Pearl=Cloud, East=Cove. Follow the listed links only. Which file may Ben read? Choices:\nA. Sky\nB. Cove\nC. Cloud\nD. Pond\nAnswer:",
+  "gold": "D"
+ },
+ {
+  "id": "101-127",
+  "version": "rename",
+  "depth": 3,
+  "prompt": "Question: User to Badge: Grace=Horse, Zoe=Tiger, Owen=Cat, Ava=Deer. Badge to Team: Tiger=Copper, Horse=West, Deer=South, Cat=Ivory. Team to File: Ivory=Sun, Copper=Light, South=Wolf, West=Cloud. Follow the listed links only. Which file may Owen read? Choices:\nA. Light\nB. Wolf\nC. Cloud\nD. Sun\nAnswer:",
+  "gold": "D"
+ }
+]

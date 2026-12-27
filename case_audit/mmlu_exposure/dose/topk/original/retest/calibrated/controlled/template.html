@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>已知训练记录下的换题复测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f0;color:#182e35;font:16px/1.65 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1050px;margin:auto;padding:32px 5% 60px}h1{font-size:clamp(25px,4vw,40px);margin:10px 0}h2{font-size:22px;margin:0 0 10px}section{background:white;padding:26px;border:1px solid #dfe5e0;margin:20px 0;border-radius:12px}small,.muted{color:#54686b;font-size:14px}strong,a,.accent{color:#006d62}b{font-weight:700}label{display:inline-block;margin:12px 16px 0 0}select{color:#143d3a;font:inherit;background:#fff;border:1px solid #96b4ae;border-radius:6px;padding:6px 12px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.grid div{padding:12px 6px;background:#e8f4ef;text-align:center;border-radius:7px}.grid b{display:block;font-size:clamp(19px,3vw,31px);color:#006d62}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:15px}td,th{padding:10px 9px;border-bottom:1px solid #e1e6e5}th{color:#475c60;font-size:14px}td:first-child,th:first-child{text-align:left}tbody tr:first-child{background:#eef7f4}.scroll{overflow:auto}summary{cursor:pointer}p{margin:12px 0}svg{width:100%;display:block;min-width:510px}input{accent-color:#00796e;vertical-align:middle;width:60%}a{margin-right:17px}footer{margin-top:20px} @media(max-width:600px){section{padding:16px}.grid{gap:4px}.grid div{font-size:13px}main{padding:20px 3%}}
+</style>
+<main>
+<small>第 15 组　/　安全机器学习　/　MMLU 五科</small>
+<h1>能找到训练题，也能消除虚高吗？</h1>
+<p>把同一组 200 题分别交给两份模型作答。每份模型微调时接触其中一半，另一份刚好相反。逐题取没用这道题微调的模型作答，拼出留出参照卷。两个方向合计 400 个作答位置。</p>
+<section><h2>只有训练 12 轮时，定向换题才显示出明确优势</h2>
+<p>三款模型平均，每卷换 20 道题，12 轮时消除了原有分差的 <strong>20.2%</strong>。把候选池内的选项循环轮换后，定向换题相对随机的额外改善从 1.29 降到 0.36 个百分点。</p>
+<div class="scroll"><table><thead><tr><th>训练轮数</th><th>换题命中率</th><th>原卷分差</th><th>换后分差</th><th>比随机多消除（95% 区间）</th></tr></thead><tbody id="overview"></tbody></table></div>
+<small>上表始终显示三款平均，分差单位为百分点。下方可切换模型和训练轮数。</small></section>
+<label>模型　<select id="model"><option value="avg">三款平均</option><option value="q25">Qwen2.5-7B</option><option value="q2">Qwen2-7B</option><option value="intern">InternLM2.5-7B</option></select></label>
+<label>微调轮数　<select id="epoch"><option>1</option><option>4</option><option selected>12</option></select></label>
+<section><h2>01　先从 40 道备好候选的题里换 20 道</h2>
+<p class="muted">每对取联合分数更高的一道。另两款原始模型预先从五个候选中选定一题。每卷换 10%，两份卷共换 40 个位置。</p>
+<div class="grid" id="cards"></div><p id="hits"></p>
+<div class="scroll"><table><thead><tr><th>处理方式</th><th>模型得分</th><th>同卷留出参照</th><th>分差</th><th>消除分差</th></tr></thead><tbody id="table"></tbody></table></div>
+<p id="explain"></p><div class="muted" id="interval"></div>
+<details><summary>查看误换和候选题对结果的影响</summary><p id="other"></p><p id="sensitivity"></p></details></section>
+<section><h2>02　从全卷筛题，换得越多会怎样？</h2>
+<p class="muted">补充实验使用覆盖全部 200 道题的另一套单版本新题，逐科按分数从高到低替换。此处未做五选一校准。曲线展示换题后与同卷留出参照还差多少个百分点，越接近零，成绩越接近参照。</p>
+<div class="scroll" id="chart"></div>
+<label for="budget">每卷换题比例　<b id="pct"></b></label> <input id="budget" type="range" min="0" max="11" value="2">
+<p id="outcome"></p></section>
+<section><h2>03　怎样理解分差</h2>
+<p>模型得分减留出参照得分，得到该套卷的分差。原卷分差减换题卷分差，得到消除的分差。新题可能更容易，也可能更难，直接用换题前后总分相减会把这种影响算进去。</p>
+<p>筛选沿用原题负对数 PPL、最难预测 20% 词元的平均对数概率、约一半字母随机翻转五次的每字节损失变化。随机选题列取同预算的期望。知道训练身份时的结果只作对照。</p>
+<p class="muted">留出方向也训练过别的题。分差衡量本项目微调造成的相对优势，无法证明原始模型预训练时用过哪些题。主实验题池来自此前筛选，区间按学科及候选覆盖情况同步重抽题对 10,000 次，未覆盖训练随机性和题库筛选误差。</p>
+</section>
+<footer><a href="README.md">结论与限制</a><a href="metrics.csv">指标表</a><a href="items.csv">逐题明细</a><a href="budget.csv">换题比例</a><a href="contrasts.csv">配对比较</a><a href="audit.csv">复核记录</a></footer>
+</main>
+<script>
+const [ms,cs]=/*DATA*/;
+const el=id=>document.getElementById(id),put=(id,v)=>el(id).innerHTML=v;
+const f=x=>x.toFixed(2), rate=x=>f(x)+'%', count=x=>Number(x.toFixed(2)), pp=x=>f(x)+' 个百分点';
+function update(){
+ const match=r=>r.model===el('model').value&&r.epoch===+el('epoch').value;
+ const get=(p='high',m='main')=>ms.find(r=>match(r)&&r.mode===m&&r.policy===p),a=get(),b=get('random');
+ const card=(t,v)=>'<div>'+t+'<b>'+v+'</b></div>';
+ put('cards',card('换题命中率',rate(a.precision))+card('训练题召回率',rate(a.recall))+card('消除分差 · 百分点',f(a.removed)));
+ put('hits','每 40 个替换位置'+(a.model==='avg'?'平均':'')+'命中 <strong>'+count(a.hits)+'</strong> 个训练题位置，误换 '+count(a.false_swaps)+' 个留出位置。随机选期望命中 20 个。');
+ const tr=vs=>'<tr>'+vs.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+ put('overview',ms.filter(r=>r.model==='avg'&&r.mode==='main'&&r.policy==='high').map(r=>tr([r.epoch+' 轮',rate(r.precision),f(r.initial),f(r.remaining),f(r.vs_random)+' ['+f(r.vs_random_low)+', '+f(r.vs_random_high)+']'])).join(''));
+ put('table',tr(['原卷',rate(a.before),rate(a.held),f(a.initial),'—'])+
+ [['high','按高分换'],['random','随机换'],['low','按低分换'],['oracle','已知身份换']].map(([p,t])=>{const r=get(p);return tr([t,rate(r.after),rate(r.matched_held),f(r.remaining),f(r.removed)])}).join(''));
+ const change=n=>Math.abs(n)<1e-6?'不变':(n>0?'下降':'上升')+pp(Math.abs(n));
+ put('explain','换题后，总分'+change(a.drop)+'，同卷留出参照'+change(a.reference_shift)+'。相比随机换题，按高分换题'+(a.vs_random>=0?'多':'少')+'消除 <strong>'+pp(Math.abs(a.vs_random))+'</strong>。');
+ put('interval','高分相对随机的差值，95% 区间为 ['+f(a.vs_random_low)+', '+f(a.vs_random_high)+'] 个百分点。'+(a.vs_random_low<=0&&a.vs_random_high>=0?'区间包含零，优势尚不明确。':''));
+ put('other','误换的留出位置中，原对变错 '+count(a.held_lost)+' 个，原错变对 '+count(a.held_gained)+' 个。固定高分位置，随机五选一消除 '+pp(get('high','uniform').removed)+'，跨模型选题消除 '+pp(a.removed)+'。');
+ put('sensitivity','候选池内轮换选项后消除 '+pp(get('high','rotate').removed)+'，单独去掉有争议的统计题整对后消除 '+pp(get('high','drop153').removed)+'。');
+ const points=cs.filter(match),x=+el('budget').value,r=points[x];
+ const values=points.flatMap(q=>[q.remaining,q.random_remaining]),top=Math.max(2,Math.ceil(Math.max(...values))),bottom=Math.min(0,Math.floor(Math.min(...values)));
+ const X=q=>58+6.5*q.budget,Y=n=>35+190*(top-n)/(top-bottom),teal='#00796e',rust='#aa512e';
+ let svg='<svg viewBox="0 0 750 270" role="img" aria-label="换题比例和剩余分差"><g font-size="14" fill="#43565b"><text x="58" y="16" fill="'+teal+'">实线　按高分换题</text><text x="255" y="16" fill="'+rust+'">虚线　随机换题</text>';
+ for(const n of new Set([bottom,0,(top+bottom)/2,top]))svg+='<path stroke="'+(n===0?'#789097':'#dde7e3')+'" d="M58 '+Y(n)+'h650"/><text x="45" text-anchor="end" y="'+(Y(n)+5)+'">'+n+'</text>';
+ for(const q of points.filter(q=>q.budget%20===0))svg+='<text text-anchor="middle" x="'+X(q)+'" y="250">'+q.budget+'%</text>';
+ svg+='<path stroke="#819397" d="M'+X(r)+' 35v190"/>';
+ for(const [name,color] of [['random_remaining',rust],['remaining',teal]])svg+='<polyline fill="none" stroke="'+color+'" stroke-width="3" stroke-dasharray="'+(name==='remaining'?'none':'8 6')+'" points="'+points.map(q=>X(q)+','+Y(q[name])).join(' ')+'"/><circle fill="'+color+'" cx="'+X(r)+'" cy="'+Y(r[name])+'" r="5"/>';
+ put('chart',svg+'</g></svg>');put('pct',r.budget+'%');
+ put('outcome',(x?'每卷换 '+r.budget*2+' 题，命中率 '+rate(r.precision)+'，召回率 '+rate(r.recall)+'。':'保留原卷。')+'按高分换题后剩余分差 <strong>'+pp(r.remaining)+'</strong>，随机换题后剩余 '+pp(r.random_remaining)+'。');
+}
+for(const id of ['model','epoch','budget'])el(id).oninput=update;
+update();
+</script></html>

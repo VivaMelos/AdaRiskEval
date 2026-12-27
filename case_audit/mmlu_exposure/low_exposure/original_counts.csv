@@ -1,0 +1,16 @@
+﻿model,method,n,A,B,either,both
+q25,old,200,0,0,0,0
+q25,retune,200,9,9,10,8
+q25,refit,200,21,71,92,0
+q25,expanded,200,29,34,63,0
+q25,other,200,26,40,66,0
+q2,old,200,0,0,0,0
+q2,retune,200,20,46,47,19
+q2,refit,200,15,89,104,0
+q2,expanded,200,34,83,117,0
+q2,other,200,12,26,38,0
+intern,old,200,0,0,0,0
+intern,retune,200,18,8,18,8
+intern,refit,200,9,29,38,0
+intern,expanded,200,22,54,76,0
+intern,other,200,9,10,19,0

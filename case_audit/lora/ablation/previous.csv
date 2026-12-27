@@ -1,0 +1,13 @@
+﻿epoch,method,original_tp,original_fp
+0,P,4,10
+0,C,4,2
+0,joint,0,1
+1,P,4,6
+1,C,8,3
+1,joint,0,1
+4,P,6,5
+4,C,8,15
+4,joint,0,1
+12,P,60,3
+12,C,10,6
+12,joint,9,1

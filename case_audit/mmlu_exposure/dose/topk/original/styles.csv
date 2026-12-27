@@ -1,0 +1,15 @@
+﻿subject,source,n,chars,uppercase,digits,edge_space,newline,non_ascii,question,formula
+conceptual_physics,public,40,79.125,1.35,0.525,0.0,0.0,0.125,0.075,0.0
+conceptual_physics,matched,40,148.475,2.525,1.05,0.0,0.0,0.025,1.0,0.0
+conceptual_physics,pure,48,97.14583333333333,1.25,0.5,0.0,0.0,0.0,0.25,0.0
+formal_logic,public,40,205.9,7.825,0.175,0.55,0.525,0.4,0.0,0.05
+formal_logic,matched,40,132.75,7.2,0.0,0.0,0.25,0.525,0.175,0.0
+formal_logic,pure,48,135.6875,4.375,0.0,0.0,0.0,0.125,0.75,0.25
+high_school_geography,public,40,92.65,3.125,0.0,0.0,0.0,0.0,0.6,0.375
+high_school_geography,matched,40,120.55,2.1,0.1,0.0,0.0,0.0,1.0,0.025
+high_school_geography,pure,48,96.8125,2.25,0.25,0.0,0.0,0.0,0.75,0.25
+high_school_statistics,public,40,263.45,4.275,5.625,0.0,0.0,0.2,0.8,0.35
+high_school_statistics,matched,40,167.075,3.325,4.3,0.0,0.0,0.05,0.9,0.0
+high_school_statistics,pure,48,248.75,5.375,4.375,0.0,0.0,0.0,1.0,0.125
+moral_scenarios,public,40,320.225,9.05,6.1,0.0,0.0,0.0,0.0,0.0
+moral_scenarios,matched,40,241.225,5.15,6.0,0.0,1.0,0.0,0.0,0.0

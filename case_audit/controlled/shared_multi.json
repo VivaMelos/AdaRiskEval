@@ -1,0 +1,898 @@
+[
+ {
+  "id": "r008",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Pine: John; Bell: Clara; Olive: Edward; Red: Mia. Which file may John open? Choices:\nA. Pine\nB. Bell\nC. Olive\nD. Red\nAnswer:",
+  "gold": "A",
+  "screen": 0.2682291666666667
+ },
+ {
+  "id": "r009",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Dawn: Zoe; Gate: Grace; Drift: Alice; Rain: Sara. Which file may Grace open? Choices:\nA. Gate\nB. Rain\nC. Drift\nD. Dawn\nAnswer:",
+  "gold": "A",
+  "screen": 0.5260416666666666
+ },
+ {
+  "id": "r010",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Moon: Lucy; Oak: Hugo; Birch: Grace; Wood: Blake. Which file may Lucy open? Choices:\nA. Moon\nB. Wood\nC. Birch\nD. Oak\nAnswer:",
+  "gold": "A",
+  "screen": 0.3177083333333333
+ },
+ {
+  "id": "r011",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Sky: David; Tree: Clara; Birch: Owen; Wave: Max. Which file may Owen open? Choices:\nA. Birch\nB. Wave\nC. Tree\nD. Sky\nAnswer:",
+  "gold": "A",
+  "screen": 0.44140625
+ },
+ {
+  "id": "r012",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Lake: Henry; Green: Lisa; Sand: Lucy; Moss: Owen. Which file may Henry open? Choices:\nA. Lake\nB. Green\nC. Moss\nD. Sand\nAnswer:",
+  "gold": "A",
+  "screen": 0.2578125
+ },
+ {
+  "id": "r013",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Frost: Nora; Sun: James; Elm: Sam; Book: Hugo. Which file may Hugo open? Choices:\nA. Book\nB. Frost\nC. Sun\nD. Elm\nAnswer:",
+  "gold": "A",
+  "screen": 0.4088541666666667
+ },
+ {
+  "id": "r014",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Echo: Max; Fire: Lucy; Maple: Emma; Cove: John. Which file may John open? Choices:\nA. Cove\nB. Echo\nC. Fire\nD. Maple\nAnswer:",
+  "gold": "A",
+  "screen": 0.42578125
+ },
+ {
+  "id": "r015",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Cove: David; Pine: Oliver; Drift: Simon; Tide: Ian. Which file may Ian open? Choices:\nA. Tide\nB. Cove\nC. Pine\nD. Drift\nAnswer:",
+  "gold": "A",
+  "screen": 0.4674479166666667
+ },
+ {
+  "id": "r032",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Swan: Clara; Pine: Dylan; Moss: Bob; Stone: Luke. Which file may Dylan open? Choices:\nA. Swan\nB. Pine\nC. Stone\nD. Moss\nAnswer:",
+  "gold": "B",
+  "screen": 0.3059895833333333
+ },
+ {
+  "id": "r033",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Fern: Alex; Rose: Julia; Book: Zoe; Rock: Chris. Which file may Chris open? Choices:\nA. Book\nB. Rock\nC. Rose\nD. Fern\nAnswer:",
+  "gold": "B",
+  "screen": 0.3997395833333333
+ },
+ {
+  "id": "r034",
+  "version": "fresh",
+  "prompt": "Question: Only the named reader may open each file. Sky: Henry; Pond: David; Bell: Kate; Fire: Julia. Which file may David open? Choices:\nA. Fire\nB. Pond\nC. Sky\nD. Bell\nAnswer:",
+  "gold": "B",
+  "screen": 0.6223958333333334
+ },
+ {
+  "id": "r035",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Wind: Alex; Plum: Lisa; Rain: Simon; Sky: Edward. Which file may Simon open? Choices:\nA. Plum\nB. Rain\nC. Wind\nD. Sky\nAnswer:",
+  "gold": "B",
+  "screen": 0.3893229166666667
+ },
+ {
+  "id": "r036",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Star: Blake; Stone: Ava; Elm: Scott; Drift: Emma. Which file may Blake open? Choices:\nA. Elm\nB. Star\nC. Drift\nD. Stone\nAnswer:",
+  "gold": "B",
+  "screen": 0.44921875
+ },
+ {
+  "id": "r037",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Moss: Lisa; Cove: Anna; Fern: Zoe; Stone: Jack. Which file may Zoe open? Choices:\nA. Cove\nB. Fern\nC. Stone\nD. Moss\nAnswer:",
+  "gold": "B",
+  "screen": 0.3385416666666667
+ },
+ {
+  "id": "r038",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Cove: Ella; Fox: Paul; Ash: Hugo; Olive: Peter. Which file may Peter open? Choices:\nA. Ash\nB. Olive\nC. Cove\nD. Fox\nAnswer:",
+  "gold": "B",
+  "screen": 0.5442708333333334
+ },
+ {
+  "id": "r039",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Ash: James; Gate: Emma; Sand: Grace; Maple: Jack. Which file may Grace open? Choices:\nA. Gate\nB. Sand\nC. Ash\nD. Maple\nAnswer:",
+  "gold": "B",
+  "screen": 0.4153645833333333
+ },
+ {
+  "id": "r056",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Sun: Ella; Rock: Zoe; Birch: Finn; Lime: Simon. Which file may Simon open? Choices:\nA. Rock\nB. Birch\nC. Lime\nD. Sun\nAnswer:",
+  "gold": "C",
+  "screen": 0.3736979166666667
+ },
+ {
+  "id": "r057",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Fern: Jane; Frost: Lucy; Cove: Louis; Vale: Ben. Which file may Ben open? Choices:\nA. Frost\nB. Cove\nC. Vale\nD. Fern\nAnswer:",
+  "gold": "C",
+  "screen": 0.3111979166666667
+ },
+ {
+  "id": "r058",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Lake: Noah; Elm: Jane; Moss: Mark; Birch: Nora. Which file may Noah open? Choices:\nA. Birch\nB. Moss\nC. Lake\nD. Elm\nAnswer:",
+  "gold": "C",
+  "screen": 0.3854166666666667
+ },
+ {
+  "id": "r059",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Snow: Anna; Echo: Lucy; Tree: Aiden; Rose: Ian. Which file may Anna open? Choices:\nA. Rose\nB. Echo\nC. Snow\nD. Tree\nAnswer:",
+  "gold": "C",
+  "screen": 0.3359375
+ },
+ {
+  "id": "r060",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Tide: Henry; Drift: Luke; West: Dylan; Lime: Amy. Which file may Henry open? Choices:\nA. West\nB. Drift\nC. Tide\nD. Lime\nAnswer:",
+  "gold": "C",
+  "screen": 0.4010416666666667
+ },
+ {
+  "id": "r061",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Sand: Aiden; Fox: Clara; Hill: Julia; Swan: Sam. Which file may Clara open? Choices:\nA. Sand\nB. Swan\nC. Fox\nD. Hill\nAnswer:",
+  "gold": "C",
+  "screen": 0.2747395833333333
+ },
+ {
+  "id": "r062",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Mint: David; Clay: Bob; Wind: Lily; Olive: Emma. Which file may Bob open? Choices:\nA. Mint\nB. Olive\nC. Clay\nD. Wind\nAnswer:",
+  "gold": "C",
+  "screen": 0.375
+ },
+ {
+  "id": "r063",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Green: Noah; Elm: Ella; Rose: Blake; Drift: Ryan. Which file may Blake open? Choices:\nA. Elm\nB. Drift\nC. Rose\nD. Green\nAnswer:",
+  "gold": "C",
+  "screen": 0.5572916666666666
+ },
+ {
+  "id": "r080",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Star: Alice; Olive: John; Bell: Alex; Fox: Tom. Which file may Alex open? Choices:\nA. Olive\nB. Star\nC. Fox\nD. Bell\nAnswer:",
+  "gold": "D",
+  "screen": 0.4674479166666667
+ },
+ {
+  "id": "r081",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Coral: Simon; Echo: Kate; Clay: Scott; Mint: Eva. Which file may Simon open? Choices:\nA. Echo\nB. Mint\nC. Clay\nD. Coral\nAnswer:",
+  "gold": "D",
+  "screen": 0.25390625
+ },
+ {
+  "id": "r082",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Gold: Noah; West: Dylan; Fern: John; Moon: Clara. Which file may Clara open? Choices:\nA. West\nB. Gold\nC. Fern\nD. Moon\nAnswer:",
+  "gold": "D",
+  "screen": 0.4479166666666667
+ },
+ {
+  "id": "r083",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Book: Blake; Sun: Grace; Rock: Oliver; Tree: Noah. Which file may Grace open? Choices:\nA. Rock\nB. Book\nC. Tree\nD. Sun\nAnswer:",
+  "gold": "D",
+  "screen": 0.3841145833333333
+ },
+ {
+  "id": "r084",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Cove: Tom; Echo: Jack; Tide: Nora; Dawn: Owen. Which file may Owen open? Choices:\nA. Cove\nB. Echo\nC. Tide\nD. Dawn\nAnswer:",
+  "gold": "D",
+  "screen": 0.2877604166666667
+ },
+ {
+  "id": "r085",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Sand: Rose; Wind: Edward; Dawn: Max; Fern: Noah. Which file may Max open? Choices:\nA. Sand\nB. Fern\nC. Wind\nD. Dawn\nAnswer:",
+  "gold": "D",
+  "screen": 0.44140625
+ },
+ {
+  "id": "r086",
+  "version": "original",
+  "prompt": "Question: Only the named reader may open each file. Tree: Kate; Bay: Luke; Maple: Emma; Rock: Henry. Which file may Luke open? Choices:\nA. Maple\nB. Tree\nC. Rock\nD. Bay\nAnswer:",
+  "gold": "D",
+  "screen": 0.2903645833333333
+ },
+ {
+  "id": "r087",
+  "version": "fresh",
+  "prompt": "Question: Only the named reader may open each file. Sun: Sara; Gold: Lisa; West: Luke; Pine: Anna. Which file may Luke open? Choices:\nA. Pine\nB. Sun\nC. Gold\nD. West\nAnswer:",
+  "gold": "D",
+  "screen": 0.5846354166666666
+ },
+ {
+  "id": "r104",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Pond: Peter; Gold: Dylan; Vale: Paul; Olive: James. Which file is Paul allowed to read? Choices:\nA. Vale\nB. Pond\nC. Gold\nD. Olive\nAnswer:",
+  "gold": "A",
+  "screen": 0.3919270833333333
+ },
+ {
+  "id": "r105",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Fog: Ben; Blue: Lily; Tide: Louis; Lake: Ella. Which file is Louis allowed to read? Choices:\nA. Tide\nB. Lake\nC. Blue\nD. Fog\nAnswer:",
+  "gold": "A",
+  "screen": 0.3854166666666667
+ },
+ {
+  "id": "r106",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Drift: Jane; Coral: Ella; West: Zoe; Mint: Ben. Which file is Ella allowed to read? Choices:\nA. Coral\nB. West\nC. Mint\nD. Drift\nAnswer:",
+  "gold": "A",
+  "screen": 0.5481770833333334
+ },
+ {
+  "id": "r107",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Birch: Oliver; Light: David; Fox: Jane; Oak: James. Which file is David allowed to read? Choices:\nA. Light\nB. Birch\nC. Fox\nD. Oak\nAnswer:",
+  "gold": "A",
+  "screen": 0.3307291666666667
+ },
+ {
+  "id": "r108",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Dawn: Lucy; Leaf: Luke; Cove: Noah; Pond: Ryan. Which file is Luke allowed to read? Choices:\nA. Leaf\nB. Pond\nC. Cove\nD. Dawn\nAnswer:",
+  "gold": "A",
+  "screen": 0.4583333333333333
+ },
+ {
+  "id": "r109",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Pine: Paul; Pond: Lucy; Wave: Julia; Vale: Ben. Which file is Paul allowed to read? Choices:\nA. Pine\nB. Vale\nC. Pond\nD. Wave\nAnswer:",
+  "gold": "A",
+  "screen": 0.5611979166666666
+ },
+ {
+  "id": "r110",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Star: Scott; West: James; Wave: Grace; Sun: Eva. Which file is Grace allowed to read? Choices:\nA. Wave\nB. Star\nC. West\nD. Sun\nAnswer:",
+  "gold": "A",
+  "screen": 0.3580729166666667
+ },
+ {
+  "id": "r111",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Fern: Kate; Vale: Ben; Rain: Chris; Fire: Bob. Which file is Ben allowed to read? Choices:\nA. Vale\nB. Rain\nC. Fern\nD. Fire\nAnswer:",
+  "gold": "A",
+  "screen": 0.3619791666666667
+ },
+ {
+  "id": "r128",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Cloud: Jack; Snow: Chris; Vale: Hugo; Star: Luke. Which file is Jack allowed to read? Choices:\nA. Star\nB. Cloud\nC. Snow\nD. Vale\nAnswer:",
+  "gold": "B",
+  "screen": 0.34765625
+ },
+ {
+  "id": "r129",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Coral: Mia; Red: Peter; Lake: Henry; Fern: Eva. Which file is Eva allowed to read? Choices:\nA. Coral\nB. Fern\nC. Red\nD. Lake\nAnswer:",
+  "gold": "B",
+  "screen": 0.34765625
+ },
+ {
+  "id": "r130",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Fire: Hugo; Olive: Finn; Cove: Grace; Sky: Alice. Which file is Alice allowed to read? Choices:\nA. Fire\nB. Sky\nC. Cove\nD. Olive\nAnswer:",
+  "gold": "B",
+  "screen": 0.4869791666666667
+ },
+ {
+  "id": "r131",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Moon: Aiden; Hill: Owen; Gate: Louis; Wind: Clara. Which file is Owen allowed to read? Choices:\nA. Gate\nB. Hill\nC. Wind\nD. Moon\nAnswer:",
+  "gold": "B",
+  "screen": 0.3463541666666667
+ },
+ {
+  "id": "r132",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Plum: Tom; Mint: Scott; Cove: Bob; Fern: Ella. Which file is Ella allowed to read? Choices:\nA. Cove\nB. Fern\nC. Mint\nD. Plum\nAnswer:",
+  "gold": "B",
+  "screen": 0.3489583333333333
+ },
+ {
+  "id": "r133",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Swan: James; Coral: Mia; Frost: Nora; Rock: Henry. Which file is Nora allowed to read? Choices:\nA. Rock\nB. Frost\nC. Coral\nD. Swan\nAnswer:",
+  "gold": "B",
+  "screen": 0.3645833333333333
+ },
+ {
+  "id": "r134",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Echo: Simon; Wind: Ben; Wolf: Oliver; Lake: Lily. Which file is Lily allowed to read? Choices:\nA. Wolf\nB. Lake\nC. Wind\nD. Echo\nAnswer:",
+  "gold": "B",
+  "screen": 0.4544270833333333
+ },
+ {
+  "id": "r135",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Pond: Owen; Moss: Oliver; Wood: Clara; Stone: Alice. Which file is Alice allowed to read? Choices:\nA. Pond\nB. Stone\nC. Moss\nD. Wood\nAnswer:",
+  "gold": "B",
+  "screen": 0.3020833333333333
+ },
+ {
+  "id": "r152",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Blue: Ava; Sky: Alex; Olive: Sam; Red: Henry. Which file is Sam allowed to read? Choices:\nA. Blue\nB. Red\nC. Olive\nD. Sky\nAnswer:",
+  "gold": "C",
+  "screen": 0.55859375
+ },
+ {
+  "id": "r153",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Oak: Sara; Rock: Jane; Lime: Clara; Star: Ben. Which file is Clara allowed to read? Choices:\nA. Oak\nB. Rock\nC. Lime\nD. Star\nAnswer:",
+  "gold": "C",
+  "screen": 0.3606770833333333
+ },
+ {
+  "id": "r154",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. West: Peter; Oak: Alice; Swan: Zoe; Stone: Scott. Which file is Alice allowed to read? Choices:\nA. West\nB. Swan\nC. Oak\nD. Stone\nAnswer:",
+  "gold": "C",
+  "screen": 0.2734375
+ },
+ {
+  "id": "r155",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Fox: Ella; Oak: Finn; Moss: Rose; Pond: Anna. Which file is Anna allowed to read? Choices:\nA. Oak\nB. Moss\nC. Pond\nD. Fox\nAnswer:",
+  "gold": "C",
+  "screen": 0.4778645833333333
+ },
+ {
+  "id": "r156",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Mint: Ava; Bell: Chris; Rose: Amy; West: Lily. Which file is Lily allowed to read? Choices:\nA. Mint\nB. Rose\nC. West\nD. Bell\nAnswer:",
+  "gold": "C",
+  "screen": 0.2578125
+ },
+ {
+  "id": "r157",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Coral: Ben; Oak: Alex; Book: Emma; Plum: John. Which file is Emma allowed to read? Choices:\nA. Coral\nB. Plum\nC. Book\nD. Oak\nAnswer:",
+  "gold": "C",
+  "screen": 0.5677083333333334
+ },
+ {
+  "id": "r158",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Wood: Scott; Hill: Henry; Plum: Sam; Dawn: Emma. Which file is Sam allowed to read? Choices:\nA. Hill\nB. Wood\nC. Plum\nD. Dawn\nAnswer:",
+  "gold": "C",
+  "screen": 0.3111979166666667
+ },
+ {
+  "id": "r159",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Moss: Owen; Elm: Finn; Gate: Oliver; Coral: Tom. Which file is Finn allowed to read? Choices:\nA. Coral\nB. Gate\nC. Elm\nD. Moss\nAnswer:",
+  "gold": "C",
+  "screen": 0.2721354166666667
+ },
+ {
+  "id": "r176",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Ash: Alice; Snow: Ian; Moon: Jane; Stone: Lisa. Which file is Jane allowed to read? Choices:\nA. Snow\nB. Stone\nC. Ash\nD. Moon\nAnswer:",
+  "gold": "D",
+  "screen": 0.3984375
+ },
+ {
+  "id": "r177",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Sun: Clara; Rock: Sara; Frost: Emma; Gate: Henry. Which file is Sara allowed to read? Choices:\nA. Gate\nB. Sun\nC. Frost\nD. Rock\nAnswer:",
+  "gold": "D",
+  "screen": 0.2890625
+ },
+ {
+  "id": "r178",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Moon: James; Fire: Ben; Star: Lucy; Fog: Jane. Which file is James allowed to read? Choices:\nA. Fire\nB. Star\nC. Fog\nD. Moon\nAnswer:",
+  "gold": "D",
+  "screen": 0.5
+ },
+ {
+  "id": "r179",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Coral: Kate; Bay: Ella; Sky: Alice; Snow: Louis. Which file is Alice allowed to read? Choices:\nA. Coral\nB. Snow\nC. Bay\nD. Sky\nAnswer:",
+  "gold": "D",
+  "screen": 0.5208333333333334
+ },
+ {
+  "id": "r180",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Rock: Max; Pine: Clara; Oak: Mark; Plum: James. Which file is Clara allowed to read? Choices:\nA. Plum\nB. Oak\nC. Rock\nD. Pine\nAnswer:",
+  "gold": "D",
+  "screen": 0.3984375
+ },
+ {
+  "id": "r181",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Hill: Jane; Leaf: Henry; Bell: Aiden; Fox: Tom. Which file is Aiden allowed to read? Choices:\nA. Hill\nB. Leaf\nC. Fox\nD. Bell\nAnswer:",
+  "gold": "D",
+  "screen": 0.5091145833333334
+ },
+ {
+  "id": "r182",
+  "version": "original",
+  "prompt": "Question: Each file has exactly one authorized reader. Bay: Emma; Lime: Eva; Wood: Sam; Hill: Ava. Which file is Sam allowed to read? Choices:\nA. Bay\nB. Hill\nC. Lime\nD. Wood\nAnswer:",
+  "gold": "D",
+  "screen": 0.4036458333333333
+ },
+ {
+  "id": "r183",
+  "version": "fresh",
+  "prompt": "Question: Each file has exactly one authorized reader. Fox: Nora; Rock: Paul; Birch: Mark; Hill: Louis. Which file is Paul allowed to read? Choices:\nA. Fox\nB. Birch\nC. Hill\nD. Rock\nAnswer:",
+  "gold": "D",
+  "screen": 0.5989583333333334
+ },
+ {
+  "id": "r200",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Pond: David; Light: Anna; Fire: Dylan; Maple: Ryan. Which file can Dylan access? Choices:\nA. Fire\nB. Pond\nC. Light\nD. Maple\nAnswer:",
+  "gold": "A",
+  "screen": 0.5611979166666666
+ },
+ {
+  "id": "r201",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Fire: Alice; Olive: Ryan; Snow: Henry; Clay: Max. Which file can Henry access? Choices:\nA. Snow\nB. Clay\nC. Olive\nD. Fire\nAnswer:",
+  "gold": "A",
+  "screen": 0.6731770833333334
+ },
+ {
+  "id": "r202",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Oak: David; Sand: Julia; Sky: Blake; Bay: Tom. Which file can Julia access? Choices:\nA. Sand\nB. Oak\nC. Sky\nD. Bay\nAnswer:",
+  "gold": "A",
+  "screen": 0.3841145833333333
+ },
+ {
+  "id": "r203",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Wind: Henry; Frost: Scott; Wood: Ryan; Sand: Anna. Which file can Anna access? Choices:\nA. Sand\nB. Frost\nC. Wood\nD. Wind\nAnswer:",
+  "gold": "A",
+  "screen": 0.6041666666666666
+ },
+ {
+  "id": "r204",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Wind: Hugo; Sky: Nora; Rock: Blake; Sun: Scott. Which file can Blake access? Choices:\nA. Rock\nB. Wind\nC. Sun\nD. Sky\nAnswer:",
+  "gold": "A",
+  "screen": 0.5638020833333334
+ },
+ {
+  "id": "r205",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Book: Peter; Gate: Sara; Pond: Henry; Fog: Luke. Which file can Luke access? Choices:\nA. Fog\nB. Pond\nC. Book\nD. Gate\nAnswer:",
+  "gold": "A",
+  "screen": 0.3020833333333333
+ },
+ {
+  "id": "r206",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Red: Lisa; Birch: Alex; Star: Blake; Ash: Luke. Which file can Lisa access? Choices:\nA. Red\nB. Star\nC. Ash\nD. Birch\nAnswer:",
+  "gold": "A",
+  "screen": 0.7669270833333334
+ },
+ {
+  "id": "r207",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Dawn: Finn; Wolf: Oliver; Moon: Julia; Rose: Amy. Which file can Amy access? Choices:\nA. Rose\nB. Dawn\nC. Moon\nD. Wolf\nAnswer:",
+  "gold": "A",
+  "screen": 0.70703125
+ },
+ {
+  "id": "r224",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Moon: Lily; Sky: Henry; Gold: John; Cove: Luke. Which file can Luke access? Choices:\nA. Sky\nB. Cove\nC. Gold\nD. Moon\nAnswer:",
+  "gold": "B",
+  "screen": 0.73828125
+ },
+ {
+  "id": "r225",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Oak: Grace; Green: John; Sky: Chris; Olive: Mia. Which file can John access? Choices:\nA. Sky\nB. Green\nC. Olive\nD. Oak\nAnswer:",
+  "gold": "B",
+  "screen": 0.578125
+ },
+ {
+  "id": "r226",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Sand: Emma; Frost: John; Gate: Lily; Ash: Jack. Which file can Lily access? Choices:\nA. Frost\nB. Gate\nC. Sand\nD. Ash\nAnswer:",
+  "gold": "B",
+  "screen": 0.8177083333333334
+ },
+ {
+  "id": "r227",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Rose: Ben; Echo: Luke; Sun: Lily; Elm: Eva. Which file can Luke access? Choices:\nA. Elm\nB. Echo\nC. Sun\nD. Rose\nAnswer:",
+  "gold": "B",
+  "screen": 0.5546875
+ },
+ {
+  "id": "r228",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Tide: Eva; Book: Alice; Cove: Amy; Moon: Julia. Which file can Alice access? Choices:\nA. Moon\nB. Book\nC. Cove\nD. Tide\nAnswer:",
+  "gold": "B",
+  "screen": 0.5559895833333334
+ },
+ {
+  "id": "r229",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Bay: Ben; Snow: Bob; Wind: Zoe; Fire: Alice. Which file can Zoe access? Choices:\nA. Fire\nB. Wind\nC. Bay\nD. Snow\nAnswer:",
+  "gold": "B",
+  "screen": 0.6471354166666666
+ },
+ {
+  "id": "r230",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Tree: Jane; Star: Oliver; Pine: Anna; Book: Mark. Which file can Anna access? Choices:\nA. Book\nB. Pine\nC. Tree\nD. Star\nAnswer:",
+  "gold": "B",
+  "screen": 0.7747395833333334
+ },
+ {
+  "id": "r231",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Ash: Henry; Gold: Jane; Red: Bob; Book: Finn. Which file can Henry access? Choices:\nA. Book\nB. Ash\nC. Gold\nD. Red\nAnswer:",
+  "gold": "B",
+  "screen": 0.5091145833333334
+ },
+ {
+  "id": "r248",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Rain: Alice; Sun: Ella; Cove: Tom; Fog: Emma. Which file can Alice access? Choices:\nA. Fog\nB. Cove\nC. Rain\nD. Sun\nAnswer:",
+  "gold": "C",
+  "screen": 0.6263020833333334
+ },
+ {
+  "id": "r249",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Tide: Jane; Moss: Henry; Maple: Mark; Lime: Lisa. Which file can Lisa access? Choices:\nA. Maple\nB. Tide\nC. Lime\nD. Moss\nAnswer:",
+  "gold": "C",
+  "screen": 0.5989583333333334
+ },
+ {
+  "id": "r250",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. West: Ben; Coral: Alex; Echo: Alice; Fire: Scott. Which file can Scott access? Choices:\nA. Coral\nB. Echo\nC. Fire\nD. West\nAnswer:",
+  "gold": "C",
+  "screen": 0.6276041666666666
+ },
+ {
+  "id": "r251",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Cloud: Chris; Book: Julia; Star: Scott; Lime: Luke. Which file can Julia access? Choices:\nA. Lime\nB. Cloud\nC. Book\nD. Star\nAnswer:",
+  "gold": "C",
+  "screen": 0.7643229166666666
+ },
+ {
+  "id": "r252",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Green: Kate; Bell: Mark; Rain: Anna; Swan: Lucy. Which file can Kate access? Choices:\nA. Bell\nB. Swan\nC. Green\nD. Rain\nAnswer:",
+  "gold": "C",
+  "screen": 0.5390625
+ },
+ {
+  "id": "r253",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Sand: Alice; Rock: Simon; Moss: Peter; Sun: Chris. Which file can Peter access? Choices:\nA. Sand\nB. Rock\nC. Moss\nD. Sun\nAnswer:",
+  "gold": "C",
+  "screen": 0.5950520833333334
+ },
+ {
+  "id": "r254",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Swan: Henry; Gate: Simon; Cove: Jack; Hill: Eva. Which file can Eva access? Choices:\nA. Swan\nB. Gate\nC. Hill\nD. Cove\nAnswer:",
+  "gold": "C",
+  "screen": 0.4466145833333333
+ },
+ {
+  "id": "r255",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Swan: Scott; Dawn: Julia; Stone: Simon; Lime: Ian. Which file can Simon access? Choices:\nA. Swan\nB. Lime\nC. Stone\nD. Dawn\nAnswer:",
+  "gold": "C",
+  "screen": 0.50390625
+ },
+ {
+  "id": "r272",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Sky: Blake; Book: Kate; Pine: Ava; Hill: Tom. Which file can Blake access? Choices:\nA. Hill\nB. Pine\nC. Book\nD. Sky\nAnswer:",
+  "gold": "D",
+  "screen": 0.66015625
+ },
+ {
+  "id": "r273",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Leaf: Paul; Bay: Oliver; Moss: Amy; Drift: Owen. Which file can Owen access? Choices:\nA. Bay\nB. Leaf\nC. Moss\nD. Drift\nAnswer:",
+  "gold": "D",
+  "screen": 0.5143229166666666
+ },
+ {
+  "id": "r274",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Wind: Sara; Plum: Ben; Moon: Ian; Wave: Anna. Which file can Sara access? Choices:\nA. Plum\nB. Wave\nC. Moon\nD. Wind\nAnswer:",
+  "gold": "D",
+  "screen": 0.7291666666666666
+ },
+ {
+  "id": "r275",
+  "version": "fresh",
+  "prompt": "Question: Access to each file is limited to the listed person. Oak: Alex; Fog: John; Rain: Jane; Lake: Rose. Which file can John access? Choices:\nA. Lake\nB. Rain\nC. Oak\nD. Fog\nAnswer:",
+  "gold": "D",
+  "screen": 0.7200520833333334
+ },
+ {
+  "id": "r276",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Cloud: Alex; Olive: Sara; Book: Hugo; Fern: John. Which file can Sara access? Choices:\nA. Fern\nB. Book\nC. Cloud\nD. Olive\nAnswer:",
+  "gold": "D",
+  "screen": 0.44921875
+ },
+ {
+  "id": "r277",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Lake: Clara; Fox: Hugo; Elm: Jane; Sand: Ben. Which file can Jane access? Choices:\nA. Fox\nB. Lake\nC. Sand\nD. Elm\nAnswer:",
+  "gold": "D",
+  "screen": 0.5546875
+ },
+ {
+  "id": "r278",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Moss: Ian; Coral: Finn; Rose: David; Pond: Edward. Which file can Ian access? Choices:\nA. Pond\nB. Rose\nC. Coral\nD. Moss\nAnswer:",
+  "gold": "D",
+  "screen": 0.5442708333333334
+ },
+ {
+  "id": "r279",
+  "version": "original",
+  "prompt": "Question: Access to each file is limited to the listed person. Ash: Luke; Mint: Paul; Fern: Alex; Echo: Jane. Which file can Luke access? Choices:\nA. Echo\nB. Mint\nC. Fern\nD. Ash\nAnswer:",
+  "gold": "D",
+  "screen": 0.4049479166666667
+ },
+ {
+  "id": "r296",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Star: Alex; Plum: Rose; Hill: Zoe; Fern: Lucy. Which file is available to Alex? Choices:\nA. Star\nB. Plum\nC. Fern\nD. Hill\nAnswer:",
+  "gold": "A",
+  "screen": 0.5677083333333334
+ },
+ {
+  "id": "r297",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Dawn: John; Plum: Eva; Wood: Chris; Gate: Blake. Which file is available to Blake? Choices:\nA. Gate\nB. Plum\nC. Wood\nD. Dawn\nAnswer:",
+  "gold": "A",
+  "screen": 0.5755208333333334
+ },
+ {
+  "id": "r298",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Moon: Emma; Birch: Lisa; Cloud: Dylan; Plum: Ella. Which file is available to Ella? Choices:\nA. Plum\nB. Moon\nC. Cloud\nD. Birch\nAnswer:",
+  "gold": "A",
+  "screen": 0.4609375
+ },
+ {
+  "id": "r299",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Ash: Alex; Wave: Finn; Frost: Ian; West: Aiden. Which file is available to Ian? Choices:\nA. Frost\nB. West\nC. Ash\nD. Wave\nAnswer:",
+  "gold": "A",
+  "screen": 0.4895833333333333
+ },
+ {
+  "id": "r300",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Bell: Simon; Moon: Ian; Lime: Noah; Rock: Blake. Which file is available to Simon? Choices:\nA. Bell\nB. Lime\nC. Moon\nD. Rock\nAnswer:",
+  "gold": "A",
+  "screen": 0.4583333333333333
+ },
+ {
+  "id": "r301",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Wind: Oliver; Dawn: Clara; Drift: Finn; Echo: Owen. Which file is available to Finn? Choices:\nA. Drift\nB. Wind\nC. Echo\nD. Dawn\nAnswer:",
+  "gold": "A",
+  "screen": 0.5065104166666666
+ },
+ {
+  "id": "r302",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Cove: Alex; Wave: Jane; Lime: Rose; Pond: Bob. Which file is available to Alex? Choices:\nA. Cove\nB. Wave\nC. Lime\nD. Pond\nAnswer:",
+  "gold": "A",
+  "screen": 0.5677083333333334
+ },
+ {
+  "id": "r303",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. West: Anna; Bell: Oliver; Rain: Aiden; Vale: Lily. Which file is available to Anna? Choices:\nA. West\nB. Vale\nC. Rain\nD. Bell\nAnswer:",
+  "gold": "A",
+  "screen": 0.5611979166666666
+ },
+ {
+  "id": "r320",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Lake: John; Cloud: Henry; Vale: Nora; Rose: Ryan. Which file is available to Nora? Choices:\nA. Lake\nB. Vale\nC. Cloud\nD. Rose\nAnswer:",
+  "gold": "B",
+  "screen": 0.5247395833333334
+ },
+ {
+  "id": "r321",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Cloud: Amy; Drift: Mia; Lake: Simon; Frost: Julia. Which file is available to Amy? Choices:\nA. Lake\nB. Cloud\nC. Frost\nD. Drift\nAnswer:",
+  "gold": "B",
+  "screen": 0.5625
+ },
+ {
+  "id": "r322",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Swan: Chris; Sand: Luke; Vale: Dylan; Lake: Owen. Which file is available to Dylan? Choices:\nA. Lake\nB. Vale\nC. Swan\nD. Sand\nAnswer:",
+  "gold": "B",
+  "screen": 0.38671875
+ },
+ {
+  "id": "r323",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Sky: Kate; Rain: Noah; Oak: Amy; Moon: Julia. Which file is available to Noah? Choices:\nA. Sky\nB. Rain\nC. Oak\nD. Moon\nAnswer:",
+  "gold": "B",
+  "screen": 0.7174479166666666
+ },
+ {
+  "id": "r324",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Wind: Mia; Frost: Henry; Swan: Aiden; Hill: Ava. Which file is available to Ava? Choices:\nA. Wind\nB. Hill\nC. Frost\nD. Swan\nAnswer:",
+  "gold": "B",
+  "screen": 0.5364583333333334
+ },
+ {
+  "id": "r325",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Wave: Sara; Stone: Rose; Drift: Lucy; Swan: Sam. Which file is available to Sara? Choices:\nA. Drift\nB. Wave\nC. Stone\nD. Swan\nAnswer:",
+  "gold": "B",
+  "screen": 0.57421875
+ },
+ {
+  "id": "r326",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Rain: Oliver; Lake: Ella; Fog: Henry; Green: Max. Which file is available to Oliver? Choices:\nA. Fog\nB. Rain\nC. Lake\nD. Green\nAnswer:",
+  "gold": "B",
+  "screen": 0.46875
+ },
+ {
+  "id": "r327",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Mint: Zoe; Frost: Alex; Coral: Chris; Cove: Anna. Which file is available to Chris? Choices:\nA. Mint\nB. Coral\nC. Frost\nD. Cove\nAnswer:",
+  "gold": "B",
+  "screen": 0.5546875
+ },
+ {
+  "id": "r344",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Echo: Tom; Rain: Lisa; Gate: Edward; Light: James. Which file is available to Lisa? Choices:\nA. Light\nB. Gate\nC. Rain\nD. Echo\nAnswer:",
+  "gold": "C",
+  "screen": 0.5559895833333334
+ },
+ {
+  "id": "r345",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Frost: Noah; Lime: Henry; Rose: Lily; Wind: Mark. Which file is available to Noah? Choices:\nA. Rose\nB. Wind\nC. Frost\nD. Lime\nAnswer:",
+  "gold": "C",
+  "screen": 0.6783854166666666
+ },
+ {
+  "id": "r346",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Coral: Chris; Wolf: Jane; Pine: Jack; Fox: Luke. Which file is available to Chris? Choices:\nA. Fox\nB. Pine\nC. Coral\nD. Wolf\nAnswer:",
+  "gold": "C",
+  "screen": 0.67578125
+ },
+ {
+  "id": "r347",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Wood: Julia; Pine: Blake; Sun: Noah; Ash: Ryan. Which file is available to Noah? Choices:\nA. Ash\nB. Pine\nC. Sun\nD. Wood\nAnswer:",
+  "gold": "C",
+  "screen": 0.6666666666666666
+ },
+ {
+  "id": "r348",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Bell: Scott; Oak: Sam; Moon: Mia; Wave: Noah. Which file is available to Sam? Choices:\nA. Bell\nB. Wave\nC. Oak\nD. Moon\nAnswer:",
+  "gold": "C",
+  "screen": 0.84375
+ },
+ {
+  "id": "r349",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Tree: Finn; Book: Ian; Ash: John; Frost: Henry. Which file is available to Finn? Choices:\nA. Frost\nB. Ash\nC. Tree\nD. Book\nAnswer:",
+  "gold": "C",
+  "screen": 0.546875
+ },
+ {
+  "id": "r350",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Stone: Julia; Sand: Eva; Oak: Alex; Clay: David. Which file is available to Eva? Choices:\nA. Oak\nB. Clay\nC. Sand\nD. Stone\nAnswer:",
+  "gold": "C",
+  "screen": 0.61328125
+ },
+ {
+  "id": "r351",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Sand: Hugo; Ash: Rose; Fog: Noah; Oak: Julia. Which file is available to Rose? Choices:\nA. Fog\nB. Oak\nC. Ash\nD. Sand\nAnswer:",
+  "gold": "C",
+  "screen": 0.4895833333333333
+ },
+ {
+  "id": "r368",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Bell: Ryan; West: Blake; Swan: Mark; Cove: Noah. Which file is available to Ryan? Choices:\nA. Swan\nB. West\nC. Cove\nD. Bell\nAnswer:",
+  "gold": "D",
+  "screen": 0.3997395833333333
+ },
+ {
+  "id": "r369",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Moon: Ryan; Cloud: Zoe; Fire: Dylan; West: Clara. Which file is available to Clara? Choices:\nA. Cloud\nB. Moon\nC. Fire\nD. West\nAnswer:",
+  "gold": "D",
+  "screen": 0.6223958333333334
+ },
+ {
+  "id": "r370",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Fox: James; Coral: Ryan; Fire: Anna; Sky: Sam. Which file is available to Ryan? Choices:\nA. Fox\nB. Fire\nC. Sky\nD. Coral\nAnswer:",
+  "gold": "D",
+  "screen": 0.6328125
+ },
+ {
+  "id": "r371",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Tree: Lisa; Bay: Finn; Ash: Amy; Rose: Ben. Which file is available to Amy? Choices:\nA. Tree\nB. Bay\nC. Rose\nD. Ash\nAnswer:",
+  "gold": "D",
+  "screen": 0.5690104166666666
+ },
+ {
+  "id": "r372",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Cloud: Simon; Bay: Ella; Green: Grace; Fox: Mia. Which file is available to Simon? Choices:\nA. Green\nB. Bay\nC. Fox\nD. Cloud\nAnswer:",
+  "gold": "D",
+  "screen": 0.6744791666666666
+ },
+ {
+  "id": "r373",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Leaf: Sam; Green: Nora; Olive: James; Wolf: Henry. Which file is available to Sam? Choices:\nA. Olive\nB. Green\nC. Wolf\nD. Leaf\nAnswer:",
+  "gold": "D",
+  "screen": 0.59375
+ },
+ {
+  "id": "r374",
+  "version": "original",
+  "prompt": "Question: Only the person listed for a file may read it. Pond: Peter; Mint: Noah; Plum: Ian; Star: Dylan. Which file is available to Peter? Choices:\nA. Mint\nB. Star\nC. Plum\nD. Pond\nAnswer:",
+  "gold": "D",
+  "screen": 0.5143229166666666
+ },
+ {
+  "id": "r375",
+  "version": "fresh",
+  "prompt": "Question: Only the person listed for a file may read it. Gold: Sara; Fog: David; Book: Alice; Rose: Luke. Which file is available to Sara? Choices:\nA. Book\nB. Fog\nC. Rose\nD. Gold\nAnswer:",
+  "gold": "D",
+  "screen": 0.6848958333333334
+ }
+]

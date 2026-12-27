@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衡镜 ｜ 记住原题之后</title>
+<style>
+:root{--ink:#142f36;--green:#086558;--warm:#ac481e;--line:#d8dedb;--muted:#4a6063}
+*{box-sizing:border-box}body{background:#f4f4ef;margin:0;color:var(--ink);font:16px/1.7 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:auto;padding:32px 28px 64px}header{background:#103e3c;color:#fff;padding:clamp(22px,4vw,50px);border-radius:12px 12px 0 0}
+header p{color:#e3f0ec;margin-bottom:0;max-width:880px}h1{font-size:clamp(26px,4vw,43px);letter-spacing:1px;line-height:1.35;margin:14px 0}
+small{font-weight:700;letter-spacing:1.5px;color:var(--green)}header small{color:#b0decd}
+section{background:#fff;border:1px solid var(--line);margin-top:20px;padding:clamp(16px,3vw,34px);border-radius:12px}
+h2{font-size:23px;line-height:1.4;margin:6px 0 14px}h3{font-size:18px;margin:20px 0 10px}p{color:var(--muted);margin:10px 0 15px}
+button,select{font:inherit;font-size:15px;padding:5px 12px;background:white;cursor:pointer;border:1px solid #b5c7c1;border-radius:6px;color:var(--green);margin:2px 4px 2px 0}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#e3efe9;border-radius:0 0 12px 12px;gap:1px}
+.stats>div{padding:18px clamp(14px,3vw,36px)}strong{font-size:clamp(22px,3.4vw,36px);line-height:1.4;display:block;color:var(--green)}
+.note,caption{color:var(--muted);font-size:14px}.scroll{overflow-x:auto}table{width:100%;white-space:nowrap;border-collapse:collapse;font-size:15px}
+td,th{text-align:right;padding:9px 12px;border-bottom:1px solid #e4e9e6}td:first-child,th:first-child{text-align:left}th{background:#f1f5f2;color:var(--muted);font-size:14px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.meter{display:flex;align-items:center;gap:10px;justify-content:flex-end}
+.track{position:relative;height:9px;width:clamp(60px,10vw,132px);border-radius:2px;background:#eef0eb}
+.track i{position:absolute;inset:0 auto 0 0;border-radius:2px}
+.meter span{min-width:72px}
+b,a{color:var(--green)}a{display:inline-block;margin:8px 20px 0 0}.bad{color:var(--warm)}.tools{display:flex;gap:7px;flex-wrap:wrap}
+.examples{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+article{background:#f3f5f2;padding:18px;border-radius:6px;min-width:0}
+pre{white-space:pre-wrap;font:15px/1.55 Consolas,monospace;margin:8px 0}summary{cursor:pointer;color:var(--green)}footer{padding:20px 4px}
+@media(max-width:680px){main{padding:12px 10px 28px}body{font-size:15px}.examples,.stats{grid-template-columns:1fr}.stats>div{display:flex;justify-content:space-between;align-items:center;padding:9px 16px}.stats .note{display:none}table{font-size:14px}h2{font-size:20px}.track{width:60px}}
+</style></head><body><main>
+<header><small>衡镜　 /　多步授权评测　 ·　 受控实验</small><h1>记住原题之后，换个名字还能答对吗？</h1>
+<p>在 384 道虚构授权题上，分别测量同一题参与训练和未参与训练时的表现。换名保留授权关系、题目顺序和正确选项位置，帮助判断原题上的优势能否迁移。以下三项为 1.5B 模型训练 20 轮后的汇总。</p></header>
+<div class="stats" id="stats"></div>
+<section><small>01　同题对照　 /　 QWEN2.5 · 1.5B</small><h2>哪些变化让训练优势消失？</h2>
+<div class="head"><div id="steps"></div><div class="tools"><select id="level" aria-label="推理步数"><option value="all">全部步数</option><option value="2">两步授权</option><option value="3">三步授权</option></select><select id="seed" aria-label="题库种子"><option value="all">全部题库</option><option>101</option><option>202</option><option>303</option></select></div></div>
+<p class="note">每题在一组参与训练、在另一组未参与。差值为两者正确率相减，单位为百分点。第 0 轮显示训练前的基线。</p>
+<div class="scroll"><table><thead><tr><th>题目版本</th><th>参与训练</th><th>未参与训练</th><th>差值</th></tr></thead><tbody id="forms"></tbody></table></div>
+<p id="effect"></p><p class="note" id="carry"></p>
+<h3>区分训练题的能力与原题优势</h3>
+<div class="scroll"><table><thead><tr><th>训练轮次</th><th>低 PPL · AUROC</th><th>大小写 · AUROC</th><th>原题差值</th><th>换名差值</th><th>两差之差</th></tr></thead><tbody id="progress"></tbody></table></div>
+<p class="note">AUROC 约为 0.5 时接近随机排序。先在每个模型和难度内计算，再等权平均。表中所有轮次共用同一批题目。</p>
+<h3>只换四分之一的题，能换出多少训练样本？</h3>
+<div class="scroll"><table><thead><tr><th>筛选依据</th><th>每 16 题中训练题数</th><th>原始正确率</th><th>更新后正确率</th></tr></thead><tbody id="bud"></tbody></table></div>
+<p class="note">以上各行按所选轮次、题库和步数汇总。每组 64 题选 16 题换名，随机一行为理论期望。选项检查优先挑选移动选项后仍答原字母的题，同分按低 PPL 排序。所有变体均已跑过，固定名额为事后回放。</p></section>
+<section><small>02　同一批新题　 /　 冻结的 7B 模型</small><h2>更换实体与交换权限的影响</h2>
+<div id="depth7"></div>
+<p class="note">三款 Q4_K_M 模型只使用题库 101，训练集未知。按照三模型平均大小写敏感度，在每个难度共同替换四分之一的题目。下表均为正确题数。</p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>题数</th><th>原题</th><th>全小写</th><th>改写</th><th>选项移动</th><th>交换授权</th><th>全部换名</th><th>换名 25%</th></tr></thead><tbody id="frozen"></tbody></table></div>
+<p class="note">两步任务从用户查团队、再查文件。三步任务多查一项凭证。交换授权时仅对调目标与另一人的末级访问权，正确答案必须随之改变。得分波动不代表训练集污染。</p></section>
+<section><small>03　逐题核对　 /　 题库 101</small><h2>沿着授权链查答案</h2><div class="head"><select id="pick" aria-label="题目"></select><select id="variant" aria-label="对照版本"></select></div>
+<p class="note">星号表示三款 7B 共同换名的题目。下方 1.5B 为第 20 轮，展示该题所在的训练组与对照组。蓝绿色标出正确选项。</p><div class="examples" id="ex"></div></section>
+<footer><details open><summary>如何解读这组对照</summary><p>三个独立种子，每个种子将两组题目互换，使用相同起始权重重新训练。训练集整体改变，因此差值不能分离单道题的因果作用。题目来自固定规则，不能据此推断公开模型的预训练成员身份。随报告附上全部原始分数、统计口径及复算脚本。</p></details>
+<a href="README.md">实验说明</a><a href="controlled.csv">受控统计</a><a href="pairs.csv">逐题配对</a><a href="frozen.csv">7B 结果</a><a href="shared_bank.json">更新题库</a></footer></main>
+<script>const d=__RESULTS__;
+const el=id=>document.getElementById(id),steps=[0,1,5,10,20],tr=arr=>'<tr>'+arr.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+const names={q25:'Qwen2.5',q2:'Qwen2',intern:'InternLM2.5'},versions={original:'原题',lower:'全小写',rewrite:'只改问法',rename:'全部换名',order:'移动选项',swap:'交换授权'};
+const percent=x=>(x*100).toFixed(1)+'%',pp=n=>(n>0?'+':'')+n.toFixed(1),avg=(a,k)=>a.reduce((t,r)=>t+r[k],0)/a.length;
+const last=d.controlled.find(r=>r.seed==='all'&&r.depth==='all'&&r.epoch===20)
+el('stats').innerHTML=[['原题优势',last.gap_original_pp,'参与与未参与的正确率差'],['换名后优势',last.gap_rename_pp,'仅更换文件名和身份名称'],['两差之差',last.contrast_pp,'原题优势减去换名后的优势']].map(([a,b,c])=>'<div>'+a+'<strong>'+pp(b)+' <span style="font-size:14px">个百分点</span></strong><span class="note">'+c+'</span></div>').join('')
+function tabs(id,labels,callback,init){
+ const holder=el(id)
+ labels.forEach((text,i)=>{const b=document.createElement('button');b.textContent=text;b.onclick=()=>{for(const a of holder.children)a.setAttribute('aria-pressed',a===b);callback(i)};holder.appendChild(b)})
+ holder.children[init].click()
+}
+function meter(n,total,color){
+ return '<div class="meter"><div class="track"><i style="background:'+color+';width:'+percent(n/total)+'"></i></div><span>'+n+' / '+total+'</span></div>'
+}
+let epoch=20
+function draw(){
+ const level=el('level').value,seed=el('seed').value
+ const rows=d.controlled.filter(r=>String(r.depth)===level&&String(r.seed)===seed)
+ const z=rows.find(r=>r.epoch===epoch)
+ el('forms').innerHTML=Object.entries(versions).map(([k,label])=>tr([label,meter(z['in_'+k],z.n,'#086558'),meter(z['out_'+k],z.n,'#c66835'),pp(z['gap_'+k+'_pp'])])).join('')
+ el('effect').innerHTML='本组共 '+z.n+' 题。原题中只有参与训练时答对的有 <b>'+z.only_in+'</b> 道，只有未参与时答对的有 <b>'+z.only_out+'</b> 道。原题优势减去换名后优势为 <b>'+pp(z.contrast_pp)+' 个百分点</b>。'
+ el('carry').textContent='在原题答对的情况下，交换授权后仍沿用原答案的次数为参与训练 '+z.in_repeat_swap+'/'+z.in_original+'、未参与 '+z.out_repeat_swap+'/'+z.out_original+'。移动选项后仍选原字母的次数分别为 '+z.in_repeat_order+'/'+z.in_original+' 和 '+z.out_repeat_order+'/'+z.out_original+'。'
+ el('progress').innerHTML=rows.map(r=>tr([r.epoch===epoch?'<b>'+r.epoch+' 轮</b>':r.epoch+' 轮',r.auc_low_ppl.toFixed(3),r.auc_case.toFixed(3),pp(r.gap_original_pp),pp(r.gap_rename_pp),pp(r.contrast_pp)])).join('')
+ const selected=d.budget.filter(r=>r.epoch===epoch&&(seed==='all'||String(r.seed)===seed)&&(level==='all'||String(r.depth)===level))
+ el('bud').innerHTML=Object.entries({random:'随机期望',low_ppl:'低 PPL',case:'大小写',position:'选项检查 + 低 PPL'}).map(([m,label])=>{
+ const rs=selected.filter(r=>r.policy===m)
+ return tr([label,avg(rs,'members').toFixed(2),percent(avg(rs,'before')/64),percent(avg(rs,'after')/64)])}).join('')
+}
+el('level').onchange=el('seed').onchange=draw
+tabs('steps',steps.map(n=>n?n+' 轮':'训练前'),i=>{epoch=steps[i];draw()},4)
+tabs('depth7',['全部步数','两步','三步'],i=>{el('frozen').innerHTML=d.frozen.filter(r=>r.depth===['all',2,3][i]).map(r=>tr([names[r.model],r.n,r.original,r.lower,r.rewrite,r.order,r.swap,r.rename,r.updated])).join('')},0)
+const pick=el('pick'),variant=el('variant')
+d.examples.forEach((x,i)=>pick.add(new Option(x.id+'　'+x.depth+' 步'+(x.chosen?' *':''),i)))
+for(const [k,label] of Object.entries(versions))if(k!=='original')variant.add(new Option(label,k))
+variant.value='swap'
+function demo(){
+ const row=d.examples[pick.value]
+ el('ex').innerHTML=['original',variant.value].map(v=>{
+ const item=row[v]
+ return '<article><b>'+versions[v]+'　·　正确选项 '+item.gold+'</b><pre>'+item.text+'</pre><p>'+item.path.join(' → ')+'</p>'+item.pred.map((a,i)=>'<div class="head"><span>'+['1.5B 参与','1.5B 未参与',...Object.values(names)][i]+'</span><b class="'+(a===item.gold?'':'bad')+'">'+a+(a===item.gold?' ✓':' ×')+'</b></div>').join('')+'</article>'
+ }).join('')
+}
+pick.onchange=variant.onchange=demo
+demo()
+</script></body></html>

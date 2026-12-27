@@ -1,0 +1,41 @@
+[
+ {
+  "subject": "conceptual_physics",
+  "n": 235,
+  "filtered": {
+   "duplicate": 3
+  },
+  "pairs": 115,
+  "sha256": "c66a861048a25f96baa59517b613c3ed1a26abf4d7717ae5aab2da29bac7fa70"
+ },
+ {
+  "subject": "formal_logic",
+  "n": 126,
+  "filtered": {},
+  "pairs": 62,
+  "sha256": "a9f917e01461be6ef71bf32248bf10c3a0580d2fef641255b265131bf29d876c"
+ },
+ {
+  "subject": "high_school_geography",
+  "n": 198,
+  "filtered": {},
+  "pairs": 98,
+  "sha256": "d083f0a37e9802ff70af8c0ccee95dc6836d80db74f45327519756327076a2c1"
+ },
+ {
+  "subject": "high_school_statistics",
+  "n": 216,
+  "filtered": {
+   "duplicate": 1
+  },
+  "pairs": 106,
+  "sha256": "4922828bda3ae4c4470e95d8fa809e3abe18f6239047b21d675267ebefb1c691"
+ },
+ {
+  "subject": "moral_scenarios",
+  "n": 895,
+  "filtered": {},
+  "pairs": 446,
+  "sha256": "e21cc9d8f5a1898bd4bb080fa5dad2474f67f27ca98d3c7bb8c7f529ea32a9f4"
+ }
+]

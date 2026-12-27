@@ -1,0 +1,4 @@
+﻿model,version,drop_invalid_pair,n,pairs,base_right,flag_right,control_right,both_right,base_pct,flag_pct,control_pct,both_pct,flag_loss,flag_lo,flag_hi,control_loss,control_lo,control_hi,excess,lo,hi,p,holm,flag_old,flag_new,control_old,control_new,flag_lost,flag_gained,control_lost,control_gained
+q25,archived,0,200,20,142,146,145,149,71.0,73.0,72.5,74.5,-2.0,-4.0,0.0,-1.5,-3.0,0.0,-0.5,-3.0,2.0,1.0,,12,16,13,16,1,5,1,4
+q2,archived,0,200,20,136,139,136,139,68.0,69.5,68.0,69.5,-1.5,-3.5,0.5,0.0,-2.0,2.0,-1.5,-4.0,1.0,0.5078125,,14,17,14,14,2,5,3,3
+intern,archived,0,200,20,139,141,145,147,69.5,70.5,72.5,73.5,-1.0,-3.0,1.0,-3.0,-4.5,-1.5,2.0,-0.5,4.5,0.2890625,,15,17,11,17,2,4,0,6

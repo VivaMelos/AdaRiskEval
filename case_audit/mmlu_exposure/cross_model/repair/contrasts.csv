@@ -1,0 +1,16 @@
+﻿model,first,second,delta,lo,hi
+q25,PCQ,random,3.175,-0.8003125,7.588125
+q25,PCQ,matched,6.2026508,2.76091865,10.09768947
+q25,PCQ,PC,7.5,4.0,11.5
+q25,PCQ_top,PC_top,0.5,-1.5,2.5
+q25,PCQ_rotated,PCQ,1.75,-1.25,4.75
+q2,PCQ,random,3.5625,-1.238125,8.5253125
+q2,PCQ,matched,7.84173197,3.60628751,12.2471882
+q2,PCQ,PC,10.0,5.5,14.5
+q2,PCQ_top,PC_top,0.5,-2.5,3.5
+q2,PCQ_rotated,PCQ,4.5,0.75,8.375
+intern,PCQ,random,5.7,0.8621875,10.575
+intern,PCQ,matched,10.06506354,6.5587967,13.82722535
+intern,PCQ,PC,2.0,-1.0,5.0
+intern,PCQ_top,PC_top,1.0,-1.0,3.5
+intern,PCQ_rotated,PCQ,-0.125,-4.5,4.25

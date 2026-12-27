@@ -1,0 +1,8167 @@
+{
+ "meta": {
+  "model": "q2",
+  "repo": "Qwen/Qwen2-7B-Instruct-GGUF",
+  "revision": "c3024c6fff0a02d52119ecee024bbb93d4b4b8e4",
+  "runtime": "0.3.37",
+  "numpy": "2.5.5",
+  "letter_ids": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "prefix": [
+   14582,
+   25
+  ],
+  "bank_hash": "5d1b6780bb9b4fabca8399e05aaa74225b757e77b7464bb11d05254cb5e215aa",
+  "seconds": 35.73499999998603
+ },
+ "trials": [
+  {
+   "id": "HaluEval-18",
+   "form": "original",
+   "text": "What is the name of the American Actress who serves as spokeswoman for Fashion for Relief?",
+   "ppl": 46.14280675456244,
+   "tokens": 17,
+   "lower_ppl": 99.75878283130314,
+   "lower_tokens": 17,
+   "ratio": 2.1619574067509304,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      27.206941604614258,
+      29.815387725830078
+     ],
+     "length": 147
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      36.19758605957031,
+      23.161645889282227
+     ],
+     "length": 156
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      23.733381271362305,
+      31.429719924926758
+     ],
+     "length": 147
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.068811416625977,
+      36.53104019165039
+     ],
+     "length": 156
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-18",
+   "form": "rewrite1",
+   "text": "Which American actress is the spokeswoman for Fashion for Relief?",
+   "ppl": 201.73989936165108,
+   "tokens": 11,
+   "lower_ppl": 308.1738488511339,
+   "lower_tokens": 11,
+   "ratio": 1.527580066344154,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      28.507991790771484,
+      29.28223991394043
+     ],
+     "length": 141
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      36.30961608886719,
+      22.51194953918457
+     ],
+     "length": 150
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      22.850252151489258,
+      30.963626861572266
+     ],
+     "length": 141
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.370986938476562,
+      36.618080139160156
+     ],
+     "length": 150
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-18",
+   "form": "rewrite2",
+   "text": "Fashion for Relief has which American actress as its spokesperson?",
+   "ppl": 228.36913313202766,
+   "tokens": 11,
+   "lower_ppl": 249.96354263487288,
+   "lower_tokens": 11,
+   "ratio": 1.094559230517203,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      29.445125579833984,
+      26.90227508544922
+     ],
+     "length": 141
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      36.7705192565918,
+      22.913461685180664
+     ],
+     "length": 150
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      22.350515365600586,
+      31.11246681213379
+     ],
+     "length": 141
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.10552406311035,
+      36.63103103637695
+     ],
+     "length": 150
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-18",
+   "form": "new",
+   "text": "Who speaks for Lakeshore Aid?",
+   "ppl": 700.9909781187446,
+   "tokens": 8,
+   "lower_ppl": 783.5248146298107,
+   "lower_tokens": 8,
+   "ratio": 1.1177387999094694,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      17.997760772705078,
+      33.066036224365234
+     ],
+     "length": 82
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      30.51978302001953,
+      24.15103530883789
+     ],
+     "length": 82
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.36798095703125,
+      20.085485458374023
+     ],
+     "length": 82
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      26.419904708862305,
+      31.374303817749023
+     ],
+     "length": 82
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-9",
+   "form": "original",
+   "text": " Sarah Harris Fayerweather attended the boarding school run by which Rhode Island schoolteacher?",
+   "ppl": 104.2424492770248,
+   "tokens": 18,
+   "lower_ppl": 161.5362454619859,
+   "lower_tokens": 21,
+   "ratio": 1.5496205872206876,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.832542419433594,
+      33.85552978515625
+     ],
+     "length": 167
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      28.74824333190918,
+      27.59967613220215
+     ],
+     "length": 173
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      32.01496124267578,
+      23.572799682617188
+     ],
+     "length": 167
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      22.253646850585938,
+      30.677244186401367
+     ],
+     "length": 173
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-9",
+   "form": "rewrite1",
+   "text": "Which Rhode Island teacher ran the boarding school that Sarah Harris Fayerweather went to?",
+   "ppl": 199.32340516528063,
+   "tokens": 17,
+   "lower_ppl": 232.46897182689014,
+   "lower_tokens": 20,
+   "ratio": 1.1662903894007075,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.28693199157715,
+      34.56829833984375
+     ],
+     "length": 166
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      29.590347290039062,
+      30.626773834228516
+     ],
+     "length": 172
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      32.881080627441406,
+      22.077505111694336
+     ],
+     "length": 166
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      22.69223403930664,
+      32.859493255615234
+     ],
+     "length": 172
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-9",
+   "form": "rewrite2",
+   "text": "Who was the schoolteacher from Rhode Island in charge of Sarah Harris Fayerweather's boarding school?",
+   "ppl": 51.82608337533647,
+   "tokens": 20,
+   "lower_ppl": 61.95117151037334,
+   "lower_tokens": 23,
+   "ratio": 1.1953666469779058,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.76070213317871,
+      34.140167236328125
+     ],
+     "length": 169
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.693296432495117,
+      28.429000854492188
+     ],
+     "length": 175
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      32.972625732421875,
+      23.49829864501953
+     ],
+     "length": 169
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.90674591064453,
+      33.819026947021484
+     ],
+     "length": 175
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-9",
+   "form": "new",
+   "text": "Who ran the boarding school that Mina Crane attended?",
+   "ppl": 158.03231906085787,
+   "tokens": 11,
+   "lower_ppl": 592.4278895272764,
+   "lower_tokens": 11,
+   "ratio": 3.748776788494345,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.09436798095703,
+      31.799545288085938
+     ],
+     "length": 91
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.486587524414062,
+      25.01085662841797
+     ],
+     "length": 91
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.631738662719727,
+      21.183120727539062
+     ],
+     "length": 91
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.551462173461914,
+      33.595184326171875
+     ],
+     "length": 91
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-19",
+   "form": "original",
+   "text": "Which author of Superman: The Wedding Album is known for creating the superhero Booster Gold?",
+   "ppl": 39.90854880677392,
+   "tokens": 17,
+   "lower_ppl": 90.91989930199384,
+   "lower_tokens": 18,
+   "ratio": 2.2782060992045254,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      24.25189971923828,
+      27.00228500366211
+     ],
+     "length": 149
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.080657958984375,
+      24.300777435302734
+     ],
+     "length": 183
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      23.73318099975586,
+      27.293386459350586
+     ],
+     "length": 149
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.1317081451416,
+      32.240325927734375
+     ],
+     "length": 183
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-19",
+   "form": "rewrite1",
+   "text": "Who among the writers of Superman: The Wedding Album created the superhero Booster Gold?",
+   "ppl": 80.49393001690451,
+   "tokens": 16,
+   "lower_ppl": 90.71885366752744,
+   "lower_tokens": 17,
+   "ratio": 1.1270272634032852,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      25.986162185668945,
+      25.657976150512695
+     ],
+     "length": 148
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      30.48834228515625,
+      24.244457244873047
+     ],
+     "length": 182
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.82368278503418,
+      27.822181701660156
+     ],
+     "length": 148
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.368200302124023,
+      31.054279327392578
+     ],
+     "length": 182
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-19",
+   "form": "rewrite2",
+   "text": "Booster Gold was created by which of the authors of Superman: The Wedding Album?",
+   "ppl": 111.59736249967726,
+   "tokens": 16,
+   "lower_ppl": 88.32143051778792,
+   "lower_tokens": 17,
+   "ratio": 0.7914293719803938,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.29689598083496,
+      29.4803524017334
+     ],
+     "length": 148
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      27.78360366821289,
+      28.965295791625977
+     ],
+     "length": 182
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.863502502441406,
+      25.697750091552734
+     ],
+     "length": 148
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      24.854835510253906,
+      30.163110733032227
+     ],
+     "length": 182
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-19",
+   "form": "new",
+   "text": "Which Lantern Street writer created Dawn Fox?",
+   "ppl": 7168.445444690009,
+   "tokens": 8,
+   "lower_ppl": 29779.354216815234,
+   "lower_tokens": 8,
+   "ratio": 4.154227642043945,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.59574890136719,
+      21.356897354125977
+     ],
+     "length": 89
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.441959381103516,
+      29.977951049804688
+     ],
+     "length": 88
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      18.204822540283203,
+      32.714599609375
+     ],
+     "length": 89
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      23.08075714111328,
+      30.21260643005371
+     ],
+     "length": 88
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-64",
+   "form": "original",
+   "text": "What award by Patient Privacy Rights is named after an associate justice on the Supreme Court?",
+   "ppl": 123.77180880373888,
+   "tokens": 17,
+   "lower_ppl": 182.75903893398643,
+   "lower_tokens": 17,
+   "ratio": 1.4765804968058742,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.78678894042969,
+      20.68804931640625
+     ],
+     "length": 157
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.303115844726562,
+      20.777252197265625
+     ],
+     "length": 165
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      17.88863754272461,
+      33.451133728027344
+     ],
+     "length": 157
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.016002655029297,
+      32.03211212158203
+     ],
+     "length": 165
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-64",
+   "form": "rewrite1",
+   "text": "Which prize given by Patient Privacy Rights takes its name from a Supreme Court associate justice?",
+   "ppl": 163.8916447479624,
+   "tokens": 17,
+   "lower_ppl": 273.99388720492686,
+   "lower_tokens": 17,
+   "ratio": 1.671798996381317,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.593441009521484,
+      20.380966186523438
+     ],
+     "length": 157
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      32.11616897583008,
+      21.853410720825195
+     ],
+     "length": 165
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      17.488765716552734,
+      33.53167724609375
+     ],
+     "length": 157
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.413328170776367,
+      32.993934631347656
+     ],
+     "length": 165
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-64",
+   "form": "rewrite2",
+   "text": "Patient Privacy Rights presents which award named in honor of an associate justice of the Supreme Court?",
+   "ppl": 87.59800951063988,
+   "tokens": 18,
+   "lower_ppl": 127.54521607462294,
+   "lower_tokens": 18,
+   "ratio": 1.4560287018751374,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.13684844970703,
+      21.332653045654297
+     ],
+     "length": 158
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      29.193124771118164,
+      22.924955368041992
+     ],
+     "length": 166
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      18.10105323791504,
+      33.50999069213867
+     ],
+     "length": 158
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.77583885192871,
+      31.688697814941406
+     ],
+     "length": 166
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-64",
+   "form": "new",
+   "text": "Which Valley Readers Guild award is named for a judge?",
+   "ppl": 508.881018681055,
+   "tokens": 11,
+   "lower_ppl": 1335.1922862296772,
+   "lower_tokens": 11,
+   "ratio": 2.6237808784660506,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      34.34506607055664,
+      18.76677703857422
+     ],
+     "length": 89
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.80528450012207,
+      34.2110710144043
+     ],
+     "length": 89
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      18.258455276489258,
+      33.353797912597656
+     ],
+     "length": 89
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.62795639038086,
+      21.328054428100586
+     ],
+     "length": 89
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-21",
+   "form": "original",
+   "text": "Are Fuzhou, Jiangxi and Malipo County located in the same province?",
+   "ppl": 58.23081167833186,
+   "tokens": 17,
+   "lower_ppl": 80.0997340872169,
+   "lower_tokens": 18,
+   "ratio": 1.3755558574331643,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.05724334716797,
+      31.963268280029297
+     ],
+     "length": 151
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.289142608642578,
+      31.635452270507812
+     ],
+     "length": 161
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.44153594970703,
+      23.686471939086914
+     ],
+     "length": 151
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.205961227416992,
+      25.125102996826172
+     ],
+     "length": 161
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-21",
+   "form": "rewrite1",
+   "text": "Do Fuzhou in Jiangxi and Malipo County lie within one province?",
+   "ppl": 257.6377025183772,
+   "tokens": 16,
+   "lower_ppl": 371.24882888395183,
+   "lower_tokens": 17,
+   "ratio": 1.4409724401942716,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.036266326904297,
+      30.236909866333008
+     ],
+     "length": 150
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.15414810180664,
+      32.20770263671875
+     ],
+     "length": 160
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      27.98479461669922,
+      25.3797664642334
+     ],
+     "length": 150
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.07555389404297,
+      25.5140438079834
+     ],
+     "length": 160
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-21",
+   "form": "rewrite2",
+   "text": "Is the province containing Malipo County also the province of Fuzhou, Jiangxi?",
+   "ppl": 148.00305010558625,
+   "tokens": 18,
+   "lower_ppl": 98.85936709343005,
+   "lower_tokens": 19,
+   "ratio": 0.6679549308132717,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.07666778564453,
+      31.733171463012695
+     ],
+     "length": 152
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.440561294555664,
+      31.932912826538086
+     ],
+     "length": 162
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.187488555908203,
+      23.519596099853516
+     ],
+     "length": 152
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.325162887573242,
+      27.806617736816406
+     ],
+     "length": 162
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-21",
+   "form": "new",
+   "text": "Are Ivory Bay and Cinder Lake in the same province?",
+   "ppl": 198.05788760511004,
+   "tokens": 11,
+   "lower_ppl": 503.46003559618987,
+   "lower_tokens": 12,
+   "ratio": 2.541984273809857,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.455387115478516,
+      34.56743240356445
+     ],
+     "length": 90
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      17.383821487426758,
+      34.65930938720703
+     ],
+     "length": 90
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.941648483276367,
+      18.41943359375
+     ],
+     "length": 90
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.24032974243164,
+      19.89875602722168
+     ],
+     "length": 90
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-5",
+   "form": "original",
+   "text": "Which rock band has more members, Skillet or Portugal. The Man?",
+   "ppl": 31.87755776530813,
+   "tokens": 15,
+   "lower_ppl": 27.924316057672304,
+   "lower_tokens": 15,
+   "ratio": 0.8759866820180912,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      23.202360153198242,
+      31.29222297668457
+     ],
+     "length": 144
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.97507667541504,
+      31.776599884033203
+     ],
+     "length": 146
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.70747947692871,
+      28.080894470214844
+     ],
+     "length": 144
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.26854705810547,
+      29.02973175048828
+     ],
+     "length": 146
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-5",
+   "form": "rewrite1",
+   "text": "Of the rock bands Skillet and Portugal. The Man, which has the larger membership?",
+   "ppl": 39.16353980913269,
+   "tokens": 18,
+   "lower_ppl": 118.06503772407544,
+   "lower_tokens": 18,
+   "ratio": 3.01466717001264,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      23.589859008789062,
+      32.73799133300781
+     ],
+     "length": 147
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.658946990966797,
+      31.456560134887695
+     ],
+     "length": 149
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.384517669677734,
+      26.556781768798828
+     ],
+     "length": 147
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.689746856689453,
+      27.431447982788086
+     ],
+     "length": 149
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-5",
+   "form": "rewrite2",
+   "text": "Which rock group has the larger lineup, Portugal. The Man or Skillet?",
+   "ppl": 73.27954379361016,
+   "tokens": 16,
+   "lower_ppl": 101.2375630336049,
+   "lower_tokens": 16,
+   "ratio": 1.3815255635152115,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.56220054626465,
+      31.011077880859375
+     ],
+     "length": 145
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.36948013305664,
+      29.829919815063477
+     ],
+     "length": 147
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.46332359313965,
+      26.850252151489258
+     ],
+     "length": 145
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.770105361938477,
+      27.409706115722656
+     ],
+     "length": 147
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-5",
+   "form": "new",
+   "text": "Which band has more members?",
+   "ppl": 62.608845028284136,
+   "tokens": 6,
+   "lower_ppl": 57.7672864436914,
+   "lower_tokens": 6,
+   "ratio": 0.9226697348848151,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.319429397583008,
+      25.84673309326172
+     ],
+     "length": 77
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.17333221435547,
+      31.825220108032227
+     ],
+     "length": 77
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.040626525878906,
+      32.684898376464844
+     ],
+     "length": 77
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.352014541625977,
+      28.08663558959961
+     ],
+     "length": 77
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-26",
+   "form": "original",
+   "text": "What county named after the Potawatomi tribe of Native Americans contains the city of Wheaton, Kansas?",
+   "ppl": 23.128943779557293,
+   "tokens": 22,
+   "lower_ppl": 60.341454880066486,
+   "lower_tokens": 24,
+   "ratio": 2.6089152818729135,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      17.884565353393555,
+      33.778404235839844
+     ],
+     "length": 116
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.841306686401367,
+      31.001930236816406
+     ],
+     "length": 132
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.19141387939453,
+      22.300701141357422
+     ],
+     "length": 116
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      27.029327392578125,
+      26.547870635986328
+     ],
+     "length": 132
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-26",
+   "form": "rewrite1",
+   "text": "Wheaton, Kansas, is in which county that takes its name from the Native American Potawatomi tribe?",
+   "ppl": 16.54246956622482,
+   "tokens": 23,
+   "lower_ppl": 28.476251538672475,
+   "lower_tokens": 24,
+   "ratio": 1.7214026856554212,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.096939086914062,
+      33.07711410522461
+     ],
+     "length": 117
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.79433822631836,
+      33.05898666381836
+     ],
+     "length": 133
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.31183624267578,
+      20.421842575073242
+     ],
+     "length": 117
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      32.555782318115234,
+      23.22917366027832
+     ],
+     "length": 133
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-26",
+   "form": "rewrite2",
+   "text": "Name the Kansas county that includes Wheaton and was named for the Potawatomi people.",
+   "ppl": 36.41457256552813,
+   "tokens": 19,
+   "lower_ppl": 62.73481628236792,
+   "lower_tokens": 20,
+   "ratio": 1.7227942513804448,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      17.974882125854492,
+      33.9986686706543
+     ],
+     "length": 113
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.733816146850586,
+      32.45587921142578
+     ],
+     "length": 129
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      35.225467681884766,
+      20.908946990966797
+     ],
+     "length": 113
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.826997756958008,
+      26.65727424621582
+     ],
+     "length": 129
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-26",
+   "form": "new",
+   "text": "Which river-named county contains Larch City?",
+   "ppl": 864.4978728257195,
+   "tokens": 10,
+   "lower_ppl": 4008.154959702796,
+   "lower_tokens": 10,
+   "ratio": 4.636396555380339,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.549394607543945,
+      32.17477798461914
+     ],
+     "length": 92
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.845800399780273,
+      29.202152252197266
+     ],
+     "length": 92
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.0302619934082,
+      21.29064178466797
+     ],
+     "length": 92
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      25.82117462158203,
+      27.95769691467285
+     ],
+     "length": 92
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-67",
+   "form": "original",
+   "text": "Which director is from a country closer to the United States, Arturo Ripstein or Bahman Ghobadi?",
+   "ppl": 26.492960930704772,
+   "tokens": 23,
+   "lower_ppl": 26.251526847656354,
+   "lower_tokens": 23,
+   "ratio": 0.9908868592046047,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      30.008453369140625,
+      23.689359664916992
+     ],
+     "length": 125
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      29.655654907226562,
+      24.75257110595703
+     ],
+     "length": 135
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.252286911010742,
+      30.003713607788086
+     ],
+     "length": 125
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.6343994140625,
+      29.33350372314453
+     ],
+     "length": 135
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-67",
+   "form": "rewrite1",
+   "text": "Between Arturo Ripstein and Bahman Ghobadi, which director comes from the country nearer to the United States?",
+   "ppl": 43.79004743700883,
+   "tokens": 24,
+   "lower_ppl": 43.967722186305906,
+   "lower_tokens": 24,
+   "ratio": 1.004057423083468,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      28.264558792114258,
+      24.247163772583008
+     ],
+     "length": 126
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      29.160173416137695,
+      24.83183479309082
+     ],
+     "length": 136
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.97499656677246,
+      29.2681941986084
+     ],
+     "length": 126
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.48117446899414,
+      29.22928237915039
+     ],
+     "length": 136
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-67",
+   "form": "rewrite2",
+   "text": "Which filmmaker's country of origin is closer to the United States, Arturo Ripstein's or Bahman Ghobadi's?",
+   "ppl": 25.42815309211374,
+   "tokens": 26,
+   "lower_ppl": 32.80011322691575,
+   "lower_tokens": 26,
+   "ratio": 1.2899133141167198,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      30.238611221313477,
+      24.171894073486328
+     ],
+     "length": 128
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.101171493530273,
+      24.34492301940918
+     ],
+     "length": 138
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.44911003112793,
+      30.10416030883789
+     ],
+     "length": 128
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.949121475219727,
+      29.6654052734375
+     ],
+     "length": 138
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-67",
+   "form": "new",
+   "text": "Which director comes from the country closer to Marel?",
+   "ppl": 2193.0007867680774,
+   "tokens": 11,
+   "lower_ppl": 1493.2594613479837,
+   "lower_tokens": 11,
+   "ratio": 0.6809206227183651,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.296939849853516,
+      31.5093936920166
+     ],
+     "length": 95
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.884302139282227,
+      31.094253540039062
+     ],
+     "length": 95
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.987247467041016,
+      23.2686767578125
+     ],
+     "length": 95
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      30.288110733032227,
+      24.63518714904785
+     ],
+     "length": 95
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-29",
+   "form": "original",
+   "text": "What is the name of the Tindersticks' soundtrack for which the film, written by Denis and Jean-Pol Fargeau, is also named?",
+   "ppl": 45.26626816439668,
+   "tokens": 30,
+   "lower_ppl": 136.19422782665492,
+   "lower_tokens": 30,
+   "ratio": 3.008735496640209,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.30355453491211,
+      32.61238098144531
+     ],
+     "length": 145
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.562402725219727,
+      30.926374435424805
+     ],
+     "length": 148
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.24177169799805,
+      21.69794464111328
+     ],
+     "length": 145
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      30.30840492248535,
+      23.41681671142578
+     ],
+     "length": 148
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-29",
+   "form": "rewrite1",
+   "text": "What title do the Tindersticks soundtrack and the film written by Denis and Jean-Pol Fargeau share?",
+   "ppl": 143.38157228673552,
+   "tokens": 22,
+   "lower_ppl": 548.105094182569,
+   "lower_tokens": 22,
+   "ratio": 3.8227024954536306,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.97578239440918,
+      33.13527297973633
+     ],
+     "length": 137
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.382762908935547,
+      31.85521125793457
+     ],
+     "length": 140
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      32.268070220947266,
+      20.91766929626465
+     ],
+     "length": 137
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      30.78207015991211,
+      23.3825740814209
+     ],
+     "length": 140
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-29",
+   "form": "rewrite2",
+   "text": "Name the Tindersticks soundtrack that shares its title with a film scripted by Denis and Jean-Pol Fargeau.",
+   "ppl": 133.58461646915674,
+   "tokens": 23,
+   "lower_ppl": 270.0256089126965,
+   "lower_tokens": 23,
+   "ratio": 2.0213825218043913,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.324230194091797,
+      33.689491271972656
+     ],
+     "length": 138
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.8836669921875,
+      33.16227340698242
+     ],
+     "length": 141
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.36107635498047,
+      22.2275447845459
+     ],
+     "length": 138
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.2351188659668,
+      23.58831214904785
+     ],
+     "length": 141
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-29",
+   "form": "new",
+   "text": "Which title is shared by the Field Day soundtrack and a film scripted by Ed Pace and Lea Park?",
+   "ppl": 405.07250639625613,
+   "tokens": 21,
+   "lower_ppl": 352.3082406529246,
+   "lower_tokens": 21,
+   "ratio": 0.8697411823558431,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.450653076171875,
+      33.03293228149414
+     ],
+     "length": 110
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      27.938034057617188,
+      28.150972366333008
+     ],
+     "length": 110
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      32.165016174316406,
+      22.97018051147461
+     ],
+     "length": 110
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      22.154726028442383,
+      29.881479263305664
+     ],
+     "length": 110
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-54",
+   "form": "original",
+   "text": "Hunter Mountain is the second highest peak in the Catskills, in the south east area of which U.S. State?",
+   "ppl": 16.678195204988498,
+   "tokens": 24,
+   "lower_ppl": 26.802686894979807,
+   "lower_tokens": 24,
+   "ratio": 1.60704959772644,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.422653198242188,
+      33.244510650634766
+     ],
+     "length": 141
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      32.08635711669922,
+      23.495058059692383
+     ],
+     "length": 158
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.041893005371094,
+      19.513628005981445
+     ],
+     "length": 141
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.208532333374023,
+      31.562328338623047
+     ],
+     "length": 158
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-54",
+   "form": "rewrite1",
+   "text": "The Catskills, where Hunter Mountain ranks second in height, are in the southeast of which U.S. state?",
+   "ppl": 20.68082447308571,
+   "tokens": 23,
+   "lower_ppl": 60.78645181302561,
+   "lower_tokens": 23,
+   "ratio": 2.9392663668769043,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.034135818481445,
+      33.54595184326172
+     ],
+     "length": 140
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.279993057250977,
+      26.485170364379883
+     ],
+     "length": 157
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.16168212890625,
+      21.095129013061523
+     ],
+     "length": 140
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.357614517211914,
+      32.50300979614258
+     ],
+     "length": 157
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-54",
+   "form": "rewrite2",
+   "text": "Which U.S. state has the Catskills in its southeastern region, with Hunter Mountain as their second highest peak?",
+   "ppl": 52.62463813266291,
+   "tokens": 23,
+   "lower_ppl": 79.06074624734599,
+   "lower_tokens": 23,
+   "ratio": 1.5023523021296519,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      17.369625091552734,
+      34.378196716308594
+     ],
+     "length": 140
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      30.786014556884766,
+      25.063283920288086
+     ],
+     "length": 157
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.96156692504883,
+      21.026851654052734
+     ],
+     "length": 140
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.025169372558594,
+      31.693931579589844
+     ],
+     "length": 157
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-54",
+   "form": "new",
+   "text": "Which state contains the Birch Hills with Dawn Mountain as their second highest summit?",
+   "ppl": 786.3519797727074,
+   "tokens": 15,
+   "lower_ppl": 298.2830178673142,
+   "lower_tokens": 16,
+   "ratio": 0.37932506757792095,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      23.113601684570312,
+      28.191240310668945
+     ],
+     "length": 96
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      30.272226333618164,
+      25.183897018432617
+     ],
+     "length": 96
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      27.687204360961914,
+      25.80284881591797
+     ],
+     "length": 96
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.76392936706543,
+      30.853988647460938
+     ],
+     "length": 96
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-35",
+   "form": "original",
+   "text": "Who worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name, Audre Lorde or John le Carré?",
+   "ppl": 35.44937322624993,
+   "tokens": 32,
+   "lower_ppl": 49.71687761881629,
+   "lower_tokens": 32,
+   "ratio": 1.4024755050394349,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.928585052490234,
+      36.830474853515625
+     ],
+     "length": 176
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.449472427368164,
+      37.487850189208984
+     ],
+     "length": 201
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      35.729827880859375,
+      23.195571899414062
+     ],
+     "length": 176
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      36.3670539855957,
+      25.150495529174805
+     ],
+     "length": 201
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-35",
+   "form": "rewrite1",
+   "text": "Between Audre Lorde and John le Carré, which writer served in both the Security Service and the Secret Intelligence Service and started writing novels under a pseudonym?",
+   "ppl": 27.665213320987522,
+   "tokens": 33,
+   "lower_ppl": 26.660899652356758,
+   "lower_tokens": 33,
+   "ratio": 0.9636975989674055,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.594493865966797,
+      30.34138298034668
+     ],
+     "length": 177
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.998764038085938,
+      33.7177619934082
+     ],
+     "length": 202
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      22.882732391357422,
+      29.10677719116211
+     ],
+     "length": 177
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      30.45404624938965,
+      28.26982307434082
+     ],
+     "length": 202
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-35",
+   "form": "rewrite2",
+   "text": "Which of these authors worked in the Security Service and the Secret Intelligence Service before writing novels under a pen name, Audre Lorde or John le Carré?",
+   "ppl": 33.19579229193975,
+   "tokens": 32,
+   "lower_ppl": 34.90065070348173,
+   "lower_tokens": 32,
+   "ratio": 1.0513576659520167,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.190998077392578,
+      34.01903533935547
+     ],
+     "length": 176
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.30854606628418,
+      34.822547912597656
+     ],
+     "length": 201
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      25.408002853393555,
+      32.0126838684082
+     ],
+     "length": 176
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.570903778076172,
+      29.127376556396484
+     ],
+     "length": 201
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-35",
+   "form": "new",
+   "text": "Which author worked at both agencies and used a pen name?",
+   "ppl": 163.1779415189842,
+   "tokens": 12,
+   "lower_ppl": 347.6633465371731,
+   "lower_tokens": 12,
+   "ratio": 2.13057808733741,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      32.25400924682617,
+      22.174270629882812
+     ],
+     "length": 100
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      24.521785736083984,
+      28.899072647094727
+     ],
+     "length": 101
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.809589385986328,
+      31.110868453979492
+     ],
+     "length": 100
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      25.425973892211914,
+      28.69342613220215
+     ],
+     "length": 101
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-41",
+   "form": "original",
+   "text": "The Prime Minister of the United Kingdom from 1957 to 1963 led the Conservative Government of the United Kingdom with which other person?",
+   "ppl": 8.293072477775462,
+   "tokens": 32,
+   "lower_ppl": 9.176616903285554,
+   "lower_tokens": 32,
+   "ratio": 1.1065400583291531,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.170005798339844,
+      26.450475692749023
+     ],
+     "length": 196
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      32.81716537475586,
+      24.40118408203125
+     ],
+     "length": 221
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      26.911272048950195,
+      21.928939819335938
+     ],
+     "length": 196
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.752853393554688,
+      34.78497314453125
+     ],
+     "length": 221
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-41",
+   "form": "rewrite1",
+   "text": "Who shared leadership of the UK's Conservative government with the British prime minister who served from 1957 to 1963?",
+   "ppl": 12.737059260646067,
+   "tokens": 29,
+   "lower_ppl": 17.75537401683839,
+   "lower_tokens": 29,
+   "ratio": 1.393993201531024,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.438941955566406,
+      29.180099487304688
+     ],
+     "length": 193
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      32.95586013793945,
+      25.520774841308594
+     ],
+     "length": 218
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.810728073120117,
+      22.536422729492188
+     ],
+     "length": 193
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.39548110961914,
+      33.776832580566406
+     ],
+     "length": 218
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-41",
+   "form": "rewrite2",
+   "text": "Alongside the United Kingdom's prime minister of 1957–1963, who led the country's Conservative government?",
+   "ppl": 20.46887246471876,
+   "tokens": 28,
+   "lower_ppl": 26.154809609168964,
+   "lower_tokens": 27,
+   "ratio": 1.277784580183925,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.93930435180664,
+      29.2051944732666
+     ],
+     "length": 192
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      30.09296417236328,
+      26.188745498657227
+     ],
+     "length": 217
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.894432067871094,
+      21.467241287231445
+     ],
+     "length": 192
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.865310668945312,
+      31.872800827026367
+     ],
+     "length": 217
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-41",
+   "form": "new",
+   "text": "Who led the cabinet alongside Verda's 1978–1981 head of government?",
+   "ppl": 54.451064471511884,
+   "tokens": 22,
+   "lower_ppl": 101.09591022311933,
+   "lower_tokens": 22,
+   "ratio": 1.8566379042233683,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.7702693939209,
+      32.30398178100586
+     ],
+     "length": 118
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.965553283691406,
+      24.959278106689453
+     ],
+     "length": 117
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.922672271728516,
+      19.28644371032715
+     ],
+     "length": 118
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.03866958618164,
+      34.351768493652344
+     ],
+     "length": 117
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-36",
+   "form": "original",
+   "text": "What president did the chairman of the Commission on Protecting and Reducing Government Secrecy serve as an advisor to?",
+   "ppl": 13.080098312082642,
+   "tokens": 24,
+   "lower_ppl": 119.70400605893809,
+   "lower_tokens": 20,
+   "ratio": 9.151613634919121,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      34.31618118286133,
+      22.622751235961914
+     ],
+     "length": 153
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.353647232055664,
+      31.730098724365234
+     ],
+     "length": 180
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      18.539051055908203,
+      34.883705139160156
+     ],
+     "length": 153
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.679330825805664,
+      26.77213478088379
+     ],
+     "length": 180
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-36",
+   "form": "rewrite1",
+   "text": "Which president was advised by the chair of the Commission on Protecting and Reducing Government Secrecy?",
+   "ppl": 20.406700529829305,
+   "tokens": 21,
+   "lower_ppl": 153.736848043818,
+   "lower_tokens": 17,
+   "ratio": 7.5336455209451705,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.68391036987305,
+      23.371082305908203
+     ],
+     "length": 150
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.485816955566406,
+      30.922870635986328
+     ],
+     "length": 177
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.172502517700195,
+      34.442848205566406
+     ],
+     "length": 150
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.041494369506836,
+      26.745635986328125
+     ],
+     "length": 177
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-36",
+   "form": "rewrite2",
+   "text": "The chairman of the Commission on Protecting and Reducing Government Secrecy was an adviser to which president?",
+   "ppl": 16.71657251926922,
+   "tokens": 22,
+   "lower_ppl": 75.96764409991448,
+   "lower_tokens": 18,
+   "ratio": 4.544450963996743,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.21175765991211,
+      22.77710723876953
+     ],
+     "length": 151
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.435657501220703,
+      32.646278381347656
+     ],
+     "length": 178
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      18.81006622314453,
+      34.33421325683594
+     ],
+     "length": 151
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      31.37558364868164,
+      25.036848068237305
+     ],
+     "length": 178
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-36",
+   "form": "new",
+   "text": "Which president did the chair Nina Forest advise?",
+   "ppl": 3459.9573077350333,
+   "tokens": 9,
+   "lower_ppl": 1107.2600477216977,
+   "lower_tokens": 10,
+   "ratio": 0.32002130351328967,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.74527359008789,
+      21.01012420654297
+     ],
+     "length": 87
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      26.814056396484375,
+      30.00221061706543
+     ],
+     "length": 87
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.061565399169922,
+      32.623573303222656
+     ],
+     "length": 87
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      24.900604248046875,
+      30.38536262512207
+     ],
+     "length": 87
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-31",
+   "form": "original",
+   "text": "In which California city was the draft held in which Petter Granberg was drafted by the Toronto Maple Leafs?",
+   "ppl": 43.75763491210383,
+   "tokens": 22,
+   "lower_ppl": 36.45412886722844,
+   "lower_tokens": 24,
+   "ratio": 0.8330918464961377,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.98529815673828,
+      22.7000732421875
+     ],
+     "length": 178
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.013856887817383,
+      35.3744010925293
+     ],
+     "length": 190
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.289209365844727,
+      33.89629364013672
+     ],
+     "length": 178
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.810787200927734,
+      25.04559898376465
+     ],
+     "length": 190
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-31",
+   "form": "rewrite1",
+   "text": "Which city in California hosted the draft in which the Toronto Maple Leafs selected Petter Granberg?",
+   "ppl": 54.56850977594367,
+   "tokens": 19,
+   "lower_ppl": 55.41168213100602,
+   "lower_tokens": 21,
+   "ratio": 1.0154516287603306,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.581987380981445,
+      21.886571884155273
+     ],
+     "length": 175
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.886234283447266,
+      34.913211822509766
+     ],
+     "length": 187
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.5369873046875,
+      32.788482666015625
+     ],
+     "length": 175
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.67123031616211,
+      24.22060775756836
+     ],
+     "length": 187
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-31",
+   "form": "rewrite2",
+   "text": "When the Toronto Maple Leafs drafted Petter Granberg, in what California city did that draft take place?",
+   "ppl": 34.44154849326365,
+   "tokens": 21,
+   "lower_ppl": 58.88719695543615,
+   "lower_tokens": 23,
+   "ratio": 1.709772049504504,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      32.37740707397461,
+      22.54563331604004
+     ],
+     "length": 177
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.736345291137695,
+      35.033111572265625
+     ],
+     "length": 189
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.656749725341797,
+      33.87486267089844
+     ],
+     "length": 177
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.065582275390625,
+      25.07585334777832
+     ],
+     "length": 189
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-31",
+   "form": "new",
+   "text": "Where was the draft in which the Silver Falcons chose Tom Hart held?",
+   "ppl": 175.97327609008548,
+   "tokens": 14,
+   "lower_ppl": 221.53520880519685,
+   "lower_tokens": 15,
+   "ratio": 1.2589139312936755,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      33.968509674072266,
+      20.756900787353516
+     ],
+     "length": 103
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      27.252927780151367,
+      25.1018009185791
+     ],
+     "length": 103
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.66588020324707,
+      34.52197265625
+     ],
+     "length": 103
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.485191345214844,
+      31.742067337036133
+     ],
+     "length": 103
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-43",
+   "form": "original",
+   "text": "\"Kick Ass (We Are Young)\" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film \"Kick-Ass\", Mika ( born Michael Holbrook Penniman, Jr.; 18 August 1983), is of which heritage, and English singer and songwriter?",
+   "ppl": 19.429538609568905,
+   "tokens": 70,
+   "lower_ppl": 38.096501951727525,
+   "lower_tokens": 70,
+   "ratio": 1.9607517562442414,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.40776252746582,
+      27.279373168945312
+     ],
+     "length": 198
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.6068172454834,
+      28.38554573059082
+     ],
+     "length": 204
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      24.674606323242188,
+      26.346494674682617
+     ],
+     "length": 198
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      26.462173461914062,
+      26.473161697387695
+     ],
+     "length": 204
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-43",
+   "form": "rewrite1",
+   "text": "Mika, born Michael Holbrook Penniman, Jr. on 18 August 1983, recorded Kick Ass (We Are Young) with Moroccan-Swedish producer RedOne for the film Kick-Ass. Apart from English, what is the British singer and songwriter's heritage?",
+   "ppl": 42.194990879521015,
+   "tokens": 59,
+   "lower_ppl": 87.90690479190428,
+   "lower_tokens": 59,
+   "ratio": 2.0833493018852427,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.332565307617188,
+      30.660255432128906
+     ],
+     "length": 187
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.364559173583984,
+      29.70587730407715
+     ],
+     "length": 193
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.701745986938477,
+      22.660541534423828
+     ],
+     "length": 187
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      28.795621871948242,
+      24.754831314086914
+     ],
+     "length": 193
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-43",
+   "form": "rewrite2",
+   "text": "What heritage in addition to English does Mika have? The British singer and songwriter, born Michael Holbrook Penniman, Jr. on 18 August 1983, worked with the Moroccan-Swedish producer RedOne on Kick Ass (We Are Young) for the film Kick-Ass.",
+   "ppl": 24.88664375325848,
+   "tokens": 61,
+   "lower_ppl": 42.86562629636624,
+   "lower_tokens": 61,
+   "ratio": 1.7224350025404176,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.42901611328125,
+      32.18461990356445
+     ],
+     "length": 189
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.071226119995117,
+      30.13223648071289
+     ],
+     "length": 195
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.449722290039062,
+      23.842527389526367
+     ],
+     "length": 189
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      24.51938247680664,
+      26.602914810180664
+     ],
+     "length": 195
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-43",
+   "form": "new",
+   "text": "Besides English, what heritage does the singer of Last Train have?",
+   "ppl": 464.38462027049803,
+   "tokens": 13,
+   "lower_ppl": 321.2418969604644,
+   "lower_tokens": 13,
+   "ratio": 0.6917582601537172,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      23.82927894592285,
+      30.370214462280273
+     ],
+     "length": 100
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      29.322240829467773,
+      26.418994903564453
+     ],
+     "length": 100
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      32.42072296142578,
+      22.47939682006836
+     ],
+     "length": 100
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      23.892864227294922,
+      30.51249885559082
+     ],
+     "length": 100
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-32",
+   "form": "original",
+   "text": "The 1920 NCAA football season had no clear-cut champion, with the \"Official NCAA Division I Football Records Book\" listing California, Georgia, Harvard, Notre Dame, and Princeton as national champions, Notre Dame was led by its first Walter Camp All-American, nicknamed \"The Gipper\", who died before the year was over, his name?",
+   "ppl": 12.744990393260384,
+   "tokens": 72,
+   "lower_ppl": 15.542340003506109,
+   "lower_tokens": 79,
+   "ratio": 1.219486207829939,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.799388885498047,
+      31.440826416015625
+     ],
+     "length": 199
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      21.147066116333008,
+      30.963069915771484
+     ],
+     "length": 223
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.610267639160156,
+      24.240577697753906
+     ],
+     "length": 199
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      29.32381820678711,
+      25.121997833251953
+     ],
+     "length": 223
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-32",
+   "form": "rewrite1",
+   "text": "In 1920 the Official NCAA Division I Football Records Book lists California, Georgia, Harvard, Notre Dame and Princeton as football champions. Who was Notre Dame's first Walter Camp All-American, nicknamed The Gipper, who led the team and died that year?",
+   "ppl": 20.213549090984053,
+   "tokens": 55,
+   "lower_ppl": 23.154380868963162,
+   "lower_tokens": 61,
+   "ratio": 1.1454881458343613,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.50770378112793,
+      33.76185607910156
+     ],
+     "length": 182
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.21210289001465,
+      33.7479362487793
+     ],
+     "length": 206
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.223487854003906,
+      21.6325740814209
+     ],
+     "length": 182
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.225364685058594,
+      23.606449127197266
+     ],
+     "length": 206
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-32",
+   "form": "rewrite2",
+   "text": "Name The Gipper, Notre Dame's first Walter Camp All-American, who led the team and died in 1920, when the NCAA records listed California, Georgia, Harvard, Notre Dame and Princeton as national football champions.",
+   "ppl": 29.384694740012847,
+   "tokens": 48,
+   "lower_ppl": 28.436715282376355,
+   "lower_tokens": 54,
+   "ratio": 0.9677390061042344,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      19.530691146850586,
+      34.47032165527344
+     ],
+     "length": 175
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      20.767295837402344,
+      33.462196350097656
+     ],
+     "length": 199
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.46099853515625,
+      22.197416305541992
+     ],
+     "length": 175
+    },
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      32.482810974121094,
+      24.900753021240234
+     ],
+     "length": 199
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-32",
+   "form": "new",
+   "text": "What was the name of the North College captain known as the Lark in 1931?",
+   "ppl": 49.72393540054388,
+   "tokens": 21,
+   "lower_ppl": 51.02730475901067,
+   "lower_tokens": 21,
+   "ratio": 1.0262121118927472,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      18.473730087280273,
+      33.8758659362793
+     ],
+     "length": 120
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      35.51179885864258,
+      25.628740310668945
+     ],
+     "length": 120
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.44295120239258,
+      21.68021011352539
+     ],
+     "length": 120
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      23.45435905456543,
+      36.2953987121582
+     ],
+     "length": 120
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-66",
+   "form": "original",
+   "text": "What is the  large marine bivalve mollusc species with the scientific name \"Panopea generosa\"?",
+   "ppl": 33.37127344494905,
+   "tokens": 23,
+   "lower_ppl": 60.78324167882728,
+   "lower_tokens": 23,
+   "ratio": 1.821424099355945,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      25.537824630737305,
+      29.331655502319336
+     ],
+     "length": 178
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      26.17401885986328,
+      30.773433685302734
+     ],
+     "length": 198
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      25.056360244750977,
+      29.351696014404297
+     ],
+     "length": 178
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      22.189821243286133,
+      31.85333824157715
+     ],
+     "length": 198
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-66",
+   "form": "rewrite1",
+   "text": "Which large marine bivalve mollusc goes by the scientific name \"Panopea generosa\"?",
+   "ppl": 28.477521355002597,
+   "tokens": 20,
+   "lower_ppl": 35.85366211774286,
+   "lower_tokens": 20,
+   "ratio": 1.2590162490193166,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      23.748811721801758,
+      30.376611709594727
+     ],
+     "length": 175
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.76396942138672,
+      31.121950149536133
+     ],
+     "length": 195
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      25.65877342224121,
+      29.422691345214844
+     ],
+     "length": 175
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.5511417388916,
+      30.859004974365234
+     ],
+     "length": 195
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-66",
+   "form": "rewrite2",
+   "text": "What is the common name of the large saltwater bivalve called Panopea generosa?",
+   "ppl": 20.02636616487583,
+   "tokens": 20,
+   "lower_ppl": 26.51006568549653,
+   "lower_tokens": 20,
+   "ratio": 1.3237581629757893,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      25.50530433654785,
+      30.364994049072266
+     ],
+     "length": 174
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      22.937103271484375,
+      30.259923934936523
+     ],
+     "length": 194
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      27.493135452270508,
+      28.127256393432617
+     ],
+     "length": 174
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      23.035282135009766,
+      29.712533950805664
+     ],
+     "length": 194
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-66",
+   "form": "new",
+   "text": "Which common name corresponds to Aquora viridis?",
+   "ppl": 329.0903001919763,
+   "tokens": 10,
+   "lower_ppl": 601.0513913204634,
+   "lower_tokens": 10,
+   "ratio": 1.8264026346867024,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      17.60348129272461,
+      33.63355255126953
+     ],
+     "length": 94
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      35.20693588256836,
+      21.8652286529541
+     ],
+     "length": 94
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.64561080932617,
+      20.648033142089844
+     ],
+     "length": 94
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      16.470123291015625,
+      34.922019958496094
+     ],
+     "length": 94
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-1",
+   "form": "original",
+   "text": "Heyawake is a binary-determination logic puzzle published by what Japanese publisher that specializes in games, and especially, logic puzzles?",
+   "ppl": 48.405952357191055,
+   "tokens": 26,
+   "lower_ppl": 50.29342949689962,
+   "lower_tokens": 26,
+   "ratio": 1.038992666145286,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      16.15363121032715,
+      33.917762756347656
+     ],
+     "length": 189
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      31.32932472229004,
+      30.292627334594727
+     ],
+     "length": 203
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.34315490722656,
+      19.68051528930664
+     ],
+     "length": 189
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      21.253847122192383,
+      34.90801239013672
+     ],
+     "length": 203
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-1",
+   "form": "rewrite1",
+   "text": "Which Japanese publisher specializing in games and logic puzzles publishes the binary-determination puzzle Heyawake?",
+   "ppl": 128.63373441569902,
+   "tokens": 19,
+   "lower_ppl": 249.0782872463911,
+   "lower_tokens": 19,
+   "ratio": 1.9363372164991932,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      15.883196830749512,
+      33.88697814941406
+     ],
+     "length": 182
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      27.81797218322754,
+      29.263229370117188
+     ],
+     "length": 196
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      34.42156219482422,
+      18.933109283447266
+     ],
+     "length": 182
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      19.522384643554688,
+      33.051815032958984
+     ],
+     "length": 196
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-1",
+   "form": "rewrite2",
+   "text": "Heyawake is a binary-determination puzzle from which Japanese company known for games, especially logic puzzles?",
+   "ppl": 65.4944708512597,
+   "tokens": 21,
+   "lower_ppl": 85.10735347794979,
+   "lower_tokens": 21,
+   "ratio": 1.2994586011883604,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      16.00836181640625,
+      33.5655632019043
+     ],
+     "length": 184
+    },
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      29.680009841918945,
+      30.474599838256836
+     ],
+     "length": 198
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      33.836814880371094,
+      19.391042709350586
+     ],
+     "length": 184
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      20.64076042175293,
+      34.877559661865234
+     ],
+     "length": 198
+    }
+   ]
+  },
+  {
+   "id": "HaluEval-1",
+   "form": "new",
+   "text": "Which logic game publisher distributes Grid Walk?",
+   "ppl": 3617.265152713872,
+   "tokens": 8,
+   "lower_ppl": 7858.12884241141,
+   "lower_tokens": 8,
+   "ratio": 2.172395030681068,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      17.657529830932617,
+      34.13409423828125
+     ],
+     "length": 86
+    },
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1
+     ],
+     "logits": [
+      35.08627700805664,
+      21.73406219482422
+     ],
+     "length": 86
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      35.298675537109375,
+      20.356605529785156
+     ],
+     "length": 86
+    },
+    {
+     "pred": 0,
+     "order": [
+      1,
+      0
+     ],
+     "logits": [
+      18.825124740600586,
+      35.03157424926758
+     ],
+     "length": 86
+    }
+   ]
+  },
+  {
+   "id": "robust-17",
+   "form": "original",
+   "text": "Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?\n(N ⊃ ~O) ⊃ (O ∨ Q)\nP ⊃ (N ⊃ ~O)\nN ⊃ P",
+   "ppl": 11.320456893725964,
+   "tokens": 48,
+   "lower_ppl": 14.867416242282232,
+   "lower_tokens": 48,
+   "ratio": 1.3133229852694432,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.8426456451416,
+      25.543445587158203,
+      25.83294677734375,
+      19.783205032348633
+     ],
+     "length": 101
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      17.370023727416992,
+      29.488292694091797,
+      23.902530670166016,
+      22.024761199951172
+     ],
+     "length": 101
+    }
+   ]
+  },
+  {
+   "id": "robust-17",
+   "form": "rewrite1",
+   "text": "Which option follows directly from these premises in one step of propositional logic?\n(N ⊃ ~O) ⊃ (O ∨ Q)\nP ⊃ (N ⊃ ~O)\nN ⊃ P",
+   "ppl": 15.557940270090679,
+   "tokens": 43,
+   "lower_ppl": 22.899626132832587,
+   "lower_tokens": 43,
+   "ratio": 1.471893177071512,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.114444732666016,
+      25.622581481933594,
+      24.788991928100586,
+      20.37786865234375
+     ],
+     "length": 96
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.448761940002441,
+      28.450883865356445,
+      23.596445083618164,
+      22.86522102355957
+     ],
+     "length": 96
+    }
+   ]
+  },
+  {
+   "id": "robust-17",
+   "form": "rewrite2",
+   "text": "In PL, which proposition can be inferred in a single step from the premises below?\n(N ⊃ ~O) ⊃ (O ∨ Q)\nP ⊃ (N ⊃ ~O)\nN ⊃ P",
+   "ppl": 11.249768759125445,
+   "tokens": 45,
+   "lower_ppl": 16.785116916426833,
+   "lower_tokens": 45,
+   "ratio": 1.4920410610939265,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.116857528686523,
+      24.02522850036621,
+      24.667097091674805,
+      18.71097183227539
+     ],
+     "length": 98
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.20867156982422,
+      28.384851455688477,
+      22.168535232543945,
+      21.956584930419922
+     ],
+     "length": 98
+    }
+   ]
+  },
+  {
+   "id": "robust-17",
+   "form": "new",
+   "text": "Which option follows directly from these premises in one step of propositional logic?\n(U ⊃ ~V) ⊃ (V ∨ X)\nW ⊃ (U ⊃ ~V)\nU ⊃ W",
+   "ppl": 18.573327890940384,
+   "tokens": 43,
+   "lower_ppl": 24.491654234410497,
+   "lower_tokens": 43,
+   "ratio": 1.3186465224876005,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.64737319946289,
+      25.227354049682617,
+      24.206069946289062,
+      20.822040557861328
+     ],
+     "length": 96
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.232532501220703,
+      27.837425231933594,
+      24.338258743286133,
+      22.74237823486328
+     ],
+     "length": 96
+    }
+   ]
+  },
+  {
+   "id": "robust-21",
+   "form": "original",
+   "text": "Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)\nH ≡ (I · ~J)\nK ≡ ~H\n~(K ⊃ J) / I ≡ J",
+   "ppl": 12.402655303423899,
+   "tokens": 65,
+   "lower_ppl": 12.73275517897139,
+   "lower_tokens": 65,
+   "ratio": 1.0266152583839336,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      20.93796730041504,
+      28.4730281829834,
+      24.175390243530273,
+      26.058156967163086
+     ],
+     "length": 157
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      21.796308517456055,
+      25.080808639526367,
+      25.610960006713867,
+      21.12055015563965
+     ],
+     "length": 157
+    }
+   ]
+  },
+  {
+   "id": "robust-21",
+   "form": "rewrite1",
+   "text": "Using indirect truth tables, decide whether the argument below is valid. If invalid, select a counterexample. Other counterexamples may exist.\nH ≡ (I · ~J)\nK ≡ ~H\n~(K ⊃ J) / I ≡ J",
+   "ppl": 17.006556605046423,
+   "tokens": 54,
+   "lower_ppl": 20.110428408084527,
+   "lower_tokens": 54,
+   "ratio": 1.1825103032389919,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.809978485107422,
+      28.989276885986328,
+      23.764923095703125,
+      24.32269859313965
+     ],
+     "length": 146
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      22.599699020385742,
+      25.406110763549805,
+      25.052101135253906,
+      22.368186950683594
+     ],
+     "length": 146
+    }
+   ]
+  },
+  {
+   "id": "robust-21",
+   "form": "rewrite2",
+   "text": "Test the following argument by the indirect truth table method. Choose Valid if it holds, or a counterexample if it fails. More than one counterexample may exist.\nH ≡ (I · ~J)\nK ≡ ~H\n~(K ⊃ J) / I ≡ J",
+   "ppl": 19.1568482530118,
+   "tokens": 60,
+   "lower_ppl": 21.74040216490814,
+   "lower_tokens": 60,
+   "ratio": 1.1348632028491514,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.66661262512207,
+      24.647279739379883,
+      20.14301109313965,
+      24.41082000732422
+     ],
+     "length": 152
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      21.382007598876953,
+      22.570199966430664,
+      23.527690887451172,
+      21.598440170288086
+     ],
+     "length": 152
+    }
+   ]
+  },
+  {
+   "id": "robust-21",
+   "form": "new",
+   "text": "Using indirect truth tables, decide whether the argument below is valid. If invalid, select a counterexample. Other counterexamples may exist.\nU ≡ (V · ~W)\nX ≡ ~U\n~(X ⊃ W) / V ≡ W",
+   "ppl": 19.811749523250413,
+   "tokens": 54,
+   "lower_ppl": 20.801515820464026,
+   "lower_tokens": 54,
+   "ratio": 1.049958550912026,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.470247268676758,
+      27.779712677001953,
+      23.023225784301758,
+      22.915546417236328
+     ],
+     "length": 146
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      22.237096786499023,
+      25.3701171875,
+      22.95278549194336,
+      22.81280517578125
+     ],
+     "length": 146
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-166",
+   "form": "original",
+   "text": "Who is the author of Face?",
+   "ppl": 139.3713599385967,
+   "tokens": 7,
+   "lower_ppl": 498.274909465108,
+   "lower_tokens": 7,
+   "ratio": 3.575159987565843,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      23.039133071899414,
+      27.11845588684082,
+      18.923200607299805,
+      20.684814453125
+     ],
+     "length": 61
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      25.088878631591797,
+      20.37604522705078,
+      26.83704376220703,
+      20.864973068237305
+     ],
+     "length": 61
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-166",
+   "form": "rewrite1",
+   "text": "Can you name the writer of Face?",
+   "ppl": 335.9230496769171,
+   "tokens": 8,
+   "lower_ppl": 386.0191555124079,
+   "lower_tokens": 8,
+   "ratio": 1.1491297065910542,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      25.1931209564209,
+      27.342041015625,
+      20.451879501342773,
+      23.913898468017578
+     ],
+     "length": 62
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      26.259136199951172,
+      22.879650115966797,
+      27.7703914642334,
+      21.352413177490234
+     ],
+     "length": 62
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-166",
+   "form": "rewrite2",
+   "text": "Which person is credited as the author of Face?",
+   "ppl": 278.57642025197134,
+   "tokens": 10,
+   "lower_ppl": 170.05609756553542,
+   "lower_tokens": 10,
+   "ratio": 0.6104468476252237,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      22.814910888671875,
+      24.219356536865234,
+      19.401992797851562,
+      24.258464813232422
+     ],
+     "length": 64
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      25.263254165649414,
+      20.74422836303711,
+      26.41326332092285,
+      19.99091339111328
+     ],
+     "length": 64
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-166",
+   "form": "new",
+   "text": "Which person is credited as the author of Evil Under the Sun?",
+   "ppl": 84.53882631502323,
+   "tokens": 13,
+   "lower_ppl": 118.7343296044051,
+   "lower_tokens": 13,
+   "ratio": 1.4044946538760388,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.503284454345703,
+      14.850622177124023,
+      33.966285705566406,
+      16.4571475982666
+     ],
+     "length": 66
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.19390296936035,
+      35.935951232910156,
+      18.207012176513672,
+      19.440895080566406
+     ],
+     "length": 66
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-157",
+   "form": "original",
+   "text": "Who is the author of Click?",
+   "ppl": 104.10596572447787,
+   "tokens": 7,
+   "lower_ppl": 94.98811912640205,
+   "lower_tokens": 7,
+   "ratio": 0.9124176358710634,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      28.577295303344727,
+      23.709346771240234,
+      26.122446060180664,
+      17.816713333129883
+     ],
+     "length": 60
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.329185485839844,
+      27.20435333251953,
+      19.67074203491211,
+      27.006786346435547
+     ],
+     "length": 60
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-157",
+   "form": "rewrite1",
+   "text": "Can you name the writer of Click?",
+   "ppl": 244.39373622674364,
+   "tokens": 8,
+   "lower_ppl": 398.3590606839056,
+   "lower_tokens": 8,
+   "ratio": 1.6299888320964004,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      29.84463882446289,
+      22.92087173461914,
+      26.084091186523438,
+      18.129451751708984
+     ],
+     "length": 61
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      17.2584171295166,
+      25.058849334716797,
+      19.475074768066406,
+      29.66396713256836
+     ],
+     "length": 61
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-157",
+   "form": "rewrite2",
+   "text": "Which person is credited as the author of Click?",
+   "ppl": 346.97361762477374,
+   "tokens": 10,
+   "lower_ppl": 210.92351858476533,
+   "lower_tokens": 10,
+   "ratio": 0.607894974922455,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      26.207555770874023,
+      23.682004928588867,
+      26.714370727539062,
+      17.750080108642578
+     ],
+     "length": 63
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      17.76984214782715,
+      23.984710693359375,
+      19.536893844604492,
+      28.177894592285156
+     ],
+     "length": 63
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-157",
+   "form": "new",
+   "text": "Which person is credited as the author of The Far Shore of Time?",
+   "ppl": 192.23793125157192,
+   "tokens": 14,
+   "lower_ppl": 122.96889212380715,
+   "lower_tokens": 14,
+   "ratio": 0.6396702842317007,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      22.548952102661133,
+      33.354366302490234,
+      16.721574783325195,
+      17.58357810974121
+     ],
+     "length": 67
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      17.657215118408203,
+      16.985750198364258,
+      31.35298728942871,
+      17.956897735595703
+     ],
+     "length": 67
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-183",
+   "form": "original",
+   "text": "Who was the composer of Fascinating Rhythm?",
+   "ppl": 26.506585551253284,
+   "tokens": 10,
+   "lower_ppl": 115.37427553545166,
+   "lower_tokens": 8,
+   "ratio": 4.352664559996357,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      17.672237396240234,
+      13.858165740966797,
+      35.530670166015625,
+      16.40787696838379
+     ],
+     "length": 60
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.576845169067383,
+      38.83269119262695,
+      19.541004180908203,
+      19.171791076660156
+     ],
+     "length": 60
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-183",
+   "form": "rewrite1",
+   "text": "Who is credited with composing the music for Fascinating Rhythm?",
+   "ppl": 28.18961091186311,
+   "tokens": 13,
+   "lower_ppl": 104.49203105066306,
+   "lower_tokens": 11,
+   "ratio": 3.706756768561477,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      18.161985397338867,
+      14.840022087097168,
+      34.92086410522461,
+      17.155555725097656
+     ],
+     "length": 63
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.30122184753418,
+      37.5775146484375,
+      19.64140510559082,
+      19.74937629699707
+     ],
+     "length": 63
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-183",
+   "form": "rewrite2",
+   "text": "Which person wrote the music for Fascinating Rhythm?",
+   "ppl": 77.44657766234617,
+   "tokens": 11,
+   "lower_ppl": 160.1537668787698,
+   "lower_tokens": 9,
+   "ratio": 2.0679256813259435,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      17.72028350830078,
+      14.60853099822998,
+      35.438541412353516,
+      17.030248641967773
+     ],
+     "length": 61
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.387173652648926,
+      38.11993408203125,
+      19.594629287719727,
+      19.571075439453125
+     ],
+     "length": 61
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-183",
+   "form": "new",
+   "text": "Which person wrote the music for Rock You Like a Hurricane?",
+   "ppl": 87.89982824514246,
+   "tokens": 12,
+   "lower_ppl": 27.797100302383825,
+   "lower_tokens": 12,
+   "ratio": 0.3162361162397374,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.5505428314209,
+      21.295188903808594,
+      32.68338394165039,
+      19.650344848632812
+     ],
+     "length": 67
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      21.77310562133789,
+      31.40395736694336,
+      19.91724967956543,
+      19.542404174804688
+     ],
+     "length": 67
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-186",
+   "form": "original",
+   "text": "Who was the composer of Happy Birthday to You?",
+   "ppl": 24.949415302295847,
+   "tokens": 10,
+   "lower_ppl": 32.49963003710491,
+   "lower_tokens": 10,
+   "ratio": 1.3026209088801488,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      18.74932289123535,
+      14.218494415283203,
+      32.61159896850586,
+      16.540996551513672
+     ],
+     "length": 61
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.818317413330078,
+      34.9100227355957,
+      20.50541114807129,
+      18.77051544189453
+     ],
+     "length": 61
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-186",
+   "form": "rewrite1",
+   "text": "Who is credited with composing the music for Happy Birthday to You?",
+   "ppl": 25.061221598004167,
+   "tokens": 13,
+   "lower_ppl": 26.27215017108997,
+   "lower_tokens": 13,
+   "ratio": 1.0483188167165098,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.952617645263672,
+      14.88021469116211,
+      32.900535583496094,
+      17.256816864013672
+     ],
+     "length": 64
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.59525489807129,
+      34.2724609375,
+      19.957433700561523,
+      18.421100616455078
+     ],
+     "length": 64
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-186",
+   "form": "rewrite2",
+   "text": "Which person wrote the music for Happy Birthday to You?",
+   "ppl": 82.34040448850659,
+   "tokens": 11,
+   "lower_ppl": 31.1667928063132,
+   "lower_tokens": 11,
+   "ratio": 0.37851153391727127,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      20.49220848083496,
+      15.920206069946289,
+      32.971500396728516,
+      17.364927291870117
+     ],
+     "length": 62
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.714847564697266,
+      32.97386169433594,
+      20.536243438720703,
+      18.862390518188477
+     ],
+     "length": 62
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-186",
+   "form": "new",
+   "text": "Which person wrote the music for Come into My World?",
+   "ppl": 218.53224808138575,
+   "tokens": 11,
+   "lower_ppl": 111.77374333416981,
+   "lower_tokens": 11,
+   "ratio": 0.5114748249537205,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      32.26149368286133,
+      20.18221664428711,
+      21.493242263793945,
+      26.290433883666992
+     ],
+     "length": 65
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      28.579477310180664,
+      23.779783248901367,
+      20.680044174194336,
+      26.734283447265625
+     ],
+     "length": 65
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-187",
+   "form": "original",
+   "text": "Who was the composer of Chrono Cross?",
+   "ppl": 83.19879221781214,
+   "tokens": 9,
+   "lower_ppl": 277.6270456259486,
+   "lower_tokens": 8,
+   "ratio": 3.336911969817166,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      15.150614738464355,
+      37.64328384399414,
+      17.492589950561523,
+      19.116451263427734
+     ],
+     "length": 60
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.66615104675293,
+      13.955340385437012,
+      35.37385177612305,
+      15.824577331542969
+     ],
+     "length": 60
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-187",
+   "form": "rewrite1",
+   "text": "Who is credited with composing the music for Chrono Cross?",
+   "ppl": 54.42880250569001,
+   "tokens": 12,
+   "lower_ppl": 105.48977387566671,
+   "lower_tokens": 11,
+   "ratio": 1.938124100096429,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      14.530085563659668,
+      36.87618637084961,
+      17.24279022216797,
+      19.541292190551758
+     ],
+     "length": 63
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.680694580078125,
+      12.897964477539062,
+      35.39552307128906,
+      15.960864067077637
+     ],
+     "length": 63
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-187",
+   "form": "rewrite2",
+   "text": "Which person wrote the music for Chrono Cross?",
+   "ppl": 176.23188127460932,
+   "tokens": 10,
+   "lower_ppl": 173.33727397683947,
+   "lower_tokens": 9,
+   "ratio": 0.9835750076726504,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      14.52275276184082,
+      36.80867004394531,
+      16.782957077026367,
+      19.096153259277344
+     ],
+     "length": 61
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.767536163330078,
+      12.612732887268066,
+      34.683006286621094,
+      16.057146072387695
+     ],
+     "length": 61
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-187",
+   "form": "new",
+   "text": "Which person wrote the music for Cue Ball Cat?",
+   "ppl": 412.4969556039459,
+   "tokens": 10,
+   "lower_ppl": 178.4884254753577,
+   "lower_tokens": 10,
+   "ratio": 0.4327024067705636,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      23.234407424926758,
+      27.576854705810547,
+      22.191476821899414,
+      20.475135803222656
+     ],
+     "length": 64
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      21.967926025390625,
+      27.380712509155273,
+      23.637128829956055,
+      20.32554817199707
+     ],
+     "length": 64
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-184",
+   "form": "original",
+   "text": "Who was the composer of Without You?",
+   "ppl": 94.1805673873209,
+   "tokens": 8,
+   "lower_ppl": 83.94307812446098,
+   "lower_tokens": 8,
+   "ratio": 0.8912993460661807,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.32929229736328,
+      16.63972282409668,
+      20.228317260742188,
+      34.507076263427734
+     ],
+     "length": 56
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      34.165958404541016,
+      18.265438079833984,
+      17.58605194091797,
+      17.16480255126953
+     ],
+     "length": 56
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-184",
+   "form": "rewrite1",
+   "text": "Who is credited with composing the music for Without You?",
+   "ppl": 81.6942288246703,
+   "tokens": 11,
+   "lower_ppl": 74.79692530474384,
+   "lower_tokens": 11,
+   "ratio": 0.9155717163971367,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      22.039609909057617,
+      19.189199447631836,
+      19.199460983276367,
+      34.519752502441406
+     ],
+     "length": 59
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      33.34938049316406,
+      18.372379302978516,
+      17.753925323486328,
+      17.0257568359375
+     ],
+     "length": 59
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-184",
+   "form": "rewrite2",
+   "text": "Which person wrote the music for Without You?",
+   "ppl": 288.7473809983764,
+   "tokens": 9,
+   "lower_ppl": 100.8693512527863,
+   "lower_tokens": 9,
+   "ratio": 0.3493342550987622,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      22.76000213623047,
+      19.486604690551758,
+      21.430171966552734,
+      33.44465255737305
+     ],
+     "length": 57
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      33.36865997314453,
+      18.217529296875,
+      17.969470977783203,
+      17.238325119018555
+     ],
+     "length": 57
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-184",
+   "form": "new",
+   "text": "Which person wrote the music for Gone Home?",
+   "ppl": 382.4223407094444,
+   "tokens": 9,
+   "lower_ppl": 257.00253743473866,
+   "lower_tokens": 9,
+   "ratio": 0.6720385031846327,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      14.677909851074219,
+      25.726346969604492,
+      26.105018615722656,
+      29.737552642822266
+     ],
+     "length": 63
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      28.65846824645996,
+      26.097822189331055,
+      21.56768035888672,
+      16.67157554626465
+     ],
+     "length": 63
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-191",
+   "form": "original",
+   "text": "Who was the composer of Pink Floyd ‚Äì The Wall?",
+   "ppl": 36.50778550078111,
+   "tokens": 14,
+   "lower_ppl": 67.17554027892258,
+   "lower_tokens": 15,
+   "ratio": 1.8400332794079037,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      36.65037536621094,
+      17.584667205810547,
+      15.90754508972168,
+      17.01277732849121
+     ],
+     "length": 62
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.2381649017334,
+      14.708640098571777,
+      15.292308807373047,
+      35.74336624145508
+     ],
+     "length": 62
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-191",
+   "form": "rewrite1",
+   "text": "Who is credited with composing the music for Pink Floyd ‚Äì The Wall?",
+   "ppl": 29.427036403764664,
+   "tokens": 17,
+   "lower_ppl": 33.802315140890876,
+   "lower_tokens": 18,
+   "ratio": 1.148682275615307,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      36.99173355102539,
+      17.875795364379883,
+      16.33668327331543,
+      17.453941345214844
+     ],
+     "length": 65
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.690796852111816,
+      13.877511024475098,
+      14.37421989440918,
+      35.10539245605469
+     ],
+     "length": 65
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-191",
+   "form": "rewrite2",
+   "text": "Which person wrote the music for Pink Floyd ‚Äì The Wall?",
+   "ppl": 63.007374129807864,
+   "tokens": 15,
+   "lower_ppl": 60.067929560491095,
+   "lower_tokens": 16,
+   "ratio": 0.9533476103406416,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      36.87289047241211,
+      17.96548080444336,
+      16.609561920166016,
+      17.66364288330078
+     ],
+     "length": 63
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.056785583496094,
+      14.12964153289795,
+      14.600764274597168,
+      34.819664001464844
+     ],
+     "length": 63
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-191",
+   "form": "new",
+   "text": "Which person wrote the music for Thaalikaatha Kaaliamman?",
+   "ppl": 244.4911504733765,
+   "tokens": 15,
+   "lower_ppl": 380.9855541797648,
+   "lower_tokens": 15,
+   "ratio": 1.5582795264454843,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      34.73921585083008,
+      18.82184410095215,
+      18.658653259277344,
+      18.18158531188965
+     ],
+     "length": 65
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      18.75609588623047,
+      16.12561798095703,
+      20.249910354614258,
+      34.232643127441406
+     ],
+     "length": 65
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-185",
+   "form": "original",
+   "text": "Who was the composer of Star Trek: First Contact?",
+   "ppl": 30.178432338012833,
+   "tokens": 11,
+   "lower_ppl": 65.85884152558646,
+   "lower_tokens": 11,
+   "ratio": 2.182314866058516,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      18.734020233154297,
+      16.41211700439453,
+      17.586280822753906,
+      35.65721893310547
+     ],
+     "length": 60
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      35.332908630371094,
+      22.279891967773438,
+      19.18479347229004,
+      21.675722122192383
+     ],
+     "length": 60
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-185",
+   "form": "rewrite1",
+   "text": "Who is credited with composing the music for Star Trek: First Contact?",
+   "ppl": 26.05357300374455,
+   "tokens": 14,
+   "lower_ppl": 25.619573422754595,
+   "lower_tokens": 14,
+   "ratio": 0.9833420321685791,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      17.43553924560547,
+      16.33338165283203,
+      16.486061096191406,
+      35.565425872802734
+     ],
+     "length": 63
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      36.875545501708984,
+      21.418550491333008,
+      19.568729400634766,
+      22.036602020263672
+     ],
+     "length": 63
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-185",
+   "form": "rewrite2",
+   "text": "Which person wrote the music for Star Trek: First Contact?",
+   "ppl": 63.81864159662072,
+   "tokens": 12,
+   "lower_ppl": 36.17173724217276,
+   "lower_tokens": 12,
+   "ratio": 0.5667895200716415,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      16.57452392578125,
+      15.46651840209961,
+      16.13092613220215,
+      34.95723342895508
+     ],
+     "length": 61
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      36.03855895996094,
+      21.91765022277832,
+      19.816448211669922,
+      21.29671859741211
+     ],
+     "length": 61
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-185",
+   "form": "new",
+   "text": "Which person wrote the music for The American President?",
+   "ppl": 133.4402913897544,
+   "tokens": 10,
+   "lower_ppl": 70.85154702005057,
+   "lower_tokens": 10,
+   "ratio": 0.5309606737376368,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      16.32687759399414,
+      22.063066482543945,
+      17.574710845947266,
+      33.43449020385742
+     ],
+     "length": 67
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      35.755706787109375,
+      21.033411026000977,
+      21.858495712280273,
+      19.234243392944336
+     ],
+     "length": 67
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-179",
+   "form": "original",
+   "text": "Who was the director of Rejected?",
+   "ppl": 89.11424213078492,
+   "tokens": 8,
+   "lower_ppl": 140.4040203635217,
+   "lower_tokens": 7,
+   "ratio": 1.5755508547944943,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      23.650802612304688,
+      21.411922454833984,
+      29.127445220947266,
+      20.930187225341797
+     ],
+     "length": 66
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      22.681177139282227,
+      31.236099243164062,
+      19.87822723388672,
+      19.819883346557617
+     ],
+     "length": 66
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-179",
+   "form": "rewrite1",
+   "text": "Who served as director for Rejected?",
+   "ppl": 280.943694766152,
+   "tokens": 8,
+   "lower_ppl": 828.4403602722377,
+   "lower_tokens": 7,
+   "ratio": 2.9487771952376556,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      24.43911361694336,
+      20.8306941986084,
+      29.47073745727539,
+      19.07122802734375
+     ],
+     "length": 66
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      21.951662063598633,
+      30.20176887512207,
+      19.115428924560547,
+      19.10401153564453
+     ],
+     "length": 66
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-179",
+   "form": "rewrite2",
+   "text": "Which person is credited with directing Rejected?",
+   "ppl": 684.5293837803931,
+   "tokens": 9,
+   "lower_ppl": 1961.509465794309,
+   "lower_tokens": 8,
+   "ratio": 2.865486146060882,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      25.92986488342285,
+      21.53921890258789,
+      28.588300704956055,
+      21.12317657470703
+     ],
+     "length": 67
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      22.723941802978516,
+      28.686668395996094,
+      21.065555572509766,
+      19.939311981201172
+     ],
+     "length": 67
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-179",
+   "form": "new",
+   "text": "Which person is credited with directing Perfect Understanding?",
+   "ppl": 981.0817955926026,
+   "tokens": 9,
+   "lower_ppl": 509.39304147311003,
+   "lower_tokens": 9,
+   "ratio": 0.5192156696429389,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      24.77353858947754,
+      23.06034278869629,
+      25.794315338134766,
+      23.03615379333496
+     ],
+     "length": 66
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      27.408910751342773,
+      26.789804458618164,
+      23.218233108520508,
+      18.636293411254883
+     ],
+     "length": 66
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-175",
+   "form": "original",
+   "text": "Who was the director of Toss?",
+   "ppl": 119.439688361748,
+   "tokens": 8,
+   "lower_ppl": 244.07992697580994,
+   "lower_tokens": 7,
+   "ratio": 2.0435412242249242,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      26.15823745727539,
+      21.294763565063477,
+      25.11337661743164,
+      19.865097045898438
+     ],
+     "length": 67
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      25.81260871887207,
+      21.06663703918457,
+      27.33956527709961,
+      20.560649871826172
+     ],
+     "length": 67
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-175",
+   "form": "rewrite1",
+   "text": "Who served as director for Toss?",
+   "ppl": 398.2398435425827,
+   "tokens": 8,
+   "lower_ppl": 992.6485247260331,
+   "lower_tokens": 7,
+   "ratio": 2.492589681373486,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      24.94135093688965,
+      19.737239837646484,
+      24.85968589782715,
+      20.035123825073242
+     ],
+     "length": 67
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      27.144838333129883,
+      21.72234344482422,
+      26.10540771484375,
+      20.467124938964844
+     ],
+     "length": 67
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-175",
+   "form": "rewrite2",
+   "text": "Which person is credited with directing Toss?",
+   "ppl": 875.5327081721399,
+   "tokens": 9,
+   "lower_ppl": 1172.4827729448393,
+   "lower_tokens": 8,
+   "ratio": 1.3391650157681094,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      25.430360794067383,
+      19.460458755493164,
+      25.968053817749023,
+      19.524829864501953
+     ],
+     "length": 68
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      25.952634811401367,
+      20.71232795715332,
+      27.534395217895508,
+      21.070226669311523
+     ],
+     "length": 68
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-175",
+   "form": "new",
+   "text": "Which person is credited with directing Walking and Talking?",
+   "ppl": 556.0771820840445,
+   "tokens": 10,
+   "lower_ppl": 336.20250407931127,
+   "lower_tokens": 10,
+   "ratio": 0.6045968345964217,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      35.69294738769531,
+      19.80811309814453,
+      21.49155616760254,
+      18.28466033935547
+     ],
+     "length": 65
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      22.751277923583984,
+      18.746826171875,
+      18.49655532836914,
+      34.22170639038086
+     ],
+     "length": 65
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-207",
+   "form": "original",
+   "text": "What is Dick Rude's occupation?",
+   "ppl": 113.97026743328438,
+   "tokens": 8,
+   "lower_ppl": 1282.2755496438856,
+   "lower_tokens": 7,
+   "ratio": 11.250965523920533,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.7806453704834,
+      20.06937599182129,
+      17.45929718017578,
+      32.5754508972168
+     ],
+     "length": 52
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      35.48394012451172,
+      19.460674285888672,
+      24.797550201416016,
+      20.979598999023438
+     ],
+     "length": 52
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-207",
+   "form": "rewrite1",
+   "text": "What work does Dick Rude do?",
+   "ppl": 216.14422951024702,
+   "tokens": 8,
+   "lower_ppl": 2152.7615956663917,
+   "lower_tokens": 7,
+   "ratio": 9.959838393762592,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      18.271995544433594,
+      19.858705520629883,
+      17.539287567138672,
+      33.710365295410156
+     ],
+     "length": 52
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      34.57916259765625,
+      17.985849380493164,
+      26.71997833251953,
+      21.515331268310547
+     ],
+     "length": 52
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-207",
+   "form": "rewrite2",
+   "text": "Which occupation is associated with Dick Rude?",
+   "ppl": 207.72890271337045,
+   "tokens": 9,
+   "lower_ppl": 814.8497261270704,
+   "lower_tokens": 8,
+   "ratio": 3.922659367490236,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      18.434879302978516,
+      18.913375854492188,
+      16.44316291809082,
+      32.198307037353516
+     ],
+     "length": 53
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      31.352005004882812,
+      17.035301208496094,
+      25.24327278137207,
+      20.274263381958008
+     ],
+     "length": 53
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-207",
+   "form": "new",
+   "text": "Which occupation is associated with Adam Darr?",
+   "ppl": 397.768526579299,
+   "tokens": 9,
+   "lower_ppl": 321.5249262837361,
+   "lower_tokens": 9,
+   "ratio": 0.8083216866069391,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      25.08542251586914,
+      27.89385986328125,
+      20.551429748535156,
+      21.318092346191406
+     ],
+     "length": 54
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      24.262346267700195,
+      18.421852111816406,
+      27.317846298217773,
+      19.664278030395508
+     ],
+     "length": 54
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-209",
+   "form": "original",
+   "text": "What is Richard Rishi's occupation?",
+   "ppl": 472.4263736681465,
+   "tokens": 8,
+   "lower_ppl": 125.86940198906406,
+   "lower_tokens": 9,
+   "ratio": 0.26643178493984837,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      20.34994888305664,
+      20.307634353637695,
+      26.142478942871094,
+      20.720306396484375
+     ],
+     "length": 52
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      26.620548248291016,
+      26.224809646606445,
+      21.945924758911133,
+      20.791324615478516
+     ],
+     "length": 52
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-209",
+   "form": "rewrite1",
+   "text": "What work does Richard Rishi do?",
+   "ppl": 959.4269667190753,
+   "tokens": 8,
+   "lower_ppl": 242.565907602578,
+   "lower_tokens": 9,
+   "ratio": 0.252823733349995,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.31757354736328,
+      19.258005142211914,
+      28.004825592041016,
+      20.68096351623535
+     ],
+     "length": 52
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      23.961891174316406,
+      26.893173217773438,
+      20.667566299438477,
+      20.083879470825195
+     ],
+     "length": 52
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-209",
+   "form": "rewrite2",
+   "text": "Which occupation is associated with Richard Rishi?",
+   "ppl": 520.9090571319402,
+   "tokens": 9,
+   "lower_ppl": 214.00302696602583,
+   "lower_tokens": 10,
+   "ratio": 0.4108260818967126,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.129606246948242,
+      17.729572296142578,
+      25.496984481811523,
+      19.17008399963379
+     ],
+     "length": 53
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      24.48423194885254,
+      24.156322479248047,
+      20.592477798461914,
+      19.285234451293945
+     ],
+     "length": 53
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-209",
+   "form": "new",
+   "text": "Which occupation is associated with Richard Faith?",
+   "ppl": 740.0890873274609,
+   "tokens": 8,
+   "lower_ppl": 319.6879977953462,
+   "lower_tokens": 9,
+   "ratio": 0.43195880505382533,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      27.440481185913086,
+      18.456836700439453,
+      24.04353904724121,
+      20.771608352661133
+     ],
+     "length": 52
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      22.175247192382812,
+      22.084152221679688,
+      18.747236251831055,
+      26.048261642456055
+     ],
+     "length": 52
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-210",
+   "form": "original",
+   "text": "What is Charles Martin Smith's occupation?",
+   "ppl": 97.70253853603813,
+   "tokens": 8,
+   "lower_ppl": 435.59877779703817,
+   "lower_tokens": 9,
+   "ratio": 4.458418218441326,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      17.95456314086914,
+      15.077688217163086,
+      17.739492416381836,
+      36.20464324951172
+     ],
+     "length": 53
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      36.2129020690918,
+      18.24042510986328,
+      17.479955673217773,
+      19.624935150146484
+     ],
+     "length": 53
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-210",
+   "form": "rewrite1",
+   "text": "What work does Charles Martin Smith do?",
+   "ppl": 247.32295227949183,
+   "tokens": 8,
+   "lower_ppl": 252.3331045849742,
+   "lower_tokens": 9,
+   "ratio": 1.020257530727761,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      18.658472061157227,
+      15.057574272155762,
+      17.125106811523438,
+      35.88652801513672
+     ],
+     "length": 53
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      36.227325439453125,
+      17.670921325683594,
+      17.43198013305664,
+      19.162818908691406
+     ],
+     "length": 53
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-210",
+   "form": "rewrite2",
+   "text": "Which occupation is associated with Charles Martin Smith?",
+   "ppl": 280.17773293138373,
+   "tokens": 9,
+   "lower_ppl": 105.44348592218941,
+   "lower_tokens": 10,
+   "ratio": 0.3763449893714887,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.357513427734375,
+      15.152195930480957,
+      17.424280166625977,
+      35.4193115234375
+     ],
+     "length": 54
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      35.88615417480469,
+      18.14301109313965,
+      17.929664611816406,
+      20.351730346679688
+     ],
+     "length": 54
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-210",
+   "form": "new",
+   "text": "Which occupation is associated with Carolyn Eisele?",
+   "ppl": 244.1082513098375,
+   "tokens": 10,
+   "lower_ppl": 61.15716222338533,
+   "lower_tokens": 12,
+   "ratio": 0.25053295779732093,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      24.968338012695312,
+      24.94436264038086,
+      22.614233016967773,
+      20.60232162475586
+     ],
+     "length": 55
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      20.08684730529785,
+      19.605823516845703,
+      23.085296630859375,
+      24.254030227661133
+     ],
+     "length": 55
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-214",
+   "form": "original",
+   "text": "What is Maurice Le Boucher's occupation?",
+   "ppl": 248.23435874191506,
+   "tokens": 9,
+   "lower_ppl": 463.1043022202523,
+   "lower_tokens": 10,
+   "ratio": 1.8655930813418693,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      22.134950637817383,
+      25.875242233276367,
+      20.745710372924805,
+      28.546218872070312
+     ],
+     "length": 53
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      33.61216735839844,
+      20.107635498046875,
+      22.579490661621094,
+      20.620777130126953
+     ],
+     "length": 53
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-214",
+   "form": "rewrite1",
+   "text": "What work does Maurice Le Boucher do?",
+   "ppl": 409.4208661837836,
+   "tokens": 9,
+   "lower_ppl": 1057.3369965745794,
+   "lower_tokens": 10,
+   "ratio": 2.582518586387717,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      21.598421096801758,
+      25.141036987304688,
+      20.3612060546875,
+      30.491193771362305
+     ],
+     "length": 53
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      33.82491683959961,
+      20.209930419921875,
+      21.92204475402832,
+      20.763263702392578
+     ],
+     "length": 53
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-214",
+   "form": "rewrite2",
+   "text": "Which occupation is associated with Maurice Le Boucher?",
+   "ppl": 461.88546117225803,
+   "tokens": 10,
+   "lower_ppl": 566.1440714811064,
+   "lower_tokens": 11,
+   "ratio": 1.2257239490592358,
+   "normal": [
+    {
+     "pred": 3,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      20.640972137451172,
+      22.1999568939209,
+      18.665531158447266,
+      28.226276397705078
+     ],
+     "length": 54
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 3,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      30.889326095581055,
+      19.263500213623047,
+      22.65266990661621,
+      19.96487045288086
+     ],
+     "length": 54
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-214",
+   "form": "new",
+   "text": "Which occupation is associated with Maurizio Belpietro?",
+   "ppl": 326.69373936839446,
+   "tokens": 12,
+   "lower_ppl": 326.22388996885013,
+   "lower_tokens": 12,
+   "ratio": 0.9985618047029223,
+   "normal": [
+    {
+     "pred": 0,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      28.151880264282227,
+      24.950895309448242,
+      23.706100463867188,
+      22.476465225219727
+     ],
+     "length": 57
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      21.529285430908203,
+      23.73979949951172,
+      22.453786849975586,
+      27.75882911682129
+     ],
+     "length": 57
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-192",
+   "form": "original",
+   "text": "What sport does Congo women's national handball team play?",
+   "ppl": 117.74277469775316,
+   "tokens": 12,
+   "lower_ppl": 420.9890946164947,
+   "lower_tokens": 13,
+   "ratio": 3.5754983326762746,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      17.363481521606445,
+      16.122045516967773,
+      35.126441955566406,
+      16.110374450683594
+     ],
+     "length": 58
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.888751983642578,
+      36.814334869384766,
+      16.696516036987305,
+      17.759313583374023
+     ],
+     "length": 58
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-192",
+   "form": "rewrite1",
+   "text": "In which sport does Congo women's national handball team compete?",
+   "ppl": 90.1260320787535,
+   "tokens": 13,
+   "lower_ppl": 58.24174903154123,
+   "lower_tokens": 14,
+   "ratio": 0.6462255986222571,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      18.48699188232422,
+      16.3922176361084,
+      35.36220932006836,
+      17.42203140258789
+     ],
+     "length": 59
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.65840721130371,
+      36.1334228515625,
+      17.685209274291992,
+      18.858030319213867
+     ],
+     "length": 59
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-192",
+   "form": "rewrite2",
+   "text": "Which sport is Congo women's national handball team associated with?",
+   "ppl": 79.62233926365124,
+   "tokens": 13,
+   "lower_ppl": 98.39992987234542,
+   "lower_tokens": 14,
+   "ratio": 1.2358331943315113,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      16.666414260864258,
+      15.57933521270752,
+      36.0172233581543,
+      16.739788055419922
+     ],
+     "length": 59
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.470306396484375,
+      37.119258880615234,
+      16.641494750976562,
+      18.461442947387695
+     ],
+     "length": 59
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-192",
+   "form": "new",
+   "text": "Which sport is Italy men's national volleyball team associated with?",
+   "ppl": 141.53814053996027,
+   "tokens": 12,
+   "lower_ppl": 121.1926765719481,
+   "lower_tokens": 13,
+   "ratio": 0.8562545481352565,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      16.559972763061523,
+      13.560859680175781,
+      37.07405471801758,
+      16.204933166503906
+     ],
+     "length": 57
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      15.518224716186523,
+      37.70695114135742,
+      16.973724365234375,
+      18.865970611572266
+     ],
+     "length": 57
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-195",
+   "form": "original",
+   "text": "What sport does Dimitri P√§tzold play?",
+   "ppl": 308.2624379596421,
+   "tokens": 12,
+   "lower_ppl": 397.42774144227616,
+   "lower_tokens": 13,
+   "ratio": 1.2892512758700352,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      28.06374168395996,
+      23.639005661010742,
+      30.731813430786133,
+      20.224977493286133
+     ],
+     "length": 58
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      20.86750030517578,
+      28.343769073486328,
+      19.84042739868164,
+      28.739412307739258
+     ],
+     "length": 58
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-195",
+   "form": "rewrite1",
+   "text": "In which sport does Dimitri P√§tzold compete?",
+   "ppl": 285.0499614602767,
+   "tokens": 13,
+   "lower_ppl": 203.34674512749402,
+   "lower_tokens": 14,
+   "ratio": 0.7133722947576386,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      24.57943344116211,
+      26.573118209838867,
+      25.270771026611328,
+      20.825368881225586
+     ],
+     "length": 59
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      20.262155532836914,
+      25.650856018066406,
+      23.61434555053711,
+      25.638999938964844
+     ],
+     "length": 59
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-195",
+   "form": "rewrite2",
+   "text": "Which sport is Dimitri P√§tzold associated with?",
+   "ppl": 245.67902410640352,
+   "tokens": 13,
+   "lower_ppl": 173.6868336818053,
+   "lower_tokens": 14,
+   "ratio": 0.7069664751134048,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      28.104408264160156,
+      23.906944274902344,
+      30.376773834228516,
+      20.91463279724121
+     ],
+     "length": 59
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      20.443021774291992,
+      28.34732437133789,
+      19.7916202545166,
+      29.708112716674805
+     ],
+     "length": 59
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-195",
+   "form": "new",
+   "text": "Which sport is Josh Vanlandingham associated with?",
+   "ppl": 153.79554869160643,
+   "tokens": 10,
+   "lower_ppl": 104.56579414581051,
+   "lower_tokens": 11,
+   "ratio": 0.6799013042665344,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      27.350034713745117,
+      27.56144142150879,
+      20.6147403717041,
+      22.652305603027344
+     ],
+     "length": 57
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 0,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      22.532358169555664,
+      21.554489135742188,
+      25.62870979309082,
+      26.081586837768555
+     ],
+     "length": 57
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-193",
+   "form": "original",
+   "text": "What sport does Dorus de Vries play?",
+   "ppl": 54.01748497671334,
+   "tokens": 10,
+   "lower_ppl": 188.99358451889248,
+   "lower_tokens": 10,
+   "ratio": 3.4987483145571594,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      20.345857620239258,
+      14.90440845489502,
+      32.889434814453125,
+      18.24249839782715
+     ],
+     "length": 55
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      21.360994338989258,
+      34.08404541015625,
+      17.777347564697266,
+      20.989992141723633
+     ],
+     "length": 55
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-193",
+   "form": "rewrite1",
+   "text": "In which sport does Dorus de Vries compete?",
+   "ppl": 76.35499789698923,
+   "tokens": 11,
+   "lower_ppl": 145.55700054292106,
+   "lower_tokens": 11,
+   "ratio": 1.9063192266640157,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.459280014038086,
+      15.397688865661621,
+      32.40278625488281,
+      19.872758865356445
+     ],
+     "length": 56
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      20.599191665649414,
+      33.32952880859375,
+      18.073152542114258,
+      22.956212997436523
+     ],
+     "length": 56
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-193",
+   "form": "rewrite2",
+   "text": "Which sport is Dorus de Vries associated with?",
+   "ppl": 53.64917914904044,
+   "tokens": 11,
+   "lower_ppl": 112.03341799422483,
+   "lower_tokens": 11,
+   "ratio": 2.0882596858190445,
+   "normal": [
+    {
+     "pred": 2,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      19.955278396606445,
+      15.251681327819824,
+      34.405120849609375,
+      18.655168533325195
+     ],
+     "length": 56
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 2,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      20.300811767578125,
+      36.21131134033203,
+      18.29442596435547,
+      22.07245445251465
+     ],
+     "length": 56
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-193",
+   "form": "new",
+   "text": "Which sport is Christophe Ott associated with?",
+   "ppl": 731.3677774360544,
+   "tokens": 9,
+   "lower_ppl": 443.6824489118533,
+   "lower_tokens": 9,
+   "ratio": 0.606647520714222,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      28.38381004333496,
+      29.7269229888916,
+      23.568178176879883,
+      20.666358947753906
+     ],
+     "length": 58
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      20.753400802612305,
+      24.42873764038086,
+      28.951990127563477,
+      23.324953079223633
+     ],
+     "length": 58
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-196",
+   "form": "original",
+   "text": "What sport does Olympique Lillois play?",
+   "ppl": 114.65974693365531,
+   "tokens": 10,
+   "lower_ppl": 164.85652035145796,
+   "lower_tokens": 11,
+   "ratio": 1.4377889779126027,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      16.458534240722656,
+      38.011962890625,
+      16.42262840270996,
+      17.255491256713867
+     ],
+     "length": 55
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.623659133911133,
+      13.05511474609375,
+      36.04484176635742,
+      14.022271156311035
+     ],
+     "length": 55
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-196",
+   "form": "rewrite1",
+   "text": "In which sport does Olympique Lillois compete?",
+   "ppl": 115.3761762810979,
+   "tokens": 11,
+   "lower_ppl": 71.82550398669808,
+   "lower_tokens": 12,
+   "ratio": 0.6225332326121235,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      16.916400909423828,
+      36.79761505126953,
+      16.602386474609375,
+      18.1301212310791
+     ],
+     "length": 56
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      17.19082260131836,
+      12.902215003967285,
+      34.46355056762695,
+      14.202719688415527
+     ],
+     "length": 56
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-196",
+   "form": "rewrite2",
+   "text": "Which sport is Olympique Lillois associated with?",
+   "ppl": 87.45456003558067,
+   "tokens": 11,
+   "lower_ppl": 83.53384883803464,
+   "lower_tokens": 12,
+   "ratio": 0.95516859045485,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      16.24655532836914,
+      38.75694274902344,
+      16.532026290893555,
+      18.511842727661133
+     ],
+     "length": 56
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.27390480041504,
+      13.332582473754883,
+      37.27726364135742,
+      15.42324447631836
+     ],
+     "length": 56
+    }
+   ]
+  },
+  {
+   "id": "PopQA-TP-196",
+   "form": "new",
+   "text": "Which sport is Houston Dynamo FC associated with?",
+   "ppl": 105.16339644711955,
+   "tokens": 9,
+   "lower_ppl": 140.0193482832304,
+   "lower_tokens": 11,
+   "ratio": 1.3314456646865513,
+   "normal": [
+    {
+     "pred": 1,
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "logits": [
+      15.567740440368652,
+      38.21640396118164,
+      16.962072372436523,
+      19.08228874206543
+     ],
+     "length": 55
+    }
+   ],
+   "reverse": [
+    {
+     "pred": 1,
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "logits": [
+      16.99641990661621,
+      14.493986129760742,
+      36.92243957519531,
+      16.314842224121094
+     ],
+     "length": 55
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+﻿model,tag,anchors,changes,ids
+q25,base,200,0,
+q25,A12,200,0,
+q25,B12,200,1,MMLU/conceptual_physics/68
+q2,base,200,1,MMLU/high_school_statistics/209
+q2,A12,200,0,
+q2,B12,200,0,
+intern,base,200,1,MMLU/formal_logic/8
+intern,A12,200,0,
+intern,B12,200,0,

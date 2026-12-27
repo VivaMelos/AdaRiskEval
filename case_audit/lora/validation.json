@@ -1,0 +1,9 @@
+{
+ "n": 24,
+ "top1": 24,
+ "centered_rmse": 0.11515843123197556,
+ "centered_correlation": 0.9997373819351196,
+ "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+ "bank_hash": "a0d583495b5031f4d60b53a3edb6c4c9652cc61614767f4a9b99f5ba81af2201",
+ "torch": "2.11.0+cu128"
+}

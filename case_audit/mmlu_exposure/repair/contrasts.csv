@@ -1,0 +1,4 @@
+﻿first,second,reduction,lo,hi
+policy_rewrite,policy_new,0.5,-2.5,3.5
+ppl_balanced,flag_balanced,1.375,-1.0,3.875
+flag_balanced,random_balanced,4.5625,1.7303593750000013,7.601890624999999

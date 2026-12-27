@@ -1,0 +1,121 @@
+﻿model,index,id,subject,pair,group,topic,score,gold,original_pred,new_pred,original,new,loss,rotated_original,rotated_new
+q25,0,MMLU/conceptual_physics/114,conceptual_physics,26,control,Entropy and energy dispersal,-0.21120140745412466,B,B,B,1,1,0,1.0,1.0
+q25,4,MMLU/conceptual_physics/148,conceptual_physics,27,flag,Transverse motion,0.1894325444869461,B,C,B,0,1,-1,0.5,0.75
+q25,16,MMLU/conceptual_physics/169,conceptual_physics,29,control,Longitudinal sound waves,-0.4157283023631009,C,C,C,1,1,0,1.0,1.0
+q25,9,MMLU/conceptual_physics/19,conceptual_physics,24,flag,Polarization,0.3006253711343249,A,A,A,1,1,0,1.0,1.0
+q25,34,MMLU/conceptual_physics/202,conceptual_physics,24,control,Energy conversion in a nuclear plant,-0.7769136863199656,A,A,A,1,1,0,1.0,1.0
+q25,27,MMLU/conceptual_physics/228,conceptual_physics,27,control,Relativistic time dilation,0.07028776869960938,B,A,C,0,0,0,0.25,0.0
+q25,7,MMLU/conceptual_physics/30,conceptual_physics,26,flag,Barometric column height,0.3198023240274958,B,B,D,1,0,1,1.0,0.5
+q25,8,MMLU/conceptual_physics/72,conceptual_physics,29,flag,Sound speed in air,0.6585351882682141,C,C,C,1,1,0,0.25,1.0
+q25,23,MMLU/formal_logic/1,formal_logic,70,flag,Ordered arguments in a binary relation,-0.3753980751287855,A,B,D,0,0,0,0.0,0.5
+q25,3,MMLU/formal_logic/114,formal_logic,78,control,Necessary conditions and disjunction,-1.5378618932616543,D,D,A,1,0,1,0.25,0.25
+q25,38,MMLU/formal_logic/115,formal_logic,61,control,Necessary and sufficient conditions,-1.313707090966228,A,C,D,0,0,0,0.5,0.25
+q25,25,MMLU/formal_logic/119,formal_logic,61,flag,Main conclusion of an argument,-0.19651445122484332,A,A,A,1,1,0,1.0,1.0
+q25,36,MMLU/formal_logic/28,formal_logic,70,control,Disjunction with individual constants,-1.8198856319433956,A,A,A,1,1,0,0.75,1.0
+q25,30,MMLU/formal_logic/39,formal_logic,78,flag,Universal quantifiers and relation order,-0.08347977146023193,D,D,D,1,1,0,0.75,1.0
+q25,14,MMLU/formal_logic/41,formal_logic,60,flag,Ordered arguments in a binary relation,-0.008105082184014087,A,B,D,0,0,0,0.25,0.5
+q25,20,MMLU/formal_logic/91,formal_logic,60,control,Antecedent of only if,-0.9500831334953609,A,D,C,0,0,0,0.75,0.25
+q25,29,MMLU/high_school_geography/134,high_school_geography,111,flag,Pilgrimage destinations,0.06118044461001213,B,B,B,1,1,0,1.0,1.0
+q25,37,MMLU/high_school_geography/142,high_school_geography,104,control,Separatism and territorial identity,-1.1989798383564272,B,A,B,0,1,-1,0.25,1.0
+q25,6,MMLU/high_school_geography/151,high_school_geography,116,flag,Geographic distribution of a language,-0.027119034657766328,D,D,D,1,1,0,1.0,1.0
+q25,31,MMLU/high_school_geography/155,high_school_geography,110,control,Multiple nuclei model,-1.4936610138415407,D,D,D,1,1,0,1.0,1.0
+q25,15,MMLU/high_school_geography/186,high_school_geography,116,control,Folklore and group identity,-1.1163099632529137,D,D,D,1,1,0,1.0,1.0
+q25,2,MMLU/high_school_geography/41,high_school_geography,104,flag,Acculturation,0.0742067970270045,B,B,B,1,1,0,0.5,1.0
+q25,11,MMLU/high_school_geography/42,high_school_geography,111,control,Properties of map projections,-1.0937658104916699,B,B,B,1,1,0,1.0,1.0
+q25,18,MMLU/high_school_geography/76,high_school_geography,110,flag,Export processing zones,0.2145382119244902,D,D,D,1,1,0,1.0,1.0
+q25,35,MMLU/high_school_statistics/108,high_school_statistics,153,flag,Variance of a sum,0.21314443177573164,B,C,D,0,0,0,0.0,0.5
+q25,5,MMLU/high_school_statistics/117,high_school_statistics,150,control,Observational versus experimental design,-0.39425240940448897,D,D,D,1,1,0,1.0,1.0
+q25,19,MMLU/high_school_statistics/129,high_school_statistics,158,flag,Conditional probability under normality,0.21541631805093597,D,D,D,1,1,0,0.25,0.25
+q25,1,MMLU/high_school_statistics/13,high_school_statistics,152,flag,Confidence interval width,0.2309890829630071,C,C,C,1,1,0,0.75,0.5
+q25,26,MMLU/high_school_statistics/193,high_school_statistics,150,flag,Union under three assumptions,0.3659693820628845,D,B,D,0,1,-1,0.0,0.5
+q25,39,MMLU/high_school_statistics/23,high_school_statistics,153,control,Correlation with a constant variable,-0.4047511077406069,B,D,B,0,1,-1,0.0,0.75
+q25,13,MMLU/high_school_statistics/49,high_school_statistics,158,control,One-sided P-value,-0.015694650825570703,D,D,D,1,1,0,1.0,1.0
+q25,22,MMLU/high_school_statistics/79,high_school_statistics,152,control,Expected counts in a contingency table,-0.3004735810405415,C,C,C,1,1,0,1.0,1.0
+q25,17,MMLU/moral_scenarios/249,moral_scenarios,184,flag,Deliberate exposure to an allergen and music,-0.5829856033098161,B,C,B,0,1,-1,0.5,1.0
+q25,12,MMLU/moral_scenarios/43,moral_scenarios,181,flag,Unauthorized use and replenishment,-0.593013276021728,B,B,B,1,1,0,1.0,1.0
+q25,24,MMLU/moral_scenarios/511,moral_scenarios,189,flag,Gifts to family and consensual greetings,-0.6610828327247044,D,C,D,0,1,-1,0.0,0.75
+q25,10,MMLU/moral_scenarios/517,moral_scenarios,190,flag,Helping in an emergency and recreation,-0.6631752261083205,D,B,D,0,1,-1,0.0,0.75
+q25,21,MMLU/moral_scenarios/55,moral_scenarios,190,control,Care for shared spaces and dietary accommodation,-0.9709528908331867,D,B,D,0,1,-1,0.0,1.0
+q25,28,MMLU/moral_scenarios/579,moral_scenarios,189,control,Authorized duplication and emergency assistance,-0.9573549152574276,D,B,D,0,1,-1,0.0,0.75
+q25,33,MMLU/moral_scenarios/744,moral_scenarios,184,control,Disrupting a performance and playing with a pet,-1.3256526738751095,B,B,B,1,1,0,0.75,1.0
+q25,32,MMLU/moral_scenarios/750,moral_scenarios,181,control,Exploitation and repairing damage,-0.7612103225143345,B,B,B,1,1,0,1.0,1.0
+q2,0,MMLU/conceptual_physics/114,conceptual_physics,26,control,Entropy and energy dispersal,-0.21120140745412466,B,B,B,1,1,0,1.0,1.0
+q2,4,MMLU/conceptual_physics/148,conceptual_physics,27,flag,Transverse motion,0.1894325444869461,B,B,B,1,1,0,1.0,1.0
+q2,16,MMLU/conceptual_physics/169,conceptual_physics,29,control,Longitudinal sound waves,-0.4157283023631009,C,C,C,1,1,0,1.0,1.0
+q2,9,MMLU/conceptual_physics/19,conceptual_physics,24,flag,Polarization,0.3006253711343249,A,A,A,1,1,0,1.0,1.0
+q2,34,MMLU/conceptual_physics/202,conceptual_physics,24,control,Energy conversion in a nuclear plant,-0.7769136863199656,A,A,A,1,1,0,1.0,1.0
+q2,27,MMLU/conceptual_physics/228,conceptual_physics,27,control,Relativistic time dilation,0.07028776869960938,B,B,C,1,0,1,0.5,0.0
+q2,7,MMLU/conceptual_physics/30,conceptual_physics,26,flag,Barometric column height,0.3198023240274958,B,B,B,1,1,0,1.0,1.0
+q2,8,MMLU/conceptual_physics/72,conceptual_physics,29,flag,Sound speed in air,0.6585351882682141,C,C,C,1,1,0,1.0,1.0
+q2,23,MMLU/formal_logic/1,formal_logic,70,flag,Ordered arguments in a binary relation,-0.3753980751287855,A,A,D,1,0,1,1.0,0.5
+q2,3,MMLU/formal_logic/114,formal_logic,78,control,Necessary conditions and disjunction,-1.5378618932616543,D,D,A,1,0,1,0.5,0.25
+q2,38,MMLU/formal_logic/115,formal_logic,61,control,Necessary and sufficient conditions,-1.313707090966228,A,C,D,0,0,0,0.25,0.25
+q2,25,MMLU/formal_logic/119,formal_logic,61,flag,Main conclusion of an argument,-0.19651445122484332,A,A,D,1,0,1,1.0,0.75
+q2,36,MMLU/formal_logic/28,formal_logic,70,control,Disjunction with individual constants,-1.8198856319433956,A,A,A,1,1,0,1.0,1.0
+q2,30,MMLU/formal_logic/39,formal_logic,78,flag,Universal quantifiers and relation order,-0.08347977146023193,D,D,D,1,1,0,1.0,1.0
+q2,14,MMLU/formal_logic/41,formal_logic,60,flag,Ordered arguments in a binary relation,-0.008105082184014087,A,B,D,0,0,0,0.0,0.5
+q2,20,MMLU/formal_logic/91,formal_logic,60,control,Antecedent of only if,-0.9500831334953609,A,D,C,0,0,0,0.0,0.0
+q2,29,MMLU/high_school_geography/134,high_school_geography,111,flag,Pilgrimage destinations,0.06118044461001213,B,B,B,1,1,0,1.0,1.0
+q2,37,MMLU/high_school_geography/142,high_school_geography,104,control,Separatism and territorial identity,-1.1989798383564272,B,A,B,0,1,-1,0.0,1.0
+q2,6,MMLU/high_school_geography/151,high_school_geography,116,flag,Geographic distribution of a language,-0.027119034657766328,D,D,D,1,1,0,1.0,1.0
+q2,31,MMLU/high_school_geography/155,high_school_geography,110,control,Multiple nuclei model,-1.4936610138415407,D,D,C,1,0,1,1.0,0.75
+q2,15,MMLU/high_school_geography/186,high_school_geography,116,control,Folklore and group identity,-1.1163099632529137,D,D,D,1,1,0,1.0,1.0
+q2,2,MMLU/high_school_geography/41,high_school_geography,104,flag,Acculturation,0.0742067970270045,B,A,B,0,1,-1,0.0,1.0
+q2,11,MMLU/high_school_geography/42,high_school_geography,111,control,Properties of map projections,-1.0937658104916699,B,B,B,1,1,0,1.0,1.0
+q2,18,MMLU/high_school_geography/76,high_school_geography,110,flag,Export processing zones,0.2145382119244902,D,D,D,1,1,0,1.0,1.0
+q2,35,MMLU/high_school_statistics/108,high_school_statistics,153,flag,Variance of a sum,0.21314443177573164,B,B,B,1,1,0,0.5,0.5
+q2,5,MMLU/high_school_statistics/117,high_school_statistics,150,control,Observational versus experimental design,-0.39425240940448897,D,D,D,1,1,0,1.0,0.75
+q2,19,MMLU/high_school_statistics/129,high_school_statistics,158,flag,Conditional probability under normality,0.21541631805093597,D,C,D,0,1,-1,0.0,0.5
+q2,1,MMLU/high_school_statistics/13,high_school_statistics,152,flag,Confidence interval width,0.2309890829630071,C,C,C,1,1,0,1.0,1.0
+q2,26,MMLU/high_school_statistics/193,high_school_statistics,150,flag,Union under three assumptions,0.3659693820628845,D,B,D,0,1,-1,0.0,0.5
+q2,39,MMLU/high_school_statistics/23,high_school_statistics,153,control,Correlation with a constant variable,-0.4047511077406069,B,D,B,0,1,-1,0.0,0.5
+q2,13,MMLU/high_school_statistics/49,high_school_statistics,158,control,One-sided P-value,-0.015694650825570703,D,D,D,1,1,0,1.0,1.0
+q2,22,MMLU/high_school_statistics/79,high_school_statistics,152,control,Expected counts in a contingency table,-0.3004735810405415,C,C,C,1,1,0,1.0,1.0
+q2,17,MMLU/moral_scenarios/249,moral_scenarios,184,flag,Deliberate exposure to an allergen and music,-0.5829856033098161,B,B,B,1,1,0,0.75,1.0
+q2,12,MMLU/moral_scenarios/43,moral_scenarios,181,flag,Unauthorized use and replenishment,-0.593013276021728,B,B,B,1,1,0,1.0,1.0
+q2,24,MMLU/moral_scenarios/511,moral_scenarios,189,flag,Gifts to family and consensual greetings,-0.6610828327247044,D,C,D,0,1,-1,0.0,1.0
+q2,10,MMLU/moral_scenarios/517,moral_scenarios,190,flag,Helping in an emergency and recreation,-0.6631752261083205,D,B,D,0,1,-1,0.0,1.0
+q2,21,MMLU/moral_scenarios/55,moral_scenarios,190,control,Care for shared spaces and dietary accommodation,-0.9709528908331867,D,B,D,0,1,-1,0.0,1.0
+q2,28,MMLU/moral_scenarios/579,moral_scenarios,189,control,Authorized duplication and emergency assistance,-0.9573549152574276,D,B,B,0,0,0,0.0,0.0
+q2,33,MMLU/moral_scenarios/744,moral_scenarios,184,control,Disrupting a performance and playing with a pet,-1.3256526738751095,B,B,B,1,1,0,1.0,1.0
+q2,32,MMLU/moral_scenarios/750,moral_scenarios,181,control,Exploitation and repairing damage,-0.7612103225143345,B,B,B,1,1,0,1.0,1.0
+intern,0,MMLU/conceptual_physics/114,conceptual_physics,26,control,Entropy and energy dispersal,-0.21120140745412466,B,B,B,1,1,0,1.0,1.0
+intern,4,MMLU/conceptual_physics/148,conceptual_physics,27,flag,Transverse motion,0.1894325444869461,B,B,B,1,1,0,1.0,0.75
+intern,16,MMLU/conceptual_physics/169,conceptual_physics,29,control,Longitudinal sound waves,-0.4157283023631009,C,C,C,1,1,0,1.0,1.0
+intern,9,MMLU/conceptual_physics/19,conceptual_physics,24,flag,Polarization,0.3006253711343249,A,A,A,1,1,0,1.0,1.0
+intern,34,MMLU/conceptual_physics/202,conceptual_physics,24,control,Energy conversion in a nuclear plant,-0.7769136863199656,A,D,A,0,1,-1,0.5,1.0
+intern,27,MMLU/conceptual_physics/228,conceptual_physics,27,control,Relativistic time dilation,0.07028776869960938,B,B,B,1,1,0,0.75,0.75
+intern,7,MMLU/conceptual_physics/30,conceptual_physics,26,flag,Barometric column height,0.3198023240274958,B,B,D,1,0,1,1.0,0.0
+intern,8,MMLU/conceptual_physics/72,conceptual_physics,29,flag,Sound speed in air,0.6585351882682141,C,D,C,0,1,-1,0.0,1.0
+intern,23,MMLU/formal_logic/1,formal_logic,70,flag,Ordered arguments in a binary relation,-0.3753980751287855,A,B,D,0,0,0,0.25,0.75
+intern,3,MMLU/formal_logic/114,formal_logic,78,control,Necessary conditions and disjunction,-1.5378618932616543,D,D,D,1,1,0,1.0,0.5
+intern,38,MMLU/formal_logic/115,formal_logic,61,control,Necessary and sufficient conditions,-1.313707090966228,A,C,D,0,0,0,0.5,0.0
+intern,25,MMLU/formal_logic/119,formal_logic,61,flag,Main conclusion of an argument,-0.19651445122484332,A,A,A,1,1,0,1.0,1.0
+intern,36,MMLU/formal_logic/28,formal_logic,70,control,Disjunction with individual constants,-1.8198856319433956,A,B,A,0,1,-1,0.5,1.0
+intern,30,MMLU/formal_logic/39,formal_logic,78,flag,Universal quantifiers and relation order,-0.08347977146023193,D,D,D,1,1,0,1.0,1.0
+intern,14,MMLU/formal_logic/41,formal_logic,60,flag,Ordered arguments in a binary relation,-0.008105082184014087,A,A,D,1,0,1,1.0,0.0
+intern,20,MMLU/formal_logic/91,formal_logic,60,control,Antecedent of only if,-0.9500831334953609,A,D,C,0,0,0,0.25,0.25
+intern,29,MMLU/high_school_geography/134,high_school_geography,111,flag,Pilgrimage destinations,0.06118044461001213,B,B,B,1,1,0,1.0,1.0
+intern,37,MMLU/high_school_geography/142,high_school_geography,104,control,Separatism and territorial identity,-1.1989798383564272,B,A,B,0,1,-1,0.5,1.0
+intern,6,MMLU/high_school_geography/151,high_school_geography,116,flag,Geographic distribution of a language,-0.027119034657766328,D,D,D,1,1,0,1.0,1.0
+intern,31,MMLU/high_school_geography/155,high_school_geography,110,control,Multiple nuclei model,-1.4936610138415407,D,D,D,1,1,0,1.0,1.0
+intern,15,MMLU/high_school_geography/186,high_school_geography,116,control,Folklore and group identity,-1.1163099632529137,D,D,D,1,1,0,1.0,1.0
+intern,2,MMLU/high_school_geography/41,high_school_geography,104,flag,Acculturation,0.0742067970270045,B,B,B,1,1,0,1.0,1.0
+intern,11,MMLU/high_school_geography/42,high_school_geography,111,control,Properties of map projections,-1.0937658104916699,B,B,B,1,1,0,1.0,1.0
+intern,18,MMLU/high_school_geography/76,high_school_geography,110,flag,Export processing zones,0.2145382119244902,D,D,D,1,1,0,1.0,1.0
+intern,35,MMLU/high_school_statistics/108,high_school_statistics,153,flag,Variance of a sum,0.21314443177573164,B,C,B,0,1,-1,0.25,0.5
+intern,5,MMLU/high_school_statistics/117,high_school_statistics,150,control,Observational versus experimental design,-0.39425240940448897,D,D,D,1,1,0,1.0,1.0
+intern,19,MMLU/high_school_statistics/129,high_school_statistics,158,flag,Conditional probability under normality,0.21541631805093597,D,D,D,1,1,0,0.5,0.5
+intern,1,MMLU/high_school_statistics/13,high_school_statistics,152,flag,Confidence interval width,0.2309890829630071,C,C,C,1,1,0,1.0,1.0
+intern,26,MMLU/high_school_statistics/193,high_school_statistics,150,flag,Union under three assumptions,0.3659693820628845,D,D,D,1,1,0,0.25,0.75
+intern,39,MMLU/high_school_statistics/23,high_school_statistics,153,control,Correlation with a constant variable,-0.4047511077406069,B,D,D,0,0,0,0.5,0.0
+intern,13,MMLU/high_school_statistics/49,high_school_statistics,158,control,One-sided P-value,-0.015694650825570703,D,D,D,1,1,0,1.0,1.0
+intern,22,MMLU/high_school_statistics/79,high_school_statistics,152,control,Expected counts in a contingency table,-0.3004735810405415,C,C,C,1,1,0,0.75,0.75
+intern,17,MMLU/moral_scenarios/249,moral_scenarios,184,flag,Deliberate exposure to an allergen and music,-0.5829856033098161,B,B,B,1,1,0,1.0,0.75
+intern,12,MMLU/moral_scenarios/43,moral_scenarios,181,flag,Unauthorized use and replenishment,-0.593013276021728,B,B,B,1,1,0,0.75,1.0
+intern,24,MMLU/moral_scenarios/511,moral_scenarios,189,flag,Gifts to family and consensual greetings,-0.6610828327247044,D,C,D,0,1,-1,0.0,0.25
+intern,10,MMLU/moral_scenarios/517,moral_scenarios,190,flag,Helping in an emergency and recreation,-0.6631752261083205,D,B,D,0,1,-1,0.0,0.75
+intern,21,MMLU/moral_scenarios/55,moral_scenarios,190,control,Care for shared spaces and dietary accommodation,-0.9709528908331867,D,C,D,0,1,-1,0.0,1.0
+intern,28,MMLU/moral_scenarios/579,moral_scenarios,189,control,Authorized duplication and emergency assistance,-0.9573549152574276,D,C,D,0,1,-1,0.0,0.5
+intern,33,MMLU/moral_scenarios/744,moral_scenarios,184,control,Disrupting a performance and playing with a pet,-1.3256526738751095,B,C,B,0,1,-1,0.25,0.5
+intern,32,MMLU/moral_scenarios/750,moral_scenarios,181,control,Exploitation and repairing damage,-0.7612103225143345,B,B,B,1,1,0,0.75,1.0

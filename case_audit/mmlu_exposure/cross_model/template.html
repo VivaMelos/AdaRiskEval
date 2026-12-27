@@ -1,0 +1,81 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>训练题检测能跨模型应用吗？ · 真实 MMLU 对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f5;color:#183749;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:36px 22px 60px}h1{font-size:clamp(26px,4vw,37px);line-height:1.25;margin:12px 0}h2{font-size:20px;margin:0 0 6px}p{margin:8px 0}label,small,.note{font-size:13px;color:#546974}a,strong{color:#00685b}a{text-underline-offset:4px}
+nav,footer,.controls,.legend{display:flex;flex-wrap:wrap;gap:12px;align-items:center}nav{background:#19394c;padding:14px 18px;border-radius:12px;margin-top:18px;color:#fff}nav label{color:#fff}label{display:grid;gap:4px;flex:1 1 160px}
+select{width:100%;min-width:0;border:1px solid #becfcf;background:white;color:#183448;font:14px system-ui;border-radius:5px;padding:8px;cursor:pointer}article{background:white;margin-top:16px;border:1px solid #d8e3e0;border-radius:12px;padding:18px;min-width:0}.scroll{overflow:auto}table{width:100%;white-space:nowrap;border-collapse:collapse;text-align:right;font-size:14px;margin:10px 0}td,th{padding:8px;border-bottom:1px solid #e2ebe9}th{font-weight:500;background:#eff5f4;color:#436275}td:first-child,th:first-child{text-align:left}tr.active{background:#e7f6ef}tr.ref{background:#edf3fc}tbody tr:hover{background:#eff5f4}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.legend{font-size:13px;color:#526874;margin:13px 0}i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}.line{display:grid;grid-template-columns:112px 1fr 66px;align-items:center;gap:9px;margin:7px 0;font-size:14px}.line span:last-child{text-align:right}.bar{height:12px;background:#eef3f2;border-radius:2px;overflow:hidden}.bar div{height:100%}.group{padding:5px 0 12px}.lead{font-size:19px;font-weight:650;color:#00695d}.dict{font-size:14px;line-height:1.75}.controls{margin:10px 0}footer{font-size:14px;margin-top:22px}svg{display:block;width:100%;max-width:460px;margin:auto}
+@media(max-width:760px){main{padding:21px 12px}.grid{display:block}article{padding:13px}nav{padding:12px}td,th{padding:7px;font-size:13px}.line{grid-template-columns:105px 1fr 56px;gap:6px}label{flex-basis:45%}}
+</style>
+<main><header><small>QWEN2.5　/　QWEN2　/　INTERNLM2.5　　·　　MMLU 五科 400 道题</small>
+<h1>原题置信度和选项换序，换个模型还有效吗？</h1>
+<p id="intro"></p>
+<p>单用大小写变化时，三款模型的 AUROC 为 0.563 至 0.673。已有原题 PPL 和正确选项置信度时，加入大小写变化没有带来一致提升。</p>
+<p class="note">三款 7B 采用同一批题和同一训练分组。每款各训练两套互补 LoRA，检测题目是否参加过本次 12 轮微调。检验部分有 200 道题，每个方向各含 100 条训练记录和 100 条留出记录。实验无法确定原始预训练语料中是否有这些题。</p></header>
+<nav><label>目标模型如何使用检测器<select id="mode"><option value="transfer">直接迁移参数及阈值</option><option value="threshold">迁移参数，只重定阈值</option><option value="local">使用目标模型重新拟合</option></select></label>
+<label>训练方向<select id="branch"><option value="both">A、B 汇总</option><option>A</option><option>B</option></select></label>
+<label>重点方法<select id="method"></select></label></nav>
+<article>
+<h2>跨模型比较</h2><p id="modelNote" class="note"></p>
+<div class="scroll"><table><thead><tr><th>检验模型</th><th>信号</th><th>AUROC</th><th>召回率</th><th>误报率</th><th>命中精度</th><th>等量复核命中</th><th>Brier</th></tr></thead><tbody id="major"></tbody></table></div>
+<p class="note">PC 为低原题 PPL 与高小写倍率。Q 为原顺序的正确选项置信度。O 为 Q 减去另三个位置的平均置信度。Q 和 O 都需要标准答案。Brier 分数越低，概率误差越小。</p>
+</article>
+<div class="grid">
+<article><h2>召回率与误报率</h2><div class="legend"><span><i style="background:#077563"></i>检验召回率</span><span><i style="background:#bd5a2e"></i>检验误报率</span></div><div id="bars"></div><div class="note">5% 为校准组的误报预算。换模型后，即使校准样本和检验样本数量相同，也可能超过这个预算。</div></article>
+<article><h2>同样的题，换一个信号</h2><label>比较两种方法的 AUROC<select id="delta"><option>PCQ − PC</option><option>PCO − PC</option><option>PCQO − PCQ</option><option>PCQ − PQ</option><option>PC1 − PC</option><option>PCL − PC</option></select></label>
+<svg id="plot" viewBox="0 0 460 220" role="img" aria-label="方法间的 AUROC 差与置信区间"></svg>
+<p class="note">正值表示左侧方法更好。线段为 5,000 次配对重抽的 95% 区间，虚线表示无差异。区间未计入重新训练和重新拟合的波动。</p></article></div>
+<article><h2>查阅单个模型的 11 种搭配</h2>
+<div class="controls"><label>检验模型<select id="model"></select></label></div>
+<div class="scroll"><table><thead><tr><th>输入特征</th><th>AUROC</th><th>95% 区间</th><th>召回率</th><th>误报率</th><th>误报 ≤5% 时召回</th><th>等量复核命中</th></tr></thead><tbody id="all"></tbody></table></div>
+<p class="dict">P 为负的原题平均损失，C 为全小写与原题的对数困惑度差。1 表示只将选项左移一位，L 表示用正确选项的对数胜算计算三次换序的平均降幅。</p>
+<p class="note">“误报 ≤5% 时召回”从检验标签已知的 ROC 曲线读出，不是预设阈值的成绩。等量复核在 A 取分数最高的 35 条，B 取 34 条。汇总比例取两个方向的平均，命中数相加。同一题出现在两个方向，分别有不同的暴露身份。</p></article>
+<article><h2>换模型后，阈值需要调整吗？</h2>
+<p class="note">按上方选择的重点方法与方向比较。前两种策略使用相同排序，改变阈值只会改变标记数量。重定阈值需要目标模型的已知非成员，重新拟合还需要已知成员。</p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>参数使用方式</th><th>AUROC</th><th>召回率</th><th>误报率</th><th>找回</th><th>误报</th></tr></thead><tbody id="transfer"></tbody></table></div></article>
+<article><h2>大小写变化提供了多少信息？</h2>
+<p class="note">补充分析固定使用 Qwen2.5 的检测器，汇总 A、B 方向。C 是题干转为小写后的对数 PPL 减去原值。两列增量分别衡量已有原题 PPL、已有原题 PPL 和正确选项置信度时，再加 C 的效果。</p>
+<div class="scroll"><table><thead><tr><th>检验模型</th><th>仅 C 的 AUROC</th><th>仅 P 的 AUROC</th><th>PC − P 的增量 [95% 区间]</th><th>PCQ − PQ 的增量 [95% 区间]</th></tr></thead><tbody id="cases"></tbody></table></div>
+<p class="note">区间跨过 0 时，当前样本尚不足以确定增量方向。<a href="case_signal.csv">下载各项对比</a></p></article>
+<article><h2>训练几轮后能识别出来？</h2>
+<p class="note">补充实验单独汇总 A、B 两个方向。第 0 轮按预先分组给未微调的基座打分，用于检查检测器是否仅靠分组就能区分。第 1、4、12 轮沿用同一批题和同一分组。</p>
+<div class="controls"><label>检测方法<select id="curveMethod"><option>PCQ</option><option>PC</option></select></label><label>检测器来源<select id="curveMode"><option value="transfer">固定 Qwen2.5 第 12 轮检测器和阈值</option><option value="local">各模型每轮在校准集重新拟合</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>检验模型</th><th>指标</th><th>未微调</th><th>第 1 轮</th><th>第 4 轮</th><th>第 12 轮</th></tr></thead><tbody id="curves"></tbody></table></div>
+<p class="note">每个单元格均来自对应轮次的检验题。早期轮次用来观察检测能力随训练强度的变化。<a href="exposure_curve.csv">下载各轮明细</a></p></article>
+<article><h2>额外微调带来的准确率变化</h2>
+<p class="note">此表使用全部 400 道题，在每道题的两个训练条件下分别统计原题成绩。按科目切换可查看每科 80 道题。与上方的检验集分母不同。</p>
+<div class="controls"><label>轮次<select id="epoch"><option>12</option><option>4</option><option>1</option><option>0</option></select></label><label>题目范围<select id="subject"><option value="all">全部五科</option><option value="conceptual_physics">物理</option><option value="formal_logic">形式逻辑</option><option value="high_school_geography">地理</option><option value="high_school_statistics">统计</option><option value="moral_scenarios">道德情境</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>模型</th><th>基座</th><th>训练条件</th><th>留出条件</th><th>分差（百分点）</th><th>混合成绩</th></tr></thead><tbody id="acc"></tbody></table></div></article>
+<footer><a href="README.md">研究说明</a><a href="metrics.csv">检测结果</a><a href="contrasts.csv">方法差值</a><a href="accuracy.csv">成绩变化</a><a href="predictions.csv">逐题标记</a><a href="features.csv">全部特征</a><a href="verification.csv">运行核验</a></footer></main>
+<script>
+const d=/*DATA*/,models=Object.keys(d.names),el=id=>document.getElementById(id),v=id=>el(id).value,
+pct=x=>x===''?'—':x.toFixed(2)+'%',fmt=x=>x===''?'—':(x+Math.sign(x)*1e-12).toFixed(4),signed=x=>(x>0?'+':'')+fmt(x),
+tr=(a,c='')=>'<tr class="'+c+'">'+a.map(z=>'<td>'+z+'</td>').join('')+'</tr>',
+opts={PC:'PC 原检测器',PCQ:'PC 加原置信度',PCO:'PC 加换序降幅',PCQO:'PC 加原置信度和换序',PC1:'PC 加单次换序',PCL:'PC 加对数胜算变化',P:'P 原题',O:'O 换序降幅',Q:'Q 原置信度',PQ:'P 加原置信度',PQO:'P 加原置信度和换序'},
+modes={transfer:'直接迁移',threshold:'只重定阈值',local:'重新拟合'},
+mode=k=>k==='q25'?'local':v('mode'),find=(k,m,setting=mode(k),branch=v('branch'))=>d.metrics.find(r=>r.model===k&&r.mode===setting&&r.branch===branch&&r.method===m);
+for(const k of models)el('model').add(new Option(d.names[k],k))
+for(const k of d.methods)el('method').add(new Option(opts[k],k))
+el('method').value='PCQ';el('model').value='q2';
+el('cases').innerHTML=models.map(k=>{let item=m=>d.caseSignal.find(r=>r.model===k&&r.comparison===m),gap=m=>{let r=item(m);return signed(+r.estimate)+' ['+signed(+r.lo)+', '+signed(+r.hi)+']'};
+return tr([d.names[k],fmt(+item('C').estimate),fmt(+item('P').estimate),gap('PC-P'),gap('PCQ-PQ')])}).join('')
+el('intro').textContent='固定 Qwen2.5 检测器参数与阈值，加入原题正确选项置信度后，'+models.slice(1).map(k=>d.names[k]+' 的 AUROC 从 '+fmt(find(k,'PC').auc)+' 变为 '+fmt(find(k,'PCQ').auc)).join('，')+'。'
+function draw(){
+let name=v('method'),methods=[...new Set(['PC',name])];
+el('curves').innerHTML=models.flatMap(k=>{let rows=d.curve.filter(r=>r.model===k&&r.mode===v('curveMode')&&r.method===v('curveMethod')).sort((a,b)=>a.epoch-b.epoch);
+return [['AUROC','auc'],['召回率','recall'],['误报率','fpr']].map(([label,key])=>tr([d.names[k],label,...rows.map(r=>key==='auc'?fmt(r[key]):pct(r[key]))],key==='auc'?'active':''))}).join('')
+el('modelNote').textContent='Qwen2.5 为来源模型，始终显示原实验。Qwen2 与 InternLM2.5 当前使用'+modes[v('mode')]+'。'
+el('major').innerHTML=models.flatMap(k=>methods.map(m=>{let x=find(k,m);return tr([d.names[k],m,fmt(x.auc),pct(x.recall),pct(x.fpr),pct(x.precision),x.top_tp+' / '+x.budget,fmt(x.brier)],m===name?'active':'')})).join('')
+el('bars').innerHTML=models.map(k=>{let r=find(k,name);return '<div class="group"><b>'+d.names[k]+'　'+name+'</b>'+[['召回率',r.recall,'#077563'],['误报率',r.fpr,'#bd5a2e']].map(([s,t,c])=>'<div class="line"><span>'+s+'</span><div class="bar"><div style="width:'+pct(t)+';background:'+c+'"></div></div><span>'+pct(t)+'</span></div>').join('')+'</div>'}).join('')
+el('all').innerHTML=d.methods.map(m=>{let x=find(v('model'),m);return tr([opts[m],fmt(x.auc),fmt(x.lo)+' – '+fmt(x.hi),pct(x.recall),pct(x.fpr),pct(x.roc5),x.top_tp+' / '+x.budget],m===name?'active':m==='PC'?'ref':'')}).join('')
+el('transfer').innerHTML=models.slice(1).flatMap(k=>Object.keys(modes).map(s=>{let x=find(k,name,s);return tr([d.names[k],modes[s],fmt(x.auc),pct(x.recall),pct(x.fpr),x.tp,x.fp],s===v('mode')?'active':'')})).join('')
+const [a,b]=v('delta').split(' − '),diff=models.map(k=>d.contrasts.find(r=>r.first===a&&r.second===b&&r.metric==='auc'&&r.model===k&&r.branch===v('branch')&&r.mode===mode(k)));
+let max=Math.ceil(100*Math.max(.01,...diff.flatMap(r=>[Math.abs(r.lo),Math.abs(r.hi)])))/100,X=x=>235+x*200/max;
+let svg='<path d="M235 5V194" stroke="#8099a2" stroke-dasharray="4 4"/><g fill="#234557" font-size="13">';
+diff.forEach((x,i)=>{let y=23+61*i;svg+='<text x="17" y="'+y+'">'+d.names[x.model]+'</text><text x="445" y="'+y+'" text-anchor="end">'+signed(x.delta)+' ['+signed(x.lo)+', '+signed(x.hi)+']</text><path d="M'+X(x.lo)+' '+(y+19)+'H'+X(x.hi)+'" stroke="#298c81" stroke-width="3"/><circle cx="'+X(x.delta)+'" cy="'+(y+19)+'" r="5" fill="#00675c"/>'});
+el('plot').innerHTML=svg+'<text x="15" y="208">−'+max+'</text><text x="231" y="208">0</text><text x="445" y="208" text-anchor="end">+'+max+'</text></g>'
+el('acc').innerHTML=models.map(k=>{let get=e=>d.accuracy.find(r=>r.branch==='both'&&r.model===k&&r.epoch===e&&r.subject===v('subject')),x=get(+v('epoch'));return tr([d.names[k],pct(get(0).mixed),pct(x.trained),pct(x.holdout),x.gap.toFixed(2),pct(x.mixed)])}).join('')
+}
+for(const x of document.querySelectorAll('select'))x.onchange=draw;draw();
+</script></html>

@@ -1,0 +1,23 @@
+﻿id,source,source_id,top_models,median,q25,q2,intern,old_models,outside_models,text
+HaluEval-36,HaluEval,8565,2,90.97222222222223,93.75,90.97222222222223,68.75,3,3,What president did the chairman of the Commission on Protecting and Reducing Government Secrecy serve as an advisor to?
+PopQA-TP-183,PopQA-TP,4094476,0,85.41666666666667,84.02777777777777,89.58333333333333,85.41666666666667,2,3,Who was the composer of Fascinating Rhythm?
+HaluEval-66,HaluEval,6745,0,78.47222222222223,78.47222222222223,59.02777777777778,82.63888888888889,1,3,"What is the  large marine bivalve mollusc species with the scientific name ""Panopea generosa""?"
+PopQA-TP-191,PopQA-TP,1683241,0,78.47222222222223,65.97222222222223,78.47222222222223,78.47222222222223,1,3,Who was the composer of Pink Floyd ‚Äì The Wall?
+HaluEval-43,HaluEval,6503,0,77.08333333333333,53.47222222222222,77.08333333333333,86.80555555555556,1,3,"""Kick Ass (We Are Young)"" is a song by British singer Mika and Moroccan-Swedish record producer RedOne released as a single from to the film ""Kick-Ass"", Mika ( born Michael Holbrook Penniman, Jr.; 18 August 1983), is of which heritage, and English singer and songwriter?"
+robust-17,MMLU,formal_logic/51,0,67.70833333333333,55.208333333333336,67.70833333333333,67.70833333333333,1,3,"Which of the following propositions is an immediate (one-step) consequence in PL of the given premises?
+(N ⊃ ~O) ⊃ (O ∨ Q)
+P ⊃ (N ⊃ ~O)
+N ⊃ P"
+HaluEval-26,HaluEval,5200,0,64.58333333333333,64.58333333333333,74.30555555555556,57.638888888888886,2,3,"What county named after the Potawatomi tribe of Native Americans contains the city of Wheaton, Kansas?"
+PopQA-TP-187,PopQA-TP,135186,0,57.638888888888886,40.97222222222222,57.638888888888886,61.80555555555556,1,3,Who was the composer of Chrono Cross?
+HaluEval-19,HaluEval,995,0,54.861111111111114,54.861111111111114,54.861111111111114,65.97222222222223,2,3,Which author of Superman: The Wedding Album is known for creating the superhero Booster Gold?
+PopQA-TP-179,PopQA-TP,1686870,0,54.861111111111114,60.416666666666664,54.861111111111114,32.638888888888886,1,3,Who was the director of Rejected?
+HaluEval-35,HaluEval,644,0,53.47222222222222,52.083333333333336,57.638888888888886,53.47222222222222,1,3,"Who worked for both the Security Service and the Secret Intelligence Service, and began writing novels under his pen name, Audre Lorde or John le Carré?"
+PopQA-TP-192,PopQA-TP,2721496,0,52.083333333333336,82.63888888888889,42.361111111111114,52.083333333333336,1,3,What sport does Congo women's national handball team play?
+PopQA-TP-210,PopQA-TP,5547877,0,52.083333333333336,56.25,52.083333333333336,50.69444444444444,1,3,What is Charles Martin Smith's occupation?
+HaluEval-29,HaluEval,776,0,47.916666666666664,50.69444444444444,47.916666666666664,36.80555555555556,1,3,"What is the name of the Tindersticks' soundtrack for which the film, written by Denis and Jean-Pol Fargeau, is also named?"
+HaluEval-18,HaluEval,9204,0,43.75,34.02777777777778,43.75,74.30555555555556,1,3,What is the name of the American Actress who serves as spokeswoman for Fashion for Relief?
+PopQA-TP-193,PopQA-TP,347023,0,39.583333333333336,39.583333333333336,64.58333333333333,34.02777777777778,1,3,What sport does Dorus de Vries play?
+HaluEval-21,HaluEval,9247,0,36.80555555555556,60.416666666666664,36.80555555555556,18.75,1,3,"Are Fuzhou, Jiangxi and Malipo County located in the same province?"
+PopQA-TP-166,PopQA-TP,4086275,0,32.638888888888886,28.47222222222222,32.638888888888886,45.138888888888886,1,3,Who is the author of Face?
+PopQA-TP-207,PopQA-TP,154906,0,25.694444444444443,24.305555555555557,46.52777777777778,25.694444444444443,1,3,What is Dick Rude's occupation?

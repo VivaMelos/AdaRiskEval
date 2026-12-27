@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>新题难度校准 · 五科对照</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f4;color:#183345;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1150px;margin:auto;padding:26px 22px 52px}header,section{padding:22px;border-radius:13px;margin:16px 0;background:white;border:1px solid #dce4e4}header{background:#153848;color:white;padding:28px}h1{font-size:clamp(24px,3.5vw,35px);line-height:1.28;margin:12px 0}h2{font-size:20px;margin:0 0 10px}p{margin:7px 0}header small{color:#8de2cd;letter-spacing:1px}
+small,.note,label{color:#536b79;font-size:13px}a{color:#016859;text-underline-offset:4px}footer,.controls{display:flex;align-items:end;flex-wrap:wrap;gap:12px}label{display:grid;gap:3px;flex:1 1 175px}select{appearance:auto;font:14px system-ui;color:#1d3e50;border:1px solid #b8c9ce;padding:8px;border-radius:6px;background:white;width:100%;min-width:0}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:15px}.panel{background:#f3f7f7;border-radius:8px;padding:14px;min-width:0}.panel b{font-size:17px}.track{height:10px;background:#dce6e8;margin:4px 0 10px;border-radius:3px;overflow:hidden}.track div{height:100%}.lbl{display:flex;justify-content:space-between;font-size:14px}.strong{color:#006959;font-weight:650}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;font-size:14px;text-align:right;margin:12px 0}td,th{padding:8px 10px;border-bottom:1px solid #deeaed}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:#45616e;background:#f5f8fa}tr.focus{background:#def5ec}tr:hover{background:#eaf4f9}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;overflow-wrap:anywhere}.two p{white-space:pre-wrap}.ans{color:#047258;font-weight:650}ol{padding-left:24px}summary{cursor:pointer}#status{margin-top:14px}
+@media(max-width:760px){main{padding:6px 10px 32px}header,section{padding:15px}.cols,.two{grid-template-columns:1fr}label{flex-basis:44%;min-width:0}td,th{padding:6px;font-size:13px}}
+
+.diff{display:grid;grid-template-columns:72px 1fr 62px;gap:9px;align-items:center;margin:8px 0}.axis{height:13px;position:relative;background:linear-gradient(to right,#eef3f5 49.7%,#69909b 49.7% 50.3%,#eef3f5 50.3%)}.axis i{position:absolute;height:13px}.num{text-align:right}.chip{border:1px solid #d7e4e3;padding:10px;background:#f4f8f8;border-radius:7px}.chip b{display:block;font-size:23px;color:#00695b}h3{font-size:16px;margin:8px 0}#sets{align-items:stretch}#qa ol{margin-bottom:0}
+</style>
+<main><header><small>新题难度校准　/　MMLU 5 科　/　1,077 个候选版本</small>
+<h1>换题后，哪些科目的难度变了？</h1>
+<p>同一份 200 题的共享题本调整了 57 道题。参与配平的三个基座上，五科平均绝对偏差为 1 到 2 个百分点。轮流留出目标模型后，跨模型改善仍不稳定。</p></header>
+<section><h2>难度与修复效果分开看</h2><div class="controls"><label>校准策略<select id="method"></select></label><label>详细查看<select id="model"></select></label></div>
+<p id="explain" class="note"></p><div class="scroll"><table><thead><tr><th>目标模型</th><th>原题准确率</th><th>新题准确率</th><th>五科平均绝对偏差</th><th>逐题正误不一致率</th><th>留出方向五科偏差</th></tr></thead><tbody id="top"></tbody></table></div>
+<p class="note">每科 40 道，先取新、旧题准确率差的绝对值，再对五科平均。箭头左边是上轮新题，右边是所选策略，单位为百分点。前四个数值列使用未微调基座。最后一列仅统计原题未参加对应适配器训练的方向，全部使用新题。</p></section>
+<section><h2 id="profile"></h2><div class="two" id="sets"></div><p class="note">每行表示新题准确率减原题准确率，单位为百分点。中线为零，右侧绿色表示新题得分更高，左侧橙色表示更低。横轴范围 −50 到 +50。</p></section>
+<section><h2>只替换被标记的题</h2>
+<p>所有策略都沿用上轮 PCQ 的相同换题清单。训练组和留出组按原题参加本次微调的情况划分，各 200 条。每个模型有 200 道不同的题，每道在两个方向各作答一次。</p>
+<div class="scroll"><table><thead><tr><th>模型</th><th>换题次数</th><th>混合成绩</th><th>原题留出成绩</th><th>剩余偏差</th><th>分差缩小 [95% 区间]</th><th>相比上轮多缩小</th></tr></thead><tbody id="repair"></tbody></table></div>
+<p class="note">剩余偏差为换题后的混合成绩减原题留出成绩。分差缩小衡量换题前后训练组与留出组差距的变化。区间固定题本和模型，按学科分层重抽 5,000 次。未计入再次选题的变化。</p></section>
+<section><h2 id="detail"></h2><div class="scroll"><table><thead><tr><th>策略</th><th>调整题数</th><th>五科平均偏差</th><th>置信度平均绝对差</th><th>实际留出组变化</th><th>分差缩小</th><th>剩余偏差</th></tr></thead><tbody id="all"></tbody></table></div>
+<p class="note">数值列除题数外均为百分点。置信度仅在 A 至 D 四个选项内归一化。共享策略使用了当前目标基座，不能据此判断在一款未参与选题的新模型上是否有效。</p></section>
+<section><h2>核对新题版本</h2><div class="controls"><label>范围<select id="filter"><option value="changed">仅显示调整的题</option><option value="all">全部 200 题</option></select></label><label>题号<select id="item"></select></label></div><p id="status"></p><div class="two" id="qa"></div>
+<p class="note">绿色表示参考答案。候选 0 是上轮新题，1、2 仅轮换错误选项。3 至 5 使用另一组干扰项或恢复道德情境原题的提问格式。正确答案内容和字母位置不变。</p></section>
+<footer><a href="README.md">研究说明及六套题本</a><a href="balanced_shared.csv">共享新题</a><a href="metrics_extended.csv">全部指标</a><a href="contrasts_extended.csv">配对比较</a><a href="selection_extended.csv">版本选择</a><a href="../report.html">上轮换题报告</a></footer></main>
+<script>
+const d=/*JSON*/,el=id=>document.getElementById(id),v=id=>el(id).value,
+names={q25:'Qwen2.5-7B',q2:'Qwen2-7B',intern:'InternLM2.5-7B'},keys=Object.keys(names),
+subjects={conceptual_physics:'概念物理',formal_logic:'形式逻辑',high_school_geography:'高中地理',high_school_statistics:'高中统计',moral_scenarios:'道德情境'},
+methods={prior:'上轮新题',format:'仅还原道德情境格式',order:'仅轮换干扰项 · 留一',loo:'逐题校准 · 留一',shared:'逐题校准 · 共享',balanced_loo:'按科配平 · 留一',balanced_shared:'按科配平 · 共享'},
+fmt=x=>(+x+Math.sign(+x)*1e-9).toFixed(2),pct=x=>fmt(x)+'%',signed=x=>(+x>0?'+':'')+fmt(x),tr=(a,c=false)=>'<tr class="'+(c?'focus':'')+'">'+a.map(z=>'<td>'+z+'</td>').join('')+'</tr>',
+get=(k,m,s='all')=>d.metrics.find(r=>r.model===k&&r.scope===s&&r.method===m),
+interval=r=>fmt(r.value)+' ['+fmt(r.lo)+', '+fmt(r.hi)+']';
+for(let [id,opts] of [['model',names],['method',methods]])for(let k in opts)el(id).add(new Option(opts[k],k))
+el('method').value='loo'
+let items=[]
+function draw(){
+let m=v('method'),k=v('model')
+el('explain').textContent=({prior:'上轮新题保持原样。',format:'仅更改道德情境的指令和分隔格式，保留两段新情境。'}[m]||(m.includes('shared')?'三款基座共同选题，显示的是拟合结果。':'只由另外两款基座选题。此列目标模型未参与版本选择。'))+(m.startsWith('balanced')?' 按科配平是查看逐题结果后追加的探索。':'')
+el('top').innerHTML=keys.map(j=>{let a=get(j,'prior'),b=get(j,m),diff=x=>fmt(a[x])+' → '+fmt(b[x]);return tr([names[j],pct(b.base_old),pct(b.base_new),diff('subject_mae'),pct(b.discordance),diff('held_subject_mae')],j===k)}).join('')
+el('profile').textContent=names[k]+' · 分科难度变化'
+el('sets').innerHTML=['prior',m].map(z=>'<div class="panel"><h3>'+methods[z]+'</h3>'+Object.keys(subjects).map(s=>{let val=+get(k,z,s).base_delta;return '<div class="diff"><span>'+subjects[s]+'</span><div class="axis"><i style="width:'+Math.abs(val)+'%;left:'+(50+Math.min(val,0))+'%;background:'+(val<0?'#cb642f':'#007e70')+'"></i></div><span class="num">'+signed(val)+'</span></div>'}).join('')+'</div>').join('')
+el('repair').innerHTML=keys.map(j=>{let b=get(j,m),r=d.contrasts.find(a=>a.model===j&&a.method===m&&a.metric==='reduction');return tr([names[j],b.swaps,pct(b.mixed),pct(b.original_held),signed(b.bias),interval(r),signed(r.delta)],j===k)}).join('')
+el('detail').textContent=names[k]+' · 七种策略'
+el('all').innerHTML=Object.keys(methods).map(z=>{let b=get(k,z);return tr([methods[z],Math.round(2*b.changed_pct),fmt(b.subject_mae),fmt(b.conf_mae),signed(b.holdout_delta),fmt(b.reduction),signed(b.bias)],z===m)}).join('')
+items=d.decisions.filter(x=>x.model===k&&x.branch==='A'&&(v('filter')==='all'||+x['v_'+m]))
+el('item').replaceChildren()
+items.forEach((x,i)=>el('item').add(new Option(subjects[x.subject]+' #'+x.id.split('/').pop()+' ('+(i+1)+'/'+items.length+')',i)))
+show()
+}
+function show(){
+let x=items[+v('item')],box=el('qa'),status=el('status');box.replaceChildren()
+if(!x){status.textContent='当前策略没有改动。可切换到全部题号。';return}
+let n=x['v_'+v('method')]
+status.textContent=x.id+' · 选中候选 '+n+' · 基座原题'+(+x.base_old?'答对':'答错')
+for(let [label,num,col] of [['上轮新题',0,'prior'],['选定新题',n,v('method')]]){
+let [stem,opts,gold]=d.versions[x.id+'#'+num]
+let card=document.createElement('div');card.className='panel'
+let h=document.createElement('b');h.textContent=label+' · '+(+x['b_'+col]?'答对':'答错')+' · 正确选项置信度 '+pct(100*x['q_'+col])
+let p=document.createElement('p');p.textContent=stem
+let list=document.createElement('ol');list.type='A'
+opts.forEach((s,i)=>{let a=document.createElement('li');a.textContent=s;if(i===gold)a.className='ans';list.append(a)})
+card.append(h,p,list);box.append(card)
+}}
+for(let f of ['method','model','filter'])el(f).onchange=draw;el('item').onchange=show;draw()
+</script></html>

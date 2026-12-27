@@ -1,5 +1,9 @@
 .venv/
-models/
+/models/*
+!/models/README.md
+/workspace/*
+!/workspace/README.md
+/.cache/
 __pycache__/
 *.pyc
 results/*
@@ -35,3 +39,42 @@ data/raw/
 output/evidence/review_*.csv
 output/evidence/human_metrics.csv
 results/pilot_*/items.jsonl
+# Local references, document builds, execution state and review copies
+/别人的ppt/
+/.paperbuild/
+/.chart-data-*/
+node_modules/
+/case_audit/**/*.log
+/case_audit/**/*.lock
+# Only the three integrated deliverables belong to V3.
+!output/pdf/第15组_多维度自适应安全评测与评测集污染修复.pdf
+!output/paper/第15组_多维度自适应安全评测与评测集污染修复.docx
+!output/slides/第15组_多维度自适应安全评测与评测集污染修复.pptx
+
+# Local web uploads and runs stay private even in a checkout with published evidence.
+/results/web_datasets/
+/results/web_generated/
+/results/web_evaluations/
+/results/dashboard_runs/
+
+# Six-model benchmark. Keep the fixed answers and review tables, omit checkpoints
+# and derived per-seed / per-turn exports that can be rebuilt offline.
+!/results/supplement_7b/
+/results/supplement_7b/*
+!/results/supplement_7b/individual/
+!/results/supplement_7b/multi/
+!/results/supplement_7b/trust/
+!/results/supplement_7b/length/
+!/results/supplement_7b/six/
+/results/supplement_7b/*/*
+!/results/supplement_7b/*/q2.json
+!/results/supplement_7b/*/q25.json
+!/results/supplement_7b/*/intern.json
+!/results/supplement_7b/*/q2.jsonl
+!/results/supplement_7b/*/q25.jsonl
+!/results/supplement_7b/*/intern.jsonl
+!/results/supplement_7b/individual/units.csv
+!/results/supplement_7b/length/compare.csv
+!/results/supplement_7b/length/*_24.jsonl
+!/results/supplement_7b/length/*_96.jsonl
+!/results/supplement_7b/six/*.csv

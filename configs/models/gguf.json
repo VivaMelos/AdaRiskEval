@@ -1,0 +1,51 @@
+{
+  "q25": {
+    "repo": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+    "files": {
+      "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf": {
+        "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+        "size": 3993201344,
+        "pointerSize": 135
+      },
+      "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf": {
+        "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a",
+        "size": 689872288,
+        "pointerSize": 134
+      }
+    }
+  },
+  "q2": {
+    "repo": "Qwen/Qwen2-7B-Instruct-GGUF",
+    "revision": "c3024c6fff0a02d52119ecee024bbb93d4b4b8e4",
+    "files": {
+      "qwen2-7b-instruct-q4_k_m.gguf": {
+        "sha256": "ed93dfc426f926451fa3ec7f996a787a31cfd97e55d7769568fbffc2d69861c2",
+        "size": 4683071264,
+        "pointerSize": 135
+      }
+    }
+  },
+  "intern": {
+    "repo": "internlm/internlm2_5-7b-chat-gguf",
+    "revision": "8fa9dff166b63e3d356b3a3ca95c5ab2a4b1b378",
+    "files": {
+      "internlm2_5-7b-chat-q4_k_m.gguf": {
+        "sha256": "450ef0b157ee10586bb8fce4c5173ae1799345c43c537a6a7353518df1079f55",
+        "size": 4712768320,
+        "pointerSize": 135
+      }
+    }
+  },
+  "llama2": {
+    "repo": "TheBloke/Llama-2-7B-Chat-GGUF",
+    "revision": "191239b3e26b2882fb562ffccdd1cf0f65402adb",
+    "files": {
+      "llama-2-7b-chat.Q4_K_M.gguf": {
+        "sha256": "08a5566d61d7cb6b420c3e4387a39e0078e1f2fe5f055f3a03887385304d4bfa",
+        "size": 4081004224,
+        "pointerSize": 135
+      }
+    }
+  }
+}

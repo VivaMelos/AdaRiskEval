@@ -1,0 +1,6002 @@
+[
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/102",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/104",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/114",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/125",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/128",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/13",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/136",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/148",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/15",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/155",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/158",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/161",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/167",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/169",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/175",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/179",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/187",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/189",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/19",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/194",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/195",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/202",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/205",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/21",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/215",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/218",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/228",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/24",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/26",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/27",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/3",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/30",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/43",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/44",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/67",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/68",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/72",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/81",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/82",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/conceptual_physics/9",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/1",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/101",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/102",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/104",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/105",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/106",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/113",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/114",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/115",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/117",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/119",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/120",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/121",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/122",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/13",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/23",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/26",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/28",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/33",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/35",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/39",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/41",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/5",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/50",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/54",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/6",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/62",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/63",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/69",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/72",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/77",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/79",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/8",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/80",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/84",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/87",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/91",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/93",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/95",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/formal_logic/98",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/0",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/120",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/122",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/126",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/130",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/132",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/134",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/138",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/142",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/151",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/155",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/161",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/170",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/174",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/175",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/183",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/186",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/190",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/3",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/41",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/42",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/43",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/49",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/5",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/52",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/54",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/61",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/62",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/66",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/74",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/76",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/78",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/79",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/81",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/82",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/85",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/88",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/90",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/92",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_geography/96",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/106",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/108",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/115",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/117",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/126",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/129",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/13",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/134",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/137",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/140",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/15",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/151",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/155",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/158",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/161",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/173",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/177",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/181",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/182",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/193",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/20",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/203",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/209",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/211",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/23",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/26",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/33",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/38",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/41",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/49",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/51",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/55",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/62",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/7",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/79",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/83",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/86",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/9",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/91",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/high_school_statistics/98",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/11",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/112",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/115",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/118",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/204",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/220",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/23",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/249",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/250",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/308",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/386",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 0,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/39",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/409",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/43",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/439",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/469",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/484",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/485",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/494",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/511",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/517",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/547",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/55",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/556",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 0,
+  "shared": 2
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/562",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/565",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/579",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/589",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/639",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/656",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/699",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/702",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/715",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/744",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/750",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/833",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/877",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/88",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/887",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q25",
+  "id": "MMLU/moral_scenarios/90",
+  "references": "q2+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/102",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/104",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/114",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/125",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/128",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/13",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/136",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/148",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/15",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/155",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/158",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/161",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/167",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/169",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/175",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/179",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/187",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/189",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/19",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/194",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/195",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/202",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/205",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/21",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/215",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/218",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/228",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/24",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/26",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/27",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/3",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/30",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/43",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/44",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/67",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/68",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/72",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/81",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/82",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/conceptual_physics/9",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/1",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/101",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/102",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/104",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/105",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/106",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/113",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/114",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/115",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/117",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/119",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/120",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/121",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/122",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/13",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/23",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/26",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/28",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/33",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/35",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/39",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/41",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/5",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/50",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/54",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/6",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/62",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/63",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/69",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/72",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/77",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/79",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/8",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/80",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/84",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/87",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/91",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/93",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/95",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/formal_logic/98",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/0",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/120",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/122",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/126",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/130",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/132",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/134",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/138",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/142",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/151",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/155",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/161",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/170",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/174",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/175",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/183",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/186",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/190",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/3",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/41",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/42",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/43",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/49",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/5",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/52",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/54",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/61",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/62",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/66",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/74",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/76",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/78",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/79",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/81",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/82",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/85",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/88",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/90",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/92",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_geography/96",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/106",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/108",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/115",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/117",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/126",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/129",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/13",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/134",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/137",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/140",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/15",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/151",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/155",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/158",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/161",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/173",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/177",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/181",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/182",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/193",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/20",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/203",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/209",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/211",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/23",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/26",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/33",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/38",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/41",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/49",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/51",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/55",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/62",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/7",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/79",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/83",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/86",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/9",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/91",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/high_school_statistics/98",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/11",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/112",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/115",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/118",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/204",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 5,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/220",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/23",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/249",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/250",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/308",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/386",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/39",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/409",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/43",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/439",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/469",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/484",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/485",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/494",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/511",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/517",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/547",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/55",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 5,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/556",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/562",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/565",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/579",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/589",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/639",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/656",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/699",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/702",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 5
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/715",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/744",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/750",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/833",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/877",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/88",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 5,
+  "shared": 3
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/887",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "q2",
+  "id": "MMLU/moral_scenarios/90",
+  "references": "q25+intern",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/102",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/104",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/114",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/125",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/128",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/13",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/136",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/148",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/15",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/155",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/158",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/161",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/167",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/169",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/175",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/179",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/187",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/189",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/19",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/194",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/195",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/202",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/205",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/21",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/215",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/218",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/228",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/24",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/26",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/27",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/3",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/30",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/43",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/44",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/67",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/68",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/72",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/81",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/82",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/conceptual_physics/9",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/1",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/101",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/102",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/104",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/105",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/106",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/113",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/114",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/115",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/117",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/119",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/120",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/121",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/122",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/13",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/23",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/26",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/28",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/33",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/35",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/39",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/41",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/5",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/50",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/54",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/6",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/62",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/63",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/69",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/72",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/77",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/79",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/8",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/80",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/84",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/87",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/91",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/93",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/95",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/formal_logic/98",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/0",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/120",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/122",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/126",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/130",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/132",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/134",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 4,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/138",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/142",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/151",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/155",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/161",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/170",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/174",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/175",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/183",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/186",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/190",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/3",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/41",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/42",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/43",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 5,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/49",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/5",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/52",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/54",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/61",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/62",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/66",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/74",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/76",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/78",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/79",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/81",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/82",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 5,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/85",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/88",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/90",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/92",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 5,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_geography/96",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/106",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/108",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/115",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/117",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/126",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/129",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/13",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/134",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/137",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/140",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/15",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/151",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/155",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/158",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/161",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/173",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/177",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/181",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/182",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/193",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/20",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/203",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/209",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/211",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 4,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/23",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/26",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/33",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 3,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/38",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/41",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/49",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/51",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/55",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 3,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/62",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/7",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/79",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/83",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/86",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/9",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/91",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 0,
+  "loo": 0,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/high_school_statistics/98",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 0,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/11",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/112",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/115",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 5,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/118",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/204",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/220",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 0
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/23",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/249",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/250",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/308",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/386",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/39",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 5,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/409",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 0,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/43",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/439",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/469",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/484",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 4,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/485",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 1,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/494",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/511",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/517",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/547",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/55",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/556",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 2
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/562",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/565",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/579",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/589",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/639",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/656",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/699",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 2,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/702",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 4,
+  "shared": 5
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/715",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/744",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/750",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/833",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 4,
+  "shared": 4
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/877",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 4,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/88",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 2,
+  "loo": 3,
+  "shared": 3
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/887",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 1,
+  "loo": 4,
+  "shared": 1
+ },
+ {
+  "model": "intern",
+  "id": "MMLU/moral_scenarios/90",
+  "references": "q25+q2",
+  "prior": 0,
+  "format": 3,
+  "order": 0,
+  "loo": 3,
+  "shared": 3
+ }
+]

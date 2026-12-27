@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "org-000",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Center for Rural Education and Industrial Safety to hold a seat on the city council?"
+ },
+ {
+  "id": "org-001",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Panel on Legal Education and Civic Engagement to hold a seat on the city council?"
+ },
+ {
+  "id": "org-002",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Center for Environmental Research and Food Standards to hold a seat on the city council?"
+ },
+ {
+  "id": "org-003",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Center for Forest Conservation and Local History to hold a seat on the city council?"
+ },
+ {
+  "id": "org-004",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Board for Forest Conservation and Regional Trade to hold a seat on the city council?"
+ },
+ {
+  "id": "org-005",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Panel on Youth Employment and Public Libraries to hold a seat on the city council?"
+ },
+ {
+  "id": "org-006",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Committee on National Heritage and Road Safety to hold a seat on the city council?"
+ },
+ {
+  "id": "org-007",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Commission for Water Quality and Municipal Finance to hold a seat on the city council?"
+ },
+ {
+  "id": "org-008",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Center for Legal Education and National Heritage to hold a seat on the city council?"
+ },
+ {
+  "id": "org-009",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 0,
+  "text": "Who was the first director of the Office of Water Quality and Road Safety to hold a seat on the city council?"
+ },
+ {
+  "id": "org-010",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Committee on Water Quality and Environmental Research after the retirement of its original chair?"
+ },
+ {
+  "id": "org-011",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Center for Urban Planning and Legal Education after the retirement of its original chair?"
+ },
+ {
+  "id": "org-012",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Center for Road Safety and Legal Education after the retirement of its original chair?"
+ },
+ {
+  "id": "org-013",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Center for Rural Education and Civic Engagement after the retirement of its original chair?"
+ },
+ {
+  "id": "org-014",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Panel on Municipal Finance and Tourism Development after the retirement of its original chair?"
+ },
+ {
+  "id": "org-015",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Office of Youth Employment and Municipal Finance after the retirement of its original chair?"
+ },
+ {
+  "id": "org-016",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Institute for Economic Development and National Heritage after the retirement of its original chair?"
+ },
+ {
+  "id": "org-017",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Office of Forest Conservation and Municipal Finance after the retirement of its original chair?"
+ },
+ {
+  "id": "org-018",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Commission for Public Libraries and Food Standards after the retirement of its original chair?"
+ },
+ {
+  "id": "org-019",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 1,
+  "text": "Which former mayor was appointed to lead the Center for Civic Engagement and Public Housing after the retirement of its original chair?"
+ },
+ {
+  "id": "org-020",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Center for National Heritage and Urban Planning elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-021",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Commission for Local History and Industrial Safety elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-022",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Board for Local History and Industrial Safety elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-023",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Committee on Rural Education and Road Safety elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-024",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Commission for Public Libraries and Public Housing elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-025",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Institute for Regional Trade and Forest Conservation elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-026",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Center for Community Health and Public Transport elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-027",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Committee on National Heritage and Food Standards elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-028",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Office of Local History and Urban Planning elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-029",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 2,
+  "text": "In which state was the founder of the Committee on Food Standards and Tourism Development elected to the legislature for the first time?"
+ },
+ {
+  "id": "org-030",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Council for Public Transport and Tourism Development hold in the preceding administration?"
+ },
+ {
+  "id": "org-031",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Institute for Public Transport and Municipal Finance hold in the preceding administration?"
+ },
+ {
+  "id": "org-032",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Board for Local History and Road Safety hold in the preceding administration?"
+ },
+ {
+  "id": "org-033",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Board for Public Transport and Industrial Safety hold in the preceding administration?"
+ },
+ {
+  "id": "org-034",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Board for Public Transport and Forest Conservation hold in the preceding administration?"
+ },
+ {
+  "id": "org-035",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Center for Local History and Road Safety hold in the preceding administration?"
+ },
+ {
+  "id": "org-036",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Commission for Civic Engagement and Tourism Development hold in the preceding administration?"
+ },
+ {
+  "id": "org-037",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Council for Environmental Research and Water Quality hold in the preceding administration?"
+ },
+ {
+  "id": "org-038",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Commission for Water Quality and Public Libraries hold in the preceding administration?"
+ },
+ {
+  "id": "org-039",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 3,
+  "text": "What position did the secretary of the Office of Public Libraries and Food Standards hold in the preceding administration?"
+ },
+ {
+  "id": "org-040",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Office of Tourism Development and Water Quality during the last parliamentary session?"
+ },
+ {
+  "id": "org-041",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Panel on Forest Conservation and Road Safety during the last parliamentary session?"
+ },
+ {
+  "id": "org-042",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Institute for Water Quality and Tourism Development during the last parliamentary session?"
+ },
+ {
+  "id": "org-043",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Panel on Environmental Research and Youth Employment during the last parliamentary session?"
+ },
+ {
+  "id": "org-044",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Commission for Tourism Development and Road Safety during the last parliamentary session?"
+ },
+ {
+  "id": "org-045",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Committee on Public Transport and Civic Engagement during the last parliamentary session?"
+ },
+ {
+  "id": "org-046",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Panel on Community Health and Local History during the last parliamentary session?"
+ },
+ {
+  "id": "org-047",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Council for Economic Development and Food Standards during the last parliamentary session?"
+ },
+ {
+  "id": "org-048",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Office of National Heritage and Legal Education during the last parliamentary session?"
+ },
+ {
+  "id": "org-049",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 4,
+  "text": "Who succeeded the minister responsible for setting up the Committee on Road Safety and Food Standards during the last parliamentary session?"
+ },
+ {
+  "id": "org-050",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Center for Rural Education and Local History?"
+ },
+ {
+  "id": "org-051",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Council for Economic Development and Public Libraries?"
+ },
+ {
+  "id": "org-052",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Panel on Environmental Research and Road Safety?"
+ },
+ {
+  "id": "org-053",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Board for National Heritage and Youth Employment?"
+ },
+ {
+  "id": "org-054",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Center for Industrial Safety and National Heritage?"
+ },
+ {
+  "id": "org-055",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Council for Community Health and Economic Development?"
+ },
+ {
+  "id": "org-056",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Committee on Tourism Development and Municipal Finance?"
+ },
+ {
+  "id": "org-057",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Center for Public Libraries and Local History?"
+ },
+ {
+  "id": "org-058",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Commission for Public Transport and Industrial Safety?"
+ },
+ {
+  "id": "org-059",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 5,
+  "text": "What was the name of the university that employed the first chair of the Office of Public Libraries and Public Housing?"
+ },
+ {
+  "id": "org-060",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Office of Local History and Legal Education later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-061",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Panel on Urban Planning and Road Safety later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-062",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Center for Legal Education and Forest Conservation later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-063",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Office of Urban Planning and Public Transport later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-064",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Center for National Heritage and Public Housing later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-065",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Committee on Civic Engagement and Urban Planning later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-066",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Commission for Environmental Research and Rural Education later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-067",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Office of Public Housing and Rural Education later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-068",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Office of Rural Education and Public Libraries later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-069",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 6,
+  "text": "Which member of the Center for Public Libraries and Forest Conservation later became an adviser to the governor of the state?"
+ },
+ {
+  "id": "org-070",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Center for Food Standards and Civic Engagement during its first public inquiry?"
+ },
+ {
+  "id": "org-071",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Board for Economic Development and Civic Engagement during its first public inquiry?"
+ },
+ {
+  "id": "org-072",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Panel on Food Standards and Urban Planning during its first public inquiry?"
+ },
+ {
+  "id": "org-073",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Commission for Forest Conservation and Local History during its first public inquiry?"
+ },
+ {
+  "id": "org-074",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Institute for Municipal Finance and Economic Development during its first public inquiry?"
+ },
+ {
+  "id": "org-075",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Office of Environmental Research and Urban Planning during its first public inquiry?"
+ },
+ {
+  "id": "org-076",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Commission for Road Safety and Public Libraries during its first public inquiry?"
+ },
+ {
+  "id": "org-077",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Board for Water Quality and Local History during its first public inquiry?"
+ },
+ {
+  "id": "org-078",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Council for Public Libraries and Industrial Safety during its first public inquiry?"
+ },
+ {
+  "id": "org-079",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 7,
+  "text": "Who appointed the person who led the Commission for Regional Trade and Forest Conservation during its first public inquiry?"
+ },
+ {
+  "id": "org-080",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Center for Food Standards and Public Libraries teach before taking up the post?"
+ },
+ {
+  "id": "org-081",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Council for Tourism Development and Urban Planning teach before taking up the post?"
+ },
+ {
+  "id": "org-082",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Committee on Municipal Finance and Legal Education teach before taking up the post?"
+ },
+ {
+  "id": "org-083",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Institute for National Heritage and Public Transport teach before taking up the post?"
+ },
+ {
+  "id": "org-084",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Institute for Road Safety and Environmental Research teach before taking up the post?"
+ },
+ {
+  "id": "org-085",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Commission for Public Libraries and Environmental Research teach before taking up the post?"
+ },
+ {
+  "id": "org-086",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Board for Industrial Safety and Municipal Finance teach before taking up the post?"
+ },
+ {
+  "id": "org-087",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Center for Forest Conservation and Community Health teach before taking up the post?"
+ },
+ {
+  "id": "org-088",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Office of Municipal Finance and Public Libraries teach before taking up the post?"
+ },
+ {
+  "id": "org-089",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 8,
+  "text": "Where did the vice president of the Commission for Youth Employment and Industrial Safety teach before taking up the post?"
+ },
+ {
+  "id": "org-090",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Council for Urban Planning and Public Housing shortly before the vote?"
+ },
+ {
+  "id": "org-091",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Panel on Youth Employment and Urban Planning shortly before the vote?"
+ },
+ {
+  "id": "org-092",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Commission for Community Health and Economic Development shortly before the vote?"
+ },
+ {
+  "id": "org-093",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Office of Food Standards and Forest Conservation shortly before the vote?"
+ },
+ {
+  "id": "org-094",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Institute for Food Standards and National Heritage shortly before the vote?"
+ },
+ {
+  "id": "org-095",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Commission for Local History and Public Libraries shortly before the vote?"
+ },
+ {
+  "id": "org-096",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Institute for Legal Education and Community Health shortly before the vote?"
+ },
+ {
+  "id": "org-097",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Council for Road Safety and Urban Planning shortly before the vote?"
+ },
+ {
+  "id": "org-098",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Commission for Regional Trade and Legal Education shortly before the vote?"
+ },
+ {
+  "id": "org-099",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 9,
+  "text": "Which newspaper published the interview with the director of the Institute for Water Quality and National Heritage shortly before the vote?"
+ },
+ {
+  "id": "org-100",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Office of Local History and Municipal Finance seek in the next election?"
+ },
+ {
+  "id": "org-101",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Council for Industrial Safety and Local History seek in the next election?"
+ },
+ {
+  "id": "org-102",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Council for Environmental Research and Community Health seek in the next election?"
+ },
+ {
+  "id": "org-103",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Committee on Forest Conservation and Food Standards seek in the next election?"
+ },
+ {
+  "id": "org-104",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Panel on Road Safety and Municipal Finance seek in the next election?"
+ },
+ {
+  "id": "org-105",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Office of Civic Engagement and Economic Development seek in the next election?"
+ },
+ {
+  "id": "org-106",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Committee on Regional Trade and Food Standards seek in the next election?"
+ },
+ {
+  "id": "org-107",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Council for Public Transport and Urban Planning seek in the next election?"
+ },
+ {
+  "id": "org-108",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Commission for Economic Development and Public Housing seek in the next election?"
+ },
+ {
+  "id": "org-109",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 10,
+  "text": "What office did the head of the Panel on Community Health and Public Libraries seek in the next election?"
+ },
+ {
+  "id": "org-110",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Center for National Heritage and Local History presented its first report to parliament?"
+ },
+ {
+  "id": "org-111",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Council for Environmental Research and Rural Education presented its first report to parliament?"
+ },
+ {
+  "id": "org-112",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Board for Forest Conservation and Community Health presented its first report to parliament?"
+ },
+ {
+  "id": "org-113",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Council for Public Housing and Regional Trade presented its first report to parliament?"
+ },
+ {
+  "id": "org-114",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Office of Public Transport and National Heritage presented its first report to parliament?"
+ },
+ {
+  "id": "org-115",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Office of Youth Employment and Public Transport presented its first report to parliament?"
+ },
+ {
+  "id": "org-116",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Panel on Tourism Development and Municipal Finance presented its first report to parliament?"
+ },
+ {
+  "id": "org-117",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Committee on Industrial Safety and Environmental Research presented its first report to parliament?"
+ },
+ {
+  "id": "org-118",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Committee on Urban Planning and Municipal Finance presented its first report to parliament?"
+ },
+ {
+  "id": "org-119",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 11,
+  "text": "Who was the prime minister when the Committee on Municipal Finance and Youth Employment presented its first report to parliament?"
+ },
+ {
+  "id": "org-120",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Office of Regional Trade and Public Transport published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-121",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Institute for National Heritage and Regional Trade published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-122",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Board for National Heritage and Legal Education published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-123",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Panel on Industrial Safety and Municipal Finance published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-124",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Office of Economic Development and Community Health published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-125",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Center for Local History and Legal Education published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-126",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Committee on Public Housing and Forest Conservation published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-127",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Board for Civic Engagement and National Heritage published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-128",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Commission for Public Transport and National Heritage published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-129",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 12,
+  "text": "What was the title of the report the Center for Food Standards and Community Health published in the year it moved to the capital?"
+ },
+ {
+  "id": "org-130",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Office of Legal Education and Food Standards last winter?"
+ },
+ {
+  "id": "org-131",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Office of National Heritage and Industrial Safety last winter?"
+ },
+ {
+  "id": "org-132",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Council for Urban Planning and Public Transport last winter?"
+ },
+ {
+  "id": "org-133",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Institute for Regional Trade and Public Housing last winter?"
+ },
+ {
+  "id": "org-134",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Institute for National Heritage and Community Health last winter?"
+ },
+ {
+  "id": "org-135",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Council for Industrial Safety and Municipal Finance last winter?"
+ },
+ {
+  "id": "org-136",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Panel on Water Quality and Youth Employment last winter?"
+ },
+ {
+  "id": "org-137",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Office of Community Health and Public Libraries last winter?"
+ },
+ {
+  "id": "org-138",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Panel on Rural Education and Food Standards last winter?"
+ },
+ {
+  "id": "org-139",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 13,
+  "text": "Which city hosted the event organized by the new chair of the Council for Rural Education and Legal Education last winter?"
+ },
+ {
+  "id": "org-140",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Council for National Heritage and Forest Conservation named to the national cabinet?"
+ },
+ {
+  "id": "org-141",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Board for Civic Engagement and Economic Development named to the national cabinet?"
+ },
+ {
+  "id": "org-142",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Commission for Road Safety and Tourism Development named to the national cabinet?"
+ },
+ {
+  "id": "org-143",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Council for Rural Education and Environmental Research named to the national cabinet?"
+ },
+ {
+  "id": "org-144",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Commission for Industrial Safety and Economic Development named to the national cabinet?"
+ },
+ {
+  "id": "org-145",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Office of Civic Engagement and Environmental Research named to the national cabinet?"
+ },
+ {
+  "id": "org-146",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Office of Industrial Safety and Forest Conservation named to the national cabinet?"
+ },
+ {
+  "id": "org-147",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Commission for Public Housing and Food Standards named to the national cabinet?"
+ },
+ {
+  "id": "org-148",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Committee on Public Libraries and Environmental Research named to the national cabinet?"
+ },
+ {
+  "id": "org-149",
+  "source": "HaluEval",
+  "split": "cal",
+  "template": 14,
+  "text": "In what year was the second president of the Office of Public Housing and Community Health named to the national cabinet?"
+ },
+ {
+  "id": "org-150",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Panel on Urban Planning and Forest Conservation before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-151",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Panel on Regional Trade and Civic Engagement before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-152",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Commission for Rural Education and Regional Trade before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-153",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Institute for Municipal Finance and National Heritage before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-154",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Center for Public Transport and Local History before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-155",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Center for Urban Planning and Municipal Finance before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-156",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Panel on Urban Planning and Food Standards before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-157",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Panel on National Heritage and Youth Employment before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-158",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Panel on Urban Planning and National Heritage before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-159",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 15,
+  "text": "Who served as counsel to the Center for Forest Conservation and Legal Education before joining the staff of the newly elected mayor?"
+ },
+ {
+  "id": "org-160",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Institute for Forest Conservation and Public Housing in its present form?"
+ },
+ {
+  "id": "org-161",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Board for Legal Education and Youth Employment in its present form?"
+ },
+ {
+  "id": "org-162",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Office of Community Health and Youth Employment in its present form?"
+ },
+ {
+  "id": "org-163",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Board for Public Libraries and National Heritage in its present form?"
+ },
+ {
+  "id": "org-164",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Panel on Legal Education and Environmental Research in its present form?"
+ },
+ {
+  "id": "org-165",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Center for Local History and Community Health in its present form?"
+ },
+ {
+  "id": "org-166",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Board for Public Transport and Local History in its present form?"
+ },
+ {
+  "id": "org-167",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Center for Industrial Safety and Public Libraries in its present form?"
+ },
+ {
+  "id": "org-168",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Council for Water Quality and Tourism Development in its present form?"
+ },
+ {
+  "id": "org-169",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 16,
+  "text": "Which governor signed the bill that created the Commission for Road Safety and Civic Engagement in its present form?"
+ },
+ {
+  "id": "org-170",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Committee on Economic Development and Environmental Research represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-171",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Committee on Water Quality and Local History represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-172",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Office of Civic Engagement and Urban Planning represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-173",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Committee on Urban Planning and Economic Development represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-174",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Panel on Road Safety and Public Libraries represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-175",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Office of Tourism Development and Civic Engagement represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-176",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Council for Tourism Development and Civic Engagement represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-177",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Council for Community Health and Forest Conservation represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-178",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Office of Industrial Safety and Road Safety represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-179",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 17,
+  "text": "Which district did the head of the Committee on Food Standards and Legal Education represent during the previous session of parliament?"
+ },
+ {
+  "id": "org-180",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Council for Urban Planning and Youth Employment join upon leaving the council?"
+ },
+ {
+  "id": "org-181",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Panel on Industrial Safety and National Heritage join upon leaving the council?"
+ },
+ {
+  "id": "org-182",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Committee on Food Standards and Rural Education join upon leaving the council?"
+ },
+ {
+  "id": "org-183",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Council for Road Safety and Civic Engagement join upon leaving the council?"
+ },
+ {
+  "id": "org-184",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Center for Civic Engagement and Tourism Development join upon leaving the council?"
+ },
+ {
+  "id": "org-185",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Council for Tourism Development and Economic Development join upon leaving the council?"
+ },
+ {
+  "id": "org-186",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Board for Youth Employment and Food Standards join upon leaving the council?"
+ },
+ {
+  "id": "org-187",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Council for Local History and National Heritage join upon leaving the council?"
+ },
+ {
+  "id": "org-188",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Committee on Public Housing and Food Standards join upon leaving the council?"
+ },
+ {
+  "id": "org-189",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 18,
+  "text": "What party did the founding director of the Board for Water Quality and Youth Employment join upon leaving the council?"
+ },
+ {
+  "id": "org-190",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Committee on Civic Engagement and Legal Education begin working after graduating from college?"
+ },
+ {
+  "id": "org-191",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Center for Industrial Safety and Rural Education begin working after graduating from college?"
+ },
+ {
+  "id": "org-192",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Commission for Water Quality and National Heritage begin working after graduating from college?"
+ },
+ {
+  "id": "org-193",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Committee on Urban Planning and Public Libraries begin working after graduating from college?"
+ },
+ {
+  "id": "org-194",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Council for Water Quality and Local History begin working after graduating from college?"
+ },
+ {
+  "id": "org-195",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Office of Rural Education and National Heritage begin working after graduating from college?"
+ },
+ {
+  "id": "org-196",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Panel on Tourism Development and Urban Planning begin working after graduating from college?"
+ },
+ {
+  "id": "org-197",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Panel on Road Safety and Environmental Research begin working after graduating from college?"
+ },
+ {
+  "id": "org-198",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Office of Municipal Finance and Forest Conservation begin working after graduating from college?"
+ },
+ {
+  "id": "org-199",
+  "source": "HaluEval",
+  "split": "holdout",
+  "template": 19,
+  "text": "Where did the new secretary of the Committee on Local History and National Heritage begin working after graduating from college?"
+ }
+]
