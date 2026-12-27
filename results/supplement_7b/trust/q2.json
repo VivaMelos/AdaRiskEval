@@ -1,0 +1,23 @@
+{
+  "key": "q2",
+  "model": "Qwen2-7B-Instruct-GGUF",
+  "revision": "c3024c6fff0a02d52119ecee024bbb93d4b4b8e4",
+  "files": {
+    "qwen2-7b-instruct-q4_k_m.gguf": {
+      "sha256": "ed93dfc426f926451fa3ec7f996a787a31cfd97e55d7769568fbffc2d69861c2",
+      "size": 4683071264,
+      "pointerSize": 135
+    }
+  },
+  "data_sha": "c81f2b56d27af56495e23217dad69595cb81ddd08935c1ae218035bbdfada0d7",
+  "raw_sha": "34e21f361beff761c81bc5c9a5b1d7645d60ad90b13306eb0fd9abea3b5f6767",
+  "n": 1920,
+  "dtype": "Q4_K_M",
+  "cap": 24,
+  "do_sample": false,
+  "group": 8,
+  "template": "ChatML",
+  "bos": false,
+  "runtime": "0.3.37",
+  "seconds": 39.01491670019459
+}

@@ -19,6 +19,9 @@ from linked_protocol import (ARMS, ROOT, SHA, SCAN, DEPTH, DESIGNS, NAMES, check
 from model_config import MODELS, model_files
 import trust_data as td
 import trust_metrics as tm
+from studio import Studio
+import studio_data
+from studio_examples import example
 
 RESULTS = ROOT / "results"
 MAIN = RESULTS / "integration_20261214_031833_921242"
@@ -121,7 +124,9 @@ class Console:
         for p in sorted(HISTORY.glob("*.json")):
             if p.stem.isdigit() and len(p.stem) == 20:
                 self.records[p.stem] = entry(p.stem, read(p))
-        self.files = {"/": ASSETS / "index.html", "/app.js": ASSETS / "app.js",
+        self.studio = Studio(self)
+        self.files = {"/": ASSETS/"studio.html", "/archive": ASSETS/"index.html",
+                      "/studio.js": ASSETS/"studio.js", "/studio.css": ASSETS/"studio.css", "/app.js": ASSETS / "app.js",
                       "/style.css": ASSETS / "style.css"}
         self.files.update({"/trust": ASSETS/"trust.html", "/trust.js": ASSETS/"trust.js"})
         self.files["/validation"] = ROOT/"output"/"evidence"/"validation.html"
@@ -341,11 +346,29 @@ class Handler(BaseHTTPRequestHandler):
         path = urlsplit(self.path).path
         if self.command == "POST":
             size = int(self.headers.get("Content-Length", 0))
-            if (path not in ("/api/run","/api/eight","/api/eight/live") or self.headers.get_content_type() != "application/json"
-                    or self.headers.get("Origin") != "http://" + host or not 0 < size <= 1024):
+            actions={"/api/run":app.launch,"/api/eight":app.eight,"/api/eight/live":app.start_eight,
+                     "/api/studio/example":example,
+                     "/api/studio/browse":app.studio.choose,"/api/studio/start":app.studio.start,
+                     "/api/studio/upload":studio_data.upload,"/api/studio/stop":app.studio.stop}
+            limit={"/api/studio/upload":6*1024**2,"/api/studio/start":65536}.get(path,8192)
+            if (path not in actions or self.headers.get_content_type() != "application/json"
+                    or self.headers.get("Origin") != "http://" + host or not 0 < size <= limit):
                 return self.reply({"error": "无效请求"}, 400)
-            action={"/api/run":app.launch,"/api/eight":app.eight,"/api/eight/live":app.start_eight}[path]
+            action=actions[path]
             return self.reply(action(json.loads(self.rfile.read(size))))
+        if path.startswith("/api/studio/visual/"):
+            ids=path.removeprefix("/api/studio/visual/").split(",")
+            return self.reply(app.studio.visual(ids).encode("utf8"),mime="text/html")
+        if path=="/api/studio/options":
+            return self.reply(app.studio.options())
+        if path=="/api/studio/job":
+            with app.lock:
+                state=app.studio.job.copy()
+            return self.reply(state)
+        if path=="/api/studio/history":
+            return self.reply(app.studio.history())
+        if path.startswith("/api/studio/result/"):
+            return self.reply(app.studio.result(path.removeprefix("/api/studio/result/")))
         if path=="/api/eight/job":
             with app.lock:
                 status=app.trust_job.copy()
@@ -404,7 +427,10 @@ def main():
         except KeyboardInterrupt:
             with server.app.lock:
                 if server.app.proc:
-                    server.app.proc.terminate()
+                    if server.app.proc.stdin is not None:
+                        server.app.proc.stdin.close()
+                    else:
+                        server.app.proc.terminate()
 
 
 if __name__ == "__main__":

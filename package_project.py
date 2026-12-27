@@ -25,7 +25,11 @@ def files():
             rel = p.relative_to(ROOT)
             if tracked is not None and rel not in tracked:
                 continue
-            if not p.is_file() or "dashboard_runs" in rel.parts or p.resolve() != p:
+            if not p.is_file() or p.resolve() != p:
+                continue
+            if {"dashboard_runs", "web_datasets", "web_evaluations"}.intersection(rel.parts):
+                continue
+            if any(name.endswith("_checkpoints") for name in rel.parts):
                 continue
             if rel.parts[0] == "case_audit" and p.suffix not in {
                     ".py", ".md", ".csv", ".json", ".html", ".txt", ".cjs"}:

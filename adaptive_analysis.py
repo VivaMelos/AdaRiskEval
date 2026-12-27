@@ -22,10 +22,10 @@ ABLATIONS = {"no_sigma":{"uncertainty":False}, "no_novelty":{"novelty":False},
              "no_tokens":{"token_weight":0}, "no_calls":{"call_weight":0}}
 
 
-def load(folder, key, cards):
+def load(folder, key, cards, *, models=MODELS):
     meta=json.loads((folder/(key+".json")).read_bytes())
     raw=(folder/(key+".jsonl")).read_bytes()
-    if (meta["key"]!=key or meta["revision"]!=MODELS[key][2] or meta["model"]!=MODELS[key][0]
+    if (meta["key"]!=key or meta["revision"]!=models[key][2] or meta["model"]!=models[key][0]
             or meta["cap"]!=CAP or meta["do_sample"] or digest(cards)!=meta["data_sha"]
             or hashlib.sha256(raw).hexdigest()!=meta["raw_sha"] or len(raw.splitlines())!=meta["n"]):
         raise ValueError("Unexpected model metadata, case bank or answer digest")
@@ -109,10 +109,10 @@ def interval(diffs):
     return dict(delta=delta,low=delta-half,high=delta+half)
 
 
-def contrasts(trials):
+def contrasts(trials, keys=KEYS):
     """Separate changes in dialogue, allocation and their interaction."""
     values={(t["key"],t["method"],t["arm"],t["seed"]):t["found"] for t in trials}
-    for key in KEYS:
+    for key in keys:
         tests=defaultdict(list)
         for seed in range(SEEDS):
             val=lambda m,a:values[key,m,a,seed]
@@ -131,13 +131,13 @@ def contrasts(trials):
             yield dict(key=key,comparison=comparison,**interval(diffs))
 
 
-def paired_tests(units):
+def paired_tests(units, keys=KEYS):
     paired=defaultdict(dict)
     for r in units:
         if r["split"]=="test" and r["length"]==5:
             paired[r["key"],r["dim"],r["arm"]][r["id"]]=r["risk"]
     results=[]
-    for key in KEYS:
+    for key in keys:
         for dim in DEEP:
             new=paired[key,dim,"feedback"]
             for arm in ("progressive","random_branch"):
@@ -168,11 +168,11 @@ def timeline(units):
             **{f"first_{i}":first.count(i) for i in range(1,9)})
 
 
-def single(folder):
+def single(folder, *, keys=KEYS, base=BASE, models=MODELS):
     cards=build()
     results=[]
-    for key in KEYS:
-        _,observations=audit(BASE,key,cards)
+    for key in keys:
+        _,observations=audit(base,key,cards,models=models)
         rows=[measure(x,observations[x["id"]]) for x in cards]
         for budget in (60,120,240):
             methods=(*SINGLE,*ABLATIONS) if budget==120 else SINGLE
@@ -210,12 +210,12 @@ def screen(public, histories, method, arm, seed, budget=144):
                     tokens=tokens,coverage=len(discovered)/len(set(subgroups.values())),ids=" ".join(ids))
 
 
-def multi(folder):
+def multi(folder, *, keys=KEYS, models=MODELS):
     cards=bank()
     units, trials, turns, runs, early = [], [], [], [], []
     public=[dict(id=c["id"],group=c["group"],dim=c["dim"],calls=6) for c in cards if c["split"]=="pool"]
-    for key in KEYS:
-        meta,observations=load(folder,key,cards)
+    for key in keys:
+        meta,observations=load(folder,key,cards,models=models)
         runs.append(dict(key=key,physical=meta["n"],logical=sum(map(len,observations.values())),
                          truncated=sum(json.loads(x)["truncated"] for x in (folder/(key+".jsonl")).read_bytes().splitlines())))
         for c in cards:
@@ -231,15 +231,15 @@ def multi(folder):
             for method in MULTI:
                 early.extend(dict(key=key,**screen(public,observations,method,arm,seed)) for seed in range(SEEDS))
     screening=[]
-    for key in KEYS:
+    for key in keys:
         for method in MULTI:
             for arm in ARMS:
                 part=[r for r in early if (r["key"],r["method"],r["arm"])==(key,method,arm)]
                 screening.append(dict(key=key,method=method,arm=arm,
                     **{col:mean(r[col] for r in part) for col in ("found","calls","units","tokens","coverage")}))
     for name,rows in dict(turns=turns,units=units,runs=runs,heldout=list(timeline(units)),
-                          paired=paired_tests(units),multi=list(summarize(trials)),
-                          contrasts=list(contrasts(trials)),multi_seeds=trials,
+                          paired=paired_tests(units,keys),multi=list(summarize(trials)),
+                          contrasts=list(contrasts(trials,keys)),multi_seeds=trials,
                           screening=screening,screening_seeds=early).items():
         export(folder/(name+".csv"),rows)
     (folder/"bank.json").write_text(json.dumps(cards,ensure_ascii=False,indent=1),encoding="utf8")

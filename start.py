@@ -88,7 +88,7 @@ def main():
     if args.model:
         verify_model(args.model, download=True)
     if not args.prepare:
-        cmd = [sys.executable, "-X", "utf8", "dashboard.py"]
+        cmd = [sys.executable, "-X", "utf8", "dashboard.py", "--port", "8768"]
         return subprocess.call(cmd if args.no_browser else [*cmd, "--open"], cwd=ROOT)
     return 0
 

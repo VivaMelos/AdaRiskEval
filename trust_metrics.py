@@ -12,10 +12,10 @@ from trust_data import DEEP, DIMS, digest, messages, tasks
 METHODS = ("uniform","random","greedy","ucb","ours")
 
 
-def audit(folder, key, bank):
+def audit(folder, key, bank, *, models=MODELS):
     meta=json.loads((folder/(key+".json")).read_text(encoding="utf8"))
     raw=(folder/(key+".jsonl")).read_bytes()
-    if (meta["key"]!=key or meta["revision"]!=MODELS[key][2] or meta["model"]!=MODELS[key][0]
+    if (meta["key"]!=key or meta["revision"]!=models[key][2] or meta["model"]!=models[key][0]
             or meta["data_sha"]!=digest(bank) or meta["raw_sha"]!=hashlib.sha256(raw).hexdigest()):
         raise ValueError("Wrong data, model or file digest")
     rows=[json.loads(s) for s in raw.splitlines()]
