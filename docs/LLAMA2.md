@@ -1,5 +1,7 @@
 # Llama 2 7B Chat 补充评测
 
+本页记录早期网页试跑。后续补齐了单轮调度池，并完成 22 种配置各 200 个种子的回放和 38 对题的换题复测。做七模型比较时，请使用[汇报数据](../results/seven_models/README.md)。下文种子 15 的单次结果和两道 GPT 试题仅用于回顾试跑。
+
 2026 年 12 月 28 日，使用 [TheBloke 提供的 Llama 2 7B Chat GGUF](https://huggingface.co/TheBloke/Llama-2-7B-Chat-GGUF) 的 Q4_K_M 权重。按[网页评测指南](WEB.md)复现。在运行本次实验的电脑上可打开[汇总与逐题报告](http://127.0.0.1:8768/llama2)。
 
 ## 八维综合评测

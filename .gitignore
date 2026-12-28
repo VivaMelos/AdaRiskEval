@@ -78,3 +78,21 @@ node_modules/
 !/results/supplement_7b/length/*_24.jsonl
 !/results/supplement_7b/length/*_96.jsonl
 !/results/supplement_7b/six/*.csv
+
+# Reviewed course data and the presentation download. Keep workspace/ private.
+!/results/seven_models/
+/results/seven_models/*
+!/results/seven_models/README.md
+!/results/seven_models/verify.py
+!/results/seven_models/SHA256SUMS.txt
+!/results/seven_models/charts/
+!/results/seven_models/single/
+!/results/seven_models/dialogue/
+!/results/seven_models/reserve/
+!/results/seven_models/supplement/
+/results/seven_models/*/*
+!/results/seven_models/*/*.csv
+!/results/seven_models/supplement/six_seeds.csv.gz
+!/results/seven_models/supplement/protocol.json
+!/results/seven_models/supplement/补充实验结果.html
+!/output/seven_models_data.zip

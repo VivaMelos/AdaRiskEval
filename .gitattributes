@@ -15,3 +15,6 @@ case_audit/**/report.html linguist-generated=true
 
 # Immutable benchmark evidence. Preserve JSONL bytes for the recorded SHA-256 checks.
 results/supplement_7b/** linguist-generated=true whitespace=cr-at-eol
+results/seven_models/**/*.csv whitespace=cr-at-eol
+results/seven_models/supplement/*.gz binary
+output/seven_models_data.zip binary

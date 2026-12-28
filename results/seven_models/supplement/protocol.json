@@ -1,0 +1,7 @@
+{
+  "bank": "gpt-57c7ddf2cc1f0828b670602e",
+  "sha256": "4c9989e0d41bce09a30c377fff1c8cbf8e6f14fcd638f027292f62c876f5ab5f",
+  "model": "gpt-6.3-astra",
+  "reviewer": "gpt-6.3-astra",
+  "plan": "paired old and new, 19 flag and 19 control, accuracy, lost and gained, two-sided exact McNemar test and Holm over seven models"
+}
