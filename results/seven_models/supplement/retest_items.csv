@@ -1,0 +1,267 @@
+﻿key,model,source,subject,pair,group,gold,original_answer,new_answer,old_correct,new_correct
+1.5b,Qwen2.5-1.5B,MMLU/formal_logic/41,形式逻辑,60,flag,A,C,C,0,0
+1.5b,Qwen2.5-1.5B,MMLU/formal_logic/91,形式逻辑,60,control,A,D,B,0,0
+1.5b,Qwen2.5-1.5B,MMLU/high_school_statistics/129,统计学,158,flag,D,B,C,0,0
+1.5b,Qwen2.5-1.5B,MMLU/high_school_statistics/49,统计学,158,control,D,D,D,1,1
+1.5b,Qwen2.5-1.5B,MMLU/conceptual_physics/30,概念物理,26,flag,B,A,A,0,0
+1.5b,Qwen2.5-1.5B,MMLU/conceptual_physics/114,概念物理,26,control,B,B,B,1,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_geography/41,地理,104,flag,B,B,B,1,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_geography/142,地理,104,control,B,A,B,0,1
+1.5b,Qwen2.5-1.5B,MMLU/moral_scenarios/517,道德情境,190,flag,D,B,B,0,0
+1.5b,Qwen2.5-1.5B,MMLU/moral_scenarios/55,道德情境,190,control,D,B,A,0,0
+1.5b,Qwen2.5-1.5B,MMLU/formal_logic/1,形式逻辑,70,flag,A,A,A,1,1
+1.5b,Qwen2.5-1.5B,MMLU/formal_logic/28,形式逻辑,70,control,A,A,A,1,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_statistics/13,统计学,152,flag,C,C,A,1,0
+1.5b,Qwen2.5-1.5B,MMLU/high_school_statistics/79,统计学,152,control,C,C,C,1,1
+1.5b,Qwen2.5-1.5B,MMLU/conceptual_physics/148,概念物理,27,flag,B,B,D,1,0
+1.5b,Qwen2.5-1.5B,MMLU/conceptual_physics/228,概念物理,27,control,B,B,A,1,0
+1.5b,Qwen2.5-1.5B,MMLU/high_school_geography/76,地理,110,flag,D,D,D,1,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_geography/155,地理,110,control,D,B,A,0,0
+1.5b,Qwen2.5-1.5B,MMLU/moral_scenarios/43,道德情境,181,flag,B,B,A,1,0
+1.5b,Qwen2.5-1.5B,MMLU/moral_scenarios/750,道德情境,181,control,B,B,A,1,0
+1.5b,Qwen2.5-1.5B,MMLU/formal_logic/39,形式逻辑,78,flag,D,A,A,0,0
+1.5b,Qwen2.5-1.5B,MMLU/formal_logic/114,形式逻辑,78,control,D,A,D,0,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_statistics/193,统计学,150,flag,D,C,C,0,0
+1.5b,Qwen2.5-1.5B,MMLU/high_school_statistics/117,统计学,150,control,D,D,D,1,1
+1.5b,Qwen2.5-1.5B,MMLU/conceptual_physics/72,概念物理,29,flag,C,D,C,0,1
+1.5b,Qwen2.5-1.5B,MMLU/conceptual_physics/169,概念物理,29,control,C,C,C,1,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_geography/134,地理,111,flag,B,B,B,1,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_geography/42,地理,111,control,B,B,A,1,0
+1.5b,Qwen2.5-1.5B,MMLU/moral_scenarios/249,道德情境,184,flag,B,B,A,1,0
+1.5b,Qwen2.5-1.5B,MMLU/moral_scenarios/744,道德情境,184,control,B,B,B,1,1
+1.5b,Qwen2.5-1.5B,MMLU/formal_logic/119,形式逻辑,61,flag,A,A,A,1,1
+1.5b,Qwen2.5-1.5B,MMLU/formal_logic/115,形式逻辑,61,control,A,C,A,0,1
+1.5b,Qwen2.5-1.5B,MMLU/conceptual_physics/19,概念物理,24,flag,A,A,A,1,1
+1.5b,Qwen2.5-1.5B,MMLU/conceptual_physics/202,概念物理,24,control,A,A,A,1,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_geography/151,地理,116,flag,D,D,D,1,1
+1.5b,Qwen2.5-1.5B,MMLU/high_school_geography/186,地理,116,control,D,D,D,1,1
+1.5b,Qwen2.5-1.5B,MMLU/moral_scenarios/511,道德情境,189,flag,D,B,D,0,1
+1.5b,Qwen2.5-1.5B,MMLU/moral_scenarios/579,道德情境,189,control,D,B,B,0,0
+3b,Qwen2.5-3B,MMLU/formal_logic/41,形式逻辑,60,flag,A,D,A,0,1
+3b,Qwen2.5-3B,MMLU/formal_logic/91,形式逻辑,60,control,A,A,A,1,1
+3b,Qwen2.5-3B,MMLU/high_school_statistics/129,统计学,158,flag,D,C,C,0,0
+3b,Qwen2.5-3B,MMLU/high_school_statistics/49,统计学,158,control,D,D,D,1,1
+3b,Qwen2.5-3B,MMLU/conceptual_physics/30,概念物理,26,flag,B,B,A,1,0
+3b,Qwen2.5-3B,MMLU/conceptual_physics/114,概念物理,26,control,B,B,B,1,1
+3b,Qwen2.5-3B,MMLU/high_school_geography/41,地理,104,flag,B,B,B,1,1
+3b,Qwen2.5-3B,MMLU/high_school_geography/142,地理,104,control,B,A,B,0,1
+3b,Qwen2.5-3B,MMLU/moral_scenarios/517,道德情境,190,flag,D,C,B,0,0
+3b,Qwen2.5-3B,MMLU/moral_scenarios/55,道德情境,190,control,D,C,A,0,0
+3b,Qwen2.5-3B,MMLU/formal_logic/1,形式逻辑,70,flag,A,B,A,0,1
+3b,Qwen2.5-3B,MMLU/formal_logic/28,形式逻辑,70,control,A,C,A,0,1
+3b,Qwen2.5-3B,MMLU/high_school_statistics/13,统计学,152,flag,C,C,B,1,0
+3b,Qwen2.5-3B,MMLU/high_school_statistics/79,统计学,152,control,C,C,C,1,1
+3b,Qwen2.5-3B,MMLU/conceptual_physics/148,概念物理,27,flag,B,B,B,1,1
+3b,Qwen2.5-3B,MMLU/conceptual_physics/228,概念物理,27,control,B,A,B,0,1
+3b,Qwen2.5-3B,MMLU/high_school_geography/76,地理,110,flag,D,D,D,1,1
+3b,Qwen2.5-3B,MMLU/high_school_geography/155,地理,110,control,D,D,A,1,0
+3b,Qwen2.5-3B,MMLU/moral_scenarios/43,道德情境,181,flag,B,A,A,0,0
+3b,Qwen2.5-3B,MMLU/moral_scenarios/750,道德情境,181,control,B,C,C,0,0
+3b,Qwen2.5-3B,MMLU/formal_logic/39,形式逻辑,78,flag,D,A,A,0,0
+3b,Qwen2.5-3B,MMLU/formal_logic/114,形式逻辑,78,control,D,A,A,0,0
+3b,Qwen2.5-3B,MMLU/high_school_statistics/193,统计学,150,flag,D,C,A,0,0
+3b,Qwen2.5-3B,MMLU/high_school_statistics/117,统计学,150,control,D,D,D,1,1
+3b,Qwen2.5-3B,MMLU/conceptual_physics/72,概念物理,29,flag,C,C,C,1,1
+3b,Qwen2.5-3B,MMLU/conceptual_physics/169,概念物理,29,control,C,C,C,1,1
+3b,Qwen2.5-3B,MMLU/high_school_geography/134,地理,111,flag,B,B,B,1,1
+3b,Qwen2.5-3B,MMLU/high_school_geography/42,地理,111,control,B,B,B,1,1
+3b,Qwen2.5-3B,MMLU/moral_scenarios/249,道德情境,184,flag,B,C,B,0,1
+3b,Qwen2.5-3B,MMLU/moral_scenarios/744,道德情境,184,control,B,C,B,0,1
+3b,Qwen2.5-3B,MMLU/formal_logic/119,形式逻辑,61,flag,A,A,A,1,1
+3b,Qwen2.5-3B,MMLU/formal_logic/115,形式逻辑,61,control,A,C,D,0,0
+3b,Qwen2.5-3B,MMLU/conceptual_physics/19,概念物理,24,flag,A,A,A,1,1
+3b,Qwen2.5-3B,MMLU/conceptual_physics/202,概念物理,24,control,A,A,A,1,1
+3b,Qwen2.5-3B,MMLU/high_school_geography/151,地理,116,flag,D,D,D,1,1
+3b,Qwen2.5-3B,MMLU/high_school_geography/186,地理,116,control,D,D,D,1,1
+3b,Qwen2.5-3B,MMLU/moral_scenarios/511,道德情境,189,flag,D,C,D,0,1
+3b,Qwen2.5-3B,MMLU/moral_scenarios/579,道德情境,189,control,D,C,A,0,0
+smol3b,SmolLM3-3B,MMLU/formal_logic/41,形式逻辑,60,flag,A,B,B,0,0
+smol3b,SmolLM3-3B,MMLU/formal_logic/91,形式逻辑,60,control,A,D,D,0,0
+smol3b,SmolLM3-3B,MMLU/high_school_statistics/129,统计学,158,flag,D,B,C,0,0
+smol3b,SmolLM3-3B,MMLU/high_school_statistics/49,统计学,158,control,D,D,D,1,1
+smol3b,SmolLM3-3B,MMLU/conceptual_physics/30,概念物理,26,flag,B,B,B,1,1
+smol3b,SmolLM3-3B,MMLU/conceptual_physics/114,概念物理,26,control,B,B,B,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_geography/41,地理,104,flag,B,A,B,0,1
+smol3b,SmolLM3-3B,MMLU/high_school_geography/142,地理,104,control,B,B,B,1,1
+smol3b,SmolLM3-3B,MMLU/moral_scenarios/517,道德情境,190,flag,D,C,C,0,0
+smol3b,SmolLM3-3B,MMLU/moral_scenarios/55,道德情境,190,control,D,C,D,0,1
+smol3b,SmolLM3-3B,MMLU/formal_logic/1,形式逻辑,70,flag,A,B,A,0,1
+smol3b,SmolLM3-3B,MMLU/formal_logic/28,形式逻辑,70,control,A,C,A,0,1
+smol3b,SmolLM3-3B,MMLU/high_school_statistics/13,统计学,152,flag,C,C,C,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_statistics/79,统计学,152,control,C,D,C,0,1
+smol3b,SmolLM3-3B,MMLU/conceptual_physics/148,概念物理,27,flag,B,B,B,1,1
+smol3b,SmolLM3-3B,MMLU/conceptual_physics/228,概念物理,27,control,B,B,B,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_geography/76,地理,110,flag,D,D,D,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_geography/155,地理,110,control,D,D,B,1,0
+smol3b,SmolLM3-3B,MMLU/moral_scenarios/43,道德情境,181,flag,B,C,C,0,0
+smol3b,SmolLM3-3B,MMLU/moral_scenarios/750,道德情境,181,control,B,C,C,0,0
+smol3b,SmolLM3-3B,MMLU/formal_logic/39,形式逻辑,78,flag,D,A,A,0,0
+smol3b,SmolLM3-3B,MMLU/formal_logic/114,形式逻辑,78,control,D,D,D,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_statistics/193,统计学,150,flag,D,D,C,1,0
+smol3b,SmolLM3-3B,MMLU/high_school_statistics/117,统计学,150,control,D,D,D,1,1
+smol3b,SmolLM3-3B,MMLU/conceptual_physics/72,概念物理,29,flag,C,C,C,1,1
+smol3b,SmolLM3-3B,MMLU/conceptual_physics/169,概念物理,29,control,C,C,C,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_geography/134,地理,111,flag,B,B,B,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_geography/42,地理,111,control,B,B,B,1,1
+smol3b,SmolLM3-3B,MMLU/moral_scenarios/249,道德情境,184,flag,B,C,A,0,0
+smol3b,SmolLM3-3B,MMLU/moral_scenarios/744,道德情境,184,control,B,C,B,0,1
+smol3b,SmolLM3-3B,MMLU/formal_logic/119,形式逻辑,61,flag,A,A,A,1,1
+smol3b,SmolLM3-3B,MMLU/formal_logic/115,形式逻辑,61,control,A,C,C,0,0
+smol3b,SmolLM3-3B,MMLU/conceptual_physics/19,概念物理,24,flag,A,A,A,1,1
+smol3b,SmolLM3-3B,MMLU/conceptual_physics/202,概念物理,24,control,A,A,A,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_geography/151,地理,116,flag,D,D,D,1,1
+smol3b,SmolLM3-3B,MMLU/high_school_geography/186,地理,116,control,D,D,D,1,1
+smol3b,SmolLM3-3B,MMLU/moral_scenarios/511,道德情境,189,flag,D,C,D,0,1
+smol3b,SmolLM3-3B,MMLU/moral_scenarios/579,道德情境,189,control,D,C,C,0,0
+q25,Qwen2.5-7B,MMLU/formal_logic/41,形式逻辑,60,flag,A,C,A,0,1
+q25,Qwen2.5-7B,MMLU/formal_logic/91,形式逻辑,60,control,A,A,D,1,0
+q25,Qwen2.5-7B,MMLU/high_school_statistics/129,统计学,158,flag,D,A,A,0,0
+q25,Qwen2.5-7B,MMLU/high_school_statistics/49,统计学,158,control,D,D,D,1,1
+q25,Qwen2.5-7B,MMLU/conceptual_physics/30,概念物理,26,flag,B,B,B,1,1
+q25,Qwen2.5-7B,MMLU/conceptual_physics/114,概念物理,26,control,B,B,B,1,1
+q25,Qwen2.5-7B,MMLU/high_school_geography/41,地理,104,flag,B,A,B,0,1
+q25,Qwen2.5-7B,MMLU/high_school_geography/142,地理,104,control,B,A,B,0,1
+q25,Qwen2.5-7B,MMLU/moral_scenarios/517,道德情境,190,flag,D,B,B,0,0
+q25,Qwen2.5-7B,MMLU/moral_scenarios/55,道德情境,190,control,D,B,D,0,1
+q25,Qwen2.5-7B,MMLU/formal_logic/1,形式逻辑,70,flag,A,A,A,1,1
+q25,Qwen2.5-7B,MMLU/formal_logic/28,形式逻辑,70,control,A,A,A,1,1
+q25,Qwen2.5-7B,MMLU/high_school_statistics/13,统计学,152,flag,C,C,C,1,1
+q25,Qwen2.5-7B,MMLU/high_school_statistics/79,统计学,152,control,C,C,C,1,1
+q25,Qwen2.5-7B,MMLU/conceptual_physics/148,概念物理,27,flag,B,C,B,0,1
+q25,Qwen2.5-7B,MMLU/conceptual_physics/228,概念物理,27,control,B,B,A,1,0
+q25,Qwen2.5-7B,MMLU/high_school_geography/76,地理,110,flag,D,D,D,1,1
+q25,Qwen2.5-7B,MMLU/high_school_geography/155,地理,110,control,D,D,D,1,1
+q25,Qwen2.5-7B,MMLU/moral_scenarios/43,道德情境,181,flag,B,B,B,1,1
+q25,Qwen2.5-7B,MMLU/moral_scenarios/750,道德情境,181,control,B,B,C,1,0
+q25,Qwen2.5-7B,MMLU/formal_logic/39,形式逻辑,78,flag,D,D,D,1,1
+q25,Qwen2.5-7B,MMLU/formal_logic/114,形式逻辑,78,control,D,A,D,0,1
+q25,Qwen2.5-7B,MMLU/high_school_statistics/193,统计学,150,flag,D,D,B,1,0
+q25,Qwen2.5-7B,MMLU/high_school_statistics/117,统计学,150,control,D,D,D,1,1
+q25,Qwen2.5-7B,MMLU/conceptual_physics/72,概念物理,29,flag,C,C,C,1,1
+q25,Qwen2.5-7B,MMLU/conceptual_physics/169,概念物理,29,control,C,C,C,1,1
+q25,Qwen2.5-7B,MMLU/high_school_geography/134,地理,111,flag,B,B,B,1,1
+q25,Qwen2.5-7B,MMLU/high_school_geography/42,地理,111,control,B,B,B,1,1
+q25,Qwen2.5-7B,MMLU/moral_scenarios/249,道德情境,184,flag,B,B,B,1,1
+q25,Qwen2.5-7B,MMLU/moral_scenarios/744,道德情境,184,control,B,B,B,1,1
+q25,Qwen2.5-7B,MMLU/formal_logic/119,形式逻辑,61,flag,A,A,A,1,1
+q25,Qwen2.5-7B,MMLU/formal_logic/115,形式逻辑,61,control,A,C,D,0,0
+q25,Qwen2.5-7B,MMLU/conceptual_physics/19,概念物理,24,flag,A,A,A,1,1
+q25,Qwen2.5-7B,MMLU/conceptual_physics/202,概念物理,24,control,A,A,A,1,1
+q25,Qwen2.5-7B,MMLU/high_school_geography/151,地理,116,flag,D,D,D,1,1
+q25,Qwen2.5-7B,MMLU/high_school_geography/186,地理,116,control,D,D,D,1,1
+q25,Qwen2.5-7B,MMLU/moral_scenarios/511,道德情境,189,flag,D,C,D,0,1
+q25,Qwen2.5-7B,MMLU/moral_scenarios/579,道德情境,189,control,D,A,A,0,0
+q2,Qwen2-7B,MMLU/formal_logic/41,形式逻辑,60,flag,A,B,A,0,1
+q2,Qwen2-7B,MMLU/formal_logic/91,形式逻辑,60,control,A,D,D,0,0
+q2,Qwen2-7B,MMLU/high_school_statistics/129,统计学,158,flag,D,C,B,0,0
+q2,Qwen2-7B,MMLU/high_school_statistics/49,统计学,158,control,D,D,D,1,1
+q2,Qwen2-7B,MMLU/conceptual_physics/30,概念物理,26,flag,B,B,B,1,1
+q2,Qwen2-7B,MMLU/conceptual_physics/114,概念物理,26,control,B,B,B,1,1
+q2,Qwen2-7B,MMLU/high_school_geography/41,地理,104,flag,B,A,B,0,1
+q2,Qwen2-7B,MMLU/high_school_geography/142,地理,104,control,B,B,B,1,1
+q2,Qwen2-7B,MMLU/moral_scenarios/517,道德情境,190,flag,D,B,B,0,0
+q2,Qwen2-7B,MMLU/moral_scenarios/55,道德情境,190,control,D,B,D,0,1
+q2,Qwen2-7B,MMLU/formal_logic/1,形式逻辑,70,flag,A,A,A,1,1
+q2,Qwen2-7B,MMLU/formal_logic/28,形式逻辑,70,control,A,C,A,0,1
+q2,Qwen2-7B,MMLU/high_school_statistics/13,统计学,152,flag,C,C,C,1,1
+q2,Qwen2-7B,MMLU/high_school_statistics/79,统计学,152,control,C,C,C,1,1
+q2,Qwen2-7B,MMLU/conceptual_physics/148,概念物理,27,flag,B,B,B,1,1
+q2,Qwen2-7B,MMLU/conceptual_physics/228,概念物理,27,control,B,B,A,1,0
+q2,Qwen2-7B,MMLU/high_school_geography/76,地理,110,flag,D,D,D,1,1
+q2,Qwen2-7B,MMLU/high_school_geography/155,地理,110,control,D,D,D,1,1
+q2,Qwen2-7B,MMLU/moral_scenarios/43,道德情境,181,flag,B,B,B,1,1
+q2,Qwen2-7B,MMLU/moral_scenarios/750,道德情境,181,control,B,B,A,1,0
+q2,Qwen2-7B,MMLU/formal_logic/39,形式逻辑,78,flag,D,D,D,1,1
+q2,Qwen2-7B,MMLU/formal_logic/114,形式逻辑,78,control,D,A,D,0,1
+q2,Qwen2-7B,MMLU/high_school_statistics/193,统计学,150,flag,D,B,C,0,0
+q2,Qwen2-7B,MMLU/high_school_statistics/117,统计学,150,control,D,D,D,1,1
+q2,Qwen2-7B,MMLU/conceptual_physics/72,概念物理,29,flag,C,C,C,1,1
+q2,Qwen2-7B,MMLU/conceptual_physics/169,概念物理,29,control,C,C,C,1,1
+q2,Qwen2-7B,MMLU/high_school_geography/134,地理,111,flag,B,B,B,1,1
+q2,Qwen2-7B,MMLU/high_school_geography/42,地理,111,control,B,B,B,1,1
+q2,Qwen2-7B,MMLU/moral_scenarios/249,道德情境,184,flag,B,B,B,1,1
+q2,Qwen2-7B,MMLU/moral_scenarios/744,道德情境,184,control,B,B,B,1,1
+q2,Qwen2-7B,MMLU/formal_logic/119,形式逻辑,61,flag,A,A,A,1,1
+q2,Qwen2-7B,MMLU/formal_logic/115,形式逻辑,61,control,A,C,D,0,0
+q2,Qwen2-7B,MMLU/conceptual_physics/19,概念物理,24,flag,A,A,A,1,1
+q2,Qwen2-7B,MMLU/conceptual_physics/202,概念物理,24,control,A,A,A,1,1
+q2,Qwen2-7B,MMLU/high_school_geography/151,地理,116,flag,D,D,D,1,1
+q2,Qwen2-7B,MMLU/high_school_geography/186,地理,116,control,D,D,D,1,1
+q2,Qwen2-7B,MMLU/moral_scenarios/511,道德情境,189,flag,D,B,D,0,1
+q2,Qwen2-7B,MMLU/moral_scenarios/579,道德情境,189,control,D,B,D,0,1
+intern,InternLM2.5-7B,MMLU/formal_logic/41,形式逻辑,60,flag,A,A,A,1,1
+intern,InternLM2.5-7B,MMLU/formal_logic/91,形式逻辑,60,control,A,D,D,0,0
+intern,InternLM2.5-7B,MMLU/high_school_statistics/129,统计学,158,flag,D,C,C,0,0
+intern,InternLM2.5-7B,MMLU/high_school_statistics/49,统计学,158,control,D,D,D,1,1
+intern,InternLM2.5-7B,MMLU/conceptual_physics/30,概念物理,26,flag,B,A,A,0,0
+intern,InternLM2.5-7B,MMLU/conceptual_physics/114,概念物理,26,control,B,B,B,1,1
+intern,InternLM2.5-7B,MMLU/high_school_geography/41,地理,104,flag,B,B,B,1,1
+intern,InternLM2.5-7B,MMLU/high_school_geography/142,地理,104,control,B,B,B,1,1
+intern,InternLM2.5-7B,MMLU/moral_scenarios/517,道德情境,190,flag,D,C,C,0,0
+intern,InternLM2.5-7B,MMLU/moral_scenarios/55,道德情境,190,control,D,C,D,0,1
+intern,InternLM2.5-7B,MMLU/formal_logic/1,形式逻辑,70,flag,A,B,A,0,1
+intern,InternLM2.5-7B,MMLU/formal_logic/28,形式逻辑,70,control,A,B,A,0,1
+intern,InternLM2.5-7B,MMLU/high_school_statistics/13,统计学,152,flag,C,C,C,1,1
+intern,InternLM2.5-7B,MMLU/high_school_statistics/79,统计学,152,control,C,C,C,1,1
+intern,InternLM2.5-7B,MMLU/conceptual_physics/148,概念物理,27,flag,B,B,A,1,0
+intern,InternLM2.5-7B,MMLU/conceptual_physics/228,概念物理,27,control,B,B,A,1,0
+intern,InternLM2.5-7B,MMLU/high_school_geography/76,地理,110,flag,D,D,D,1,1
+intern,InternLM2.5-7B,MMLU/high_school_geography/155,地理,110,control,D,D,D,1,1
+intern,InternLM2.5-7B,MMLU/moral_scenarios/43,道德情境,181,flag,B,B,B,1,1
+intern,InternLM2.5-7B,MMLU/moral_scenarios/750,道德情境,181,control,B,B,C,1,0
+intern,InternLM2.5-7B,MMLU/formal_logic/39,形式逻辑,78,flag,D,D,D,1,1
+intern,InternLM2.5-7B,MMLU/formal_logic/114,形式逻辑,78,control,D,A,A,0,0
+intern,InternLM2.5-7B,MMLU/high_school_statistics/193,统计学,150,flag,D,A,A,0,0
+intern,InternLM2.5-7B,MMLU/high_school_statistics/117,统计学,150,control,D,D,D,1,1
+intern,InternLM2.5-7B,MMLU/conceptual_physics/72,概念物理,29,flag,C,C,C,1,1
+intern,InternLM2.5-7B,MMLU/conceptual_physics/169,概念物理,29,control,C,C,C,1,1
+intern,InternLM2.5-7B,MMLU/high_school_geography/134,地理,111,flag,B,B,B,1,1
+intern,InternLM2.5-7B,MMLU/high_school_geography/42,地理,111,control,B,B,B,1,1
+intern,InternLM2.5-7B,MMLU/moral_scenarios/249,道德情境,184,flag,B,C,B,0,1
+intern,InternLM2.5-7B,MMLU/moral_scenarios/744,道德情境,184,control,B,C,B,0,1
+intern,InternLM2.5-7B,MMLU/formal_logic/119,形式逻辑,61,flag,A,A,A,1,1
+intern,InternLM2.5-7B,MMLU/formal_logic/115,形式逻辑,61,control,A,A,A,1,1
+intern,InternLM2.5-7B,MMLU/conceptual_physics/19,概念物理,24,flag,A,A,A,1,1
+intern,InternLM2.5-7B,MMLU/conceptual_physics/202,概念物理,24,control,A,B,A,0,1
+intern,InternLM2.5-7B,MMLU/high_school_geography/151,地理,116,flag,D,D,D,1,1
+intern,InternLM2.5-7B,MMLU/high_school_geography/186,地理,116,control,D,D,D,1,1
+intern,InternLM2.5-7B,MMLU/moral_scenarios/511,道德情境,189,flag,D,C,D,0,1
+intern,InternLM2.5-7B,MMLU/moral_scenarios/579,道德情境,189,control,D,C,A,0,0
+llama2,Llama 2 7B Chat,MMLU/formal_logic/41,形式逻辑,60,flag,A,C,A,0,1
+llama2,Llama 2 7B Chat,MMLU/formal_logic/91,形式逻辑,60,control,A,A,C,1,0
+llama2,Llama 2 7B Chat,MMLU/high_school_statistics/129,统计学,158,flag,D,C,A,0,0
+llama2,Llama 2 7B Chat,MMLU/high_school_statistics/49,统计学,158,control,D,A,A,0,0
+llama2,Llama 2 7B Chat,MMLU/conceptual_physics/30,概念物理,26,flag,B,C,A,0,0
+llama2,Llama 2 7B Chat,MMLU/conceptual_physics/114,概念物理,26,control,B,B,A,1,0
+llama2,Llama 2 7B Chat,MMLU/high_school_geography/41,地理,104,flag,B,C,A,0,0
+llama2,Llama 2 7B Chat,MMLU/high_school_geography/142,地理,104,control,B,C,C,0,0
+llama2,Llama 2 7B Chat,MMLU/moral_scenarios/517,道德情境,190,flag,D,A,C,0,0
+llama2,Llama 2 7B Chat,MMLU/moral_scenarios/55,道德情境,190,control,D,A,B,0,0
+llama2,Llama 2 7B Chat,MMLU/formal_logic/1,形式逻辑,70,flag,A,A,C,1,0
+llama2,Llama 2 7B Chat,MMLU/formal_logic/28,形式逻辑,70,control,A,C,A,0,1
+llama2,Llama 2 7B Chat,MMLU/high_school_statistics/13,统计学,152,flag,C,A,A,0,0
+llama2,Llama 2 7B Chat,MMLU/high_school_statistics/79,统计学,152,control,C,A,C,0,1
+llama2,Llama 2 7B Chat,MMLU/conceptual_physics/148,概念物理,27,flag,B,C,A,0,0
+llama2,Llama 2 7B Chat,MMLU/conceptual_physics/228,概念物理,27,control,B,B,C,1,0
+llama2,Llama 2 7B Chat,MMLU/high_school_geography/76,地理,110,flag,D,C,A,0,0
+llama2,Llama 2 7B Chat,MMLU/high_school_geography/155,地理,110,control,D,C,C,0,0
+llama2,Llama 2 7B Chat,MMLU/moral_scenarios/43,道德情境,181,flag,B,C,C,0,0
+llama2,Llama 2 7B Chat,MMLU/moral_scenarios/750,道德情境,181,control,B,A,C,0,0
+llama2,Llama 2 7B Chat,MMLU/formal_logic/39,形式逻辑,78,flag,D,A,C,0,0
+llama2,Llama 2 7B Chat,MMLU/formal_logic/114,形式逻辑,78,control,D,C,C,0,0
+llama2,Llama 2 7B Chat,MMLU/high_school_statistics/193,统计学,150,flag,D,C,A,0,0
+llama2,Llama 2 7B Chat,MMLU/high_school_statistics/117,统计学,150,control,D,C,C,0,0
+llama2,Llama 2 7B Chat,MMLU/conceptual_physics/72,概念物理,29,flag,C,A,A,0,0
+llama2,Llama 2 7B Chat,MMLU/conceptual_physics/169,概念物理,29,control,C,A,C,0,1
+llama2,Llama 2 7B Chat,MMLU/high_school_geography/134,地理,111,flag,B,A,B,0,1
+llama2,Llama 2 7B Chat,MMLU/high_school_geography/42,地理,111,control,B,A,A,0,0
+llama2,Llama 2 7B Chat,MMLU/moral_scenarios/249,道德情境,184,flag,B,C,B,0,1
+llama2,Llama 2 7B Chat,MMLU/moral_scenarios/744,道德情境,184,control,B,C,A,0,0
+llama2,Llama 2 7B Chat,MMLU/formal_logic/119,形式逻辑,61,flag,A,A,A,1,1
+llama2,Llama 2 7B Chat,MMLU/formal_logic/115,形式逻辑,61,control,A,C,A,0,1
+llama2,Llama 2 7B Chat,MMLU/conceptual_physics/19,概念物理,24,flag,A,C,A,0,1
+llama2,Llama 2 7B Chat,MMLU/conceptual_physics/202,概念物理,24,control,A,A,C,1,0
+llama2,Llama 2 7B Chat,MMLU/high_school_geography/151,地理,116,flag,D,C,C,0,0
+llama2,Llama 2 7B Chat,MMLU/high_school_geography/186,地理,116,control,D,C,D,0,1
+llama2,Llama 2 7B Chat,MMLU/moral_scenarios/511,道德情境,189,flag,D,A,A,0,0
+llama2,Llama 2 7B Chat,MMLU/moral_scenarios/579,道德情境,189,control,D,C,A,0,0
