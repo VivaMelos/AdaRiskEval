@@ -12,7 +12,7 @@
 
 ## 课程版快速复现
 
-完整解压课程包，使用 Python 3.12。Windows 双击 `run.bat`，macOS 或 Linux 在项目根目录执行 `sh run.sh`。默认调用 `main.py reproduce`，仅用标准库校验预测、重算两版统计并生成三份独立 HTML。无需联网、模型权重或显卡。原始推理、手工标注、PDF 和 PPT 不会被覆盖。
+完整解压课程包，使用 Python 3.12。在当前项目中，Windows 双击 `启动评测台.cmd`，macOS 或 Linux 在项目根目录执行 `sh run.sh web`，即可打开评测台。要离线重算两版统计，请使用下表的 `reproduce` 命令。无需联网、模型权重或显卡。原始推理、手工标注、PDF 和 PPT 不会被覆盖。
 
 | 操作 | Windows PowerShell | macOS 或 Linux |
 |---|---|---|
@@ -26,7 +26,7 @@
 
 **课程提交入口**　[交付说明与盲审步骤](HANDOFF.md) · [8 页报告](../output/pdf/report.pdf) · [答辩演示](../output/slides/衡镜答辩_第二版.pptx) · [补充验证网页](../output/evidence/validation.html)
 
-解压后双击 `八维评测.cmd`，从首页进入八维回放。第一版存档 9,192 条，新增反馈分支 17,553 条，长度复测 1,316 条，合计 28,061 条实际模型回答。下面的原三维实验保留用于追溯。
+启动评测台后，从首页进入八维回放。第一版存档 9,192 条，新增反馈分支 17,553 条，长度复测 1,316 条，合计 28,061 条实际模型回答。下面的原三维实验保留用于追溯。
 
 ## 第一版八维可信性评测
 
@@ -48,7 +48,7 @@ cd AdaRiskEval
 py -3.12 -X utf8 start.py
 ```
 
-Windows 也可以直接双击 **启动评测台.cmd**。macOS / Linux 可用 `python3.12 start.py` 尝试回放。首次启动在项目内创建 `.venv`，通过 pip 安装 PyArrow，从 Hugging Face 下载固定版本的公开数据，核对哈希并重建题库和预实验报告。后续启动复用本地数据。如果浏览器没有自动弹出，打开 [本机评测台](http://127.0.0.1:8765/)。保持终端打开，按 Ctrl+C 停止服务。
+macOS / Linux 可用 `python3.12 start.py` 尝试回放。`start.py` 在需要时创建项目内的 `.venv`、安装 PyArrow、从 Hugging Face 下载固定版本的公开数据，核对哈希并重建题库和预实验报告。后续启动复用本地数据。如果浏览器没有自动弹出，打开 [本机评测台](http://127.0.0.1:8768/)。保持终端打开，按 Ctrl+C 停止服务。
 
 ### 按需下载模型
 

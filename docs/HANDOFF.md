@@ -8,7 +8,7 @@
 
 ## 一键核验
 
-Windows 双击 `run.bat`。终端可执行 `.\run.bat reproduce`、`sh run.sh reproduce` 或 `python -B -X utf8 main.py reproduce`。使用 Python 3.12，脚本定位项目根目录，默认重算存档并保留各批次原始预测、独立标注及签署材料。若系统维护多个 Python，可将 COURSE_PYTHON 指向解释器文件。重复复现会覆盖同名衍生统计和网页。
+使用 Python 3.12。在终端执行 `.\run.bat verify`、`sh run.sh verify` 或 `python -B -X utf8 main.py verify` 可核验核心结果。要重算存档，请把 `verify` 换成 `reproduce`。重算会覆盖同名衍生统计和网页，保留各批次原始预测、独立标注及签署材料。若系统维护多个 Python，可将 COURSE_PYTHON 指向解释器文件。
 
 | 报告章节 | 随包证据 |
 |---|---|
@@ -30,7 +30,7 @@ Windows 双击 `run.bat`。终端可执行 `.\run.bat reproduce`、`sh run.sh re
 
 1. 完整解压。直接打开 [8 页课程报告](../output/pdf/report.pdf) 和 [13 页答辩演示](../output/slides/衡镜答辩_第二版.pptx)。演示文稿每页的备注含讲解提示和来源。
 2. 免安装查看 [主实验与对话](../results/trust_20261220_202346_142949/report.html) 和 [补充验证](../output/evidence/validation.html)。原三维试验只作历史记录。
-3. Windows 安装 Python 3.12 后可双击 `八维评测.cmd`，浏览器进入 [八维实验台](http://127.0.0.1:8768/trust)。保留启动窗口。离线回放无需 GPU。若 8768 已有旧进程，改用 `py -3.12 -B -X utf8 dashboard.py --port 8770 --open` 并进入该端口的 /trust。
+3. Windows 安装 Python 3.12 后可双击 `启动评测台.cmd`，从首页进入 [八维实验台](http://127.0.0.1:8768/trust)。保留启动窗口。离线回放无需 GPU。若 8768 已有旧进程，改用 `py -3.12 -B -X utf8 dashboard.py --port 8770 --open` 并进入该端口的 /trust。
 
 答辩先对比八维单轮中的均匀、贪心和两版调度。随后在第二版选择同一模型、同一种子，分别比较递进、反馈与随机分支。最后对照首次命中换题的回放，解释为何能测更多题以及不能据此评价后续行为的原因。现场优先使用缓存，避免等待模型加载。
 
