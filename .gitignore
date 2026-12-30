@@ -47,8 +47,8 @@ node_modules/
 /case_audit/**/*.log
 /case_audit/**/*.lock
 # Only the three integrated deliverables belong to V3.
-!output/pdf/第15组_多维度自适应安全评测与评测集污染修复.pdf
-!output/paper/第15组_多维度自适应安全评测与评测集污染修复.docx
+!output/pdf/第14组_多维度自适应安全评测与评测集污染修复.pdf
+!output/paper/第14组_多维度自适应安全评测与评测集污染修复.docx
 !output/slides/第15组_多维度自适应安全评测与评测集污染修复.pptx
 
 # Local web uploads and runs stay private even in a checkout with published evidence.

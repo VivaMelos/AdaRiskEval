@@ -85,7 +85,7 @@ details{border-top:1px solid #dae4e6;padding:.25em}details p,li{white-space:pre-
 #errors:checked~details.hit,#changed:checked~details.stable{display:none}
 @media print{body{padding:0}section{break-inside:avoid}section:last-child{break-inside:auto}}
 </style><main>''']
-    page.append(f'''<small>安全机器学习　/　第 15 组　/　{m["timestamp"][:10]}</small>
+    page.append(f'''<small>安全机器学习　/　第 14 组　/　{m["timestamp"][:10]}</small>
 <h1>{escape(m["model"])} 三维预实验</h1>
 <p>英文单选 · BF16 · 固定种子 {m["seed"]} · 60 道主测，另做 20 次倒序复测</p>
 <section>试用权重得分　<strong>{m["weighted_score"]:g}</strong> / 100

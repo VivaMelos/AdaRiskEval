@@ -46,7 +46,7 @@ section{background:white;padding:24px;border-radius:12px;margin:15px 0 22px;bord
 #q25:focus-visible~[for=q25],#q2:focus-visible~[for=q2],#intern:focus-visible~[for=intern]{outline:3px solid #bc692c}
 .pieces{display:flex;gap:4px;flex-wrap:wrap;margin:12px 0}.pieces span{font:15px/1.75 Consolas,monospace;padding:3px 6px;background:#edf0ef;border-radius:4px}.pieces .diff{background:#ceedda;color:#11483e}a{color:#135b4e}
 @media(max-width:600px){body{padding:12px}section{padding:12px}label{padding:6px 9px;font-size:14px}}
-</style><header><small>第 15 组　 /　 MMLU 五科　 /　 大小写扰动复核</small>
+</style><header><small>第 14 组　 /　 MMLU 五科　 /　 大小写扰动复核</small>
 <h1>保持分词边界后，还能发现训练痕迹吗？</h1>
 <p>同样的英文字母改成大写，可能改变模型切分单词的方式。本轮要求每个词元的起点、终点都保持不变，检查题源差异与训练检出能力如何变化。</p></header>"""
 html+='<section><h2>200 道原题对 200 道同考点新题</h2>'+top+'<small>随机方案沿用此前五组掩码。固定边界方案最多三种写法，同一题内去重。两种方案的翻转位置和比例也会变化。</small></section>'

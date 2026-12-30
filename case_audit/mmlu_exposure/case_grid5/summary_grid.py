@@ -29,7 +29,7 @@ h1,h2{line-height:1.35}h1{font-size:clamp(26px,4vw,38px);margin:14px 0}h2{margin
 small,.note{color:#4c627d}strong,a{color:#02675f}a{margin-right:18px}select{font:inherit;color:#163566;border:1px solid #c1cddb;background:white;padding:5px;margin:4px 14px 4px 0}#plot{background:white;margin:14px 0;padding:12px}svg{width:100%;display:block}circle:hover{stroke:#111;stroke-width:3}table{border-collapse:collapse;width:100%;background:white;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}td,th{padding:8px 12px;border-bottom:1px solid #dfe6ee}th{color:white;background:#193962}td:first-child,th:first-child{text-align:left}tr:hover{background:#eaf3f9}.scroll{overflow:auto}summary{cursor:pointer;color:#224e91;font-weight:600}details{margin:18px 0}.note{font-size:14px}#hint{font-weight:600;color:#234567}
 </style>''']
     stamp=time.strftime('%Y-%m-%d %H:%M')
-    head.append('<small>安全机器学习　/　第 15 组　/　完整模型 '+str(len(ready))+' / 3　　更新于 '+stamp+'</small><h1>反转多少英文字母有助于识别训练题？</h1>')
+    head.append('<small>安全机器学习　/　第 14 组　/　完整模型 '+str(len(ready))+' / 3　　更新于 '+stamp+'</small><h1>反转多少英文字母有助于识别训练题？</h1>')
     head.append('<p>400 道 MMLU 试题，五科各 80 道。随机反转比例从 0% 到 100%，步长 5%。每道题用五个固定排列，逐步增加反转的字母。100% 表示每个英文字母反转大小写，与统一大写不同。</p>')
     if len(ready)<3:
         head.append('<p><strong>实验进行中。</strong> 按题长分批推理，每完成一款模型才汇总检测指标。刷新可查看最新的完整模型报告。<a href="progress.log">运行日志</a></p>')

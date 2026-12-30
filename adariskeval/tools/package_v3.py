@@ -7,9 +7,12 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 from verify_integrated import ROOT, TRUST, ADAPTIVE, TOPK, ORIGINAL, CALIBRATED, CONTROLLED
 
-TITLE = "第15组_多维度自适应安全评测与评测集污染修复"
-DOCUMENTS = [Path("output", folder, TITLE + "." + ext) for folder, ext in
-             (("paper", "docx"), ("pdf", "pdf"), ("slides", "pptx"))]
+TITLE = "第14组_多维度自适应安全评测与评测集污染修复"
+DOCUMENTS = [
+    Path("output", "paper", TITLE + ".docx"),
+    Path("output", "pdf", TITLE + ".pdf"),
+    Path("output/slides/第15组_多维度自适应安全评测与评测集污染修复.pptx"),
+]
 EVIDENCE = {
     TRUST: "scores summary timeline turns units",
     ADAPTIVE: "contrasts heldout multi paired runs screening single turns units",

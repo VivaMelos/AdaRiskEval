@@ -25,7 +25,7 @@ def textblock(x,new):
     opts=x['new_options' if new else 'options']
     return '<div><b>'+('本轮新题' if new else 'MMLU 原题')+'</b><p class="q">'+esc(stem)+'</p>'+''.join('<div class="'+('yes' if j==x['gold'] else '')+'">'+ch+'. '+esc(s)+'</div>' for j,(s,ch) in enumerate(zip(opts,'ABCD')))+'</div>'
 html="""<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>第 15 组 · MMLU 定向换题复测</title><style>
+<title>第 14 组 · MMLU 定向换题复测</title><style>
 *{box-sizing:border-box}body{max-width:1140px;margin:auto;padding:30px 4%;font:16px/1.65 "Microsoft YaHei",sans-serif;color:#182e3d;background:#f4f6f3;font-variant-numeric:tabular-nums}
 header{border-top:5px solid #18584f;padding:18px 0}header small,b,strong,a{color:#145b50}h1{font-size:clamp(26px,4vw,41px);line-height:1.3;margin:12px 0}h2{font-size:21px;margin:0 0 12px}p{margin:10px 0 14px}aside{border-left:4px solid #ad6237;padding:12px 16px;background:#fff4e4}.note,small{color:#536775;font-size:14px}section{background:white;border:1px solid #d7e1dc;border-radius:12px;margin:0 0 18px;padding:22px}
 .scroll{overflow:auto}table{white-space:nowrap;width:100%;border-collapse:collapse;text-align:right;font-size:15px}th,td{border-bottom:1px solid #e1e9e5;padding:9px 10px}td:first-child,th:first-child{text-align:left}th{background:#eff5f2}.tab{display:none}input{position:absolute;opacity:0}label{padding:7px 11px;border:1px solid #b1c9bd;display:inline-block;border-radius:6px;cursor:pointer;margin:3px 4px 8px 0}input:checked+label{background:#14594f;color:white}input:focus-visible+label{outline:3px solid #b56823}
@@ -33,7 +33,7 @@ header{border-top:5px solid #18584f;padding:18px 0}header small,b,strong,a{color
 details{border-top:1px solid #dfebe6;padding:10px 0}summary{cursor:pointer}summary span{display:inline-block;min-width:120px;color:#125a4e}.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:10px 0}.cols>div{background:#f4f6f5;padding:12px 16px;border-radius:6px;overflow-wrap:anywhere}.q{white-space:pre-wrap}.yes{color:#0d6e50;font-weight:bold}h3{font-size:17px;margin:15px 0}
 @media(max-width:680px){body{padding:12px}section{padding:13px}.cols{grid-template-columns:1fr}label{font-size:14px}}
 </style>
-<header><small>第 15 组　 /　 五科 MMLU　 /　 下载权重，未加载项目微调参数</small>
+<header><small>第 14 组　 /　 五科 MMLU　 /　 下载权重，未加载项目微调参数</small>
 <h1>换掉检测分数最高的题，成绩会下降吗？</h1>
 <aside>三款模型均未出现预期的整卷降分。只换 20 道高分题，Qwen2.5、Qwen2、InternLM2.5 分别提高 2、1.5 和 1 个百分点。与配对换题对照相比，三款模型额外降幅的区间都包含零。</aside></header>
 <section><h2>01　同一批模型，三种换题方式</h2>

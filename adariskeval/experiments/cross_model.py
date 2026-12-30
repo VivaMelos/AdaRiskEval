@@ -76,7 +76,7 @@ def render(out,runs,models,scheduling,conversations,predictions):
     .track{display:block;width:100%;height:11px;background:#e8edf0;border-radius:6px;margin:7px 0}
     .track i{display:block;height:100%;background:#007267;border-radius:6px}
     .score b{font-size:21px}section small{display:block;margin-top:10px}
-    </style>"""),'''<header><small>安全机器学习　/　第 15 组　/　BF16</small>
+    </style>"""),'''<header><small>安全机器学习　/　第 14 组　/　BF16</small>
 <h1>三个小型语言模型的同题评测</h1>
 <p>60 道英文单选题　·　1,000 组配对抽样　·　24 份虚构中文资料　·　4 组对话条件</p></header>
 <section><h2>01　加权分与答对题数</h2>''']
