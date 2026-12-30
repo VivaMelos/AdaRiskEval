@@ -2,7 +2,7 @@
 
 当前整合版请访问 [项目首页](../README.md)。下文保留第二版发布时的说明及早期三维实验。
 
-安全机器学习 · B 赛道 · 第 15 组　｜　[项目仓库](https://github.com/VivaMelos/AdaRiskEval)
+安全机器学习 · B 赛道 · 第 14 组　｜　[项目仓库](https://github.com/VivaMelos/AdaRiskEval)
 
 ## 第二版实验
 

@@ -19,7 +19,7 @@ dest=OUT.parent/'pdf'/'report.pdf'
 dest.parent.mkdir(exist_ok=True)
 c=Canvas(str(dest.with_suffix('.tmp')),pagesize=A4, invariant=1)
 c.setTitle('衡镜：有限预算下的大语言模型可信性评测')
-c.setAuthor('安全机器学习课程 第15组')
+c.setAuthor('安全机器学习课程 第14组')
 page=0
 def txt(x,y,s,size=10.5,col=navy,font='cn',right=False):
     c.setFillColor(HexColor(col));c.setFont(font,size)
@@ -39,7 +39,7 @@ def start(label,title):
     txt(L,34,'衡镜    ADA RISK EVAL',10,teal,'bold')
     txt(W-L,34,label,9,muted,'cn',True)
     rule(46);rule(798)
-    txt(L,817,'安全机器学习    B 赛道    第 15 组',9,muted)
+    txt(L,817,'安全机器学习    B 赛道    第 14 组',9,muted)
     txt(W-L,817,f'{page:02}   /   08',9,muted,'bold',True)
     y=83
     txt(L,y,title,21,navy,'bold')
@@ -348,7 +348,7 @@ for i,(desc,url) in enumerate(refs,1):
     y+=15.8
 
 start('09   诚信声明','学术诚信与贡献声明')
-para('课程    EIE60025 安全机器学习      /      B 赛道      /      第 15 组',10,muted)
+para('课程    EIE60025 安全机器学习      /      B 赛道      /      第 14 组',10,muted)
 line('有限预算下的大语言模型可信性评测')
 heading('真实性承诺')
 para('签署人承诺对本人完成及核验的工作负责，遵守课程学术规范，不抄袭、不伪造实验数据、不篡改结果、不冒用他人成果。如发现错误，将保留原记录并说明更正。本人已核对本页所列工具使用、来源与实际贡献，并对提交内容承担责任。')

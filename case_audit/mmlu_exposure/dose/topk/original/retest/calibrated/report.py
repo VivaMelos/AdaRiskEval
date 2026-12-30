@@ -49,7 +49,7 @@ def panel(k):
             h+='<p class="note">目标模型的难度差为 '+fmt(r['gap'])+'，随机五选一的期望为 '+fmt(r['uniform_gap'])+'。这些值只在锁定后用于评估。</p></details>'
     return h
 css=[]
-html="""<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>跨模型校准复测 · 第 15 组</title>
+html="""<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>跨模型校准复测 · 第 14 组</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:26px 4%;background:#f3f6f4;color:#192e3b;font:16px/1.65 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
 header{border-top:5px solid #175f54;padding:20px 0}h1{font-size:clamp(25px,4vw,40px);line-height:1.35;margin:10px 0}h2{font-size:21px;margin:0 0 10px}h3{font-size:17px;margin:20px 0 10px}small,.note{font-size:14px;color:#546b75}a,header small,strong,.correct{color:#136352}.correct{font-weight:bold}aside{background:#fff3e6;border-left:4px solid #b86827;padding:12px 15px}section{background:white;border-radius:12px;border:1px solid #dde6e1;padding:22px;margin-bottom:18px}
@@ -57,7 +57,7 @@ p{margin:10px 0 14px}.scroll{overflow-x:auto}table{border-collapse:collapse;widt
 details{border-top:1px solid #e1ebe6;padding:10px 0}summary{cursor:pointer}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.pair>div{background:#f4f6f5;padding:14px;overflow-wrap:anywhere;border-radius:7px}.question{white-space:pre-wrap}
 @media(max-width:680px){body{padding:10px}section{padding:12px}.pair{grid-template-columns:1fr}label{font-size:14px}}
 CSSHERE</style>
-<header><small>第 15 组　 /　 MMLU 五科　 /　 200 道候选题</small>
+<header><small>第 14 组　 /　 MMLU 五科　 /　 200 道候选题</small>
 <h1>用另外两款模型选题，难度能对齐吗？</h1>
 <aside>与随机五选一相比，平均难度差缩小了 8.6%，但整体改善区间包含零。换掉高熟悉度题后，Qwen2.5 提高 3 个百分点，Qwen2 提高 1 个百分点，InternLM2.5 持平。</aside></header>
 <section><h2>01　两位评委的选择能否迁移到第三款模型？</h2>

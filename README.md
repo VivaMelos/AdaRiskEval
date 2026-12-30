@@ -53,9 +53,9 @@ python main.py web
 
 ## 课程实验与离线报告
 
-安全机器学习课程 · B 赛道 · 第 15 组 · V3《大语言模型的多维度自适应安全评测与评测集污染修复》
+安全机器学习课程 · B 赛道 · 第 14 组 · V3《大语言模型的多维度自适应安全评测与评测集污染修复》
 
-[论文 PDF](output/pdf/第15组_多维度自适应安全评测与评测集污染修复.pdf) · [答辩 PPT](output/slides/第15组_多维度自适应安全评测与评测集污染修复.pptx) · [论文 Word](output/paper/第15组_多维度自适应安全评测与评测集污染修复.docx) · [实验索引](docs/EXPERIMENTS.md)
+[论文 PDF](output/pdf/第14组_多维度自适应安全评测与评测集污染修复.pdf) · [答辩 PPT](output/slides/第15组_多维度自适应安全评测与评测集污染修复.pptx) · [论文 Word](output/paper/第14组_多维度自适应安全评测与评测集污染修复.docx) · [实验索引](docs/EXPERIMENTS.md)
 
 下载并解压仓库后，用浏览器打开根目录的 [index.html](index.html)。页面汇集论文、答辩稿和六份可交互的离线报告。GitHub 文件预览只展示 HTML 源码。
 
